@@ -1,9 +1,9 @@
-// Click a photo to see it larger, click again (or Esc) to close.
+// Click a photo to see it larger; click again or press Esc to close.
 var viewer = document.querySelector('.viewer');
 var viewerImg = viewer.querySelector('img');
 
 document.addEventListener('click', function (e) {
-  var img = e.target.closest('.lab img, .lead-img img, .pics img, .row img');
+  var img = e.target.closest('.bench-strip img, .p-lead img, .g-row img');
   if (!img) return;
   viewerImg.src = img.src;
   viewerImg.alt = img.alt;
