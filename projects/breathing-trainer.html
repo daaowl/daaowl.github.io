@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nose-In / Mouth-Out Breathing Trainer — Haris A. B. Ashraf</title>
+<meta name="description" content="Case study: a compact breathing trainer that forces nasal inhalation and a slow, adjustable mouth exhale. Concept, CAD, prototyping and testing.">
+<meta property="og:title" content="Nose-In / Mouth-Out Breathing Trainer — Case Study">
+<meta property="og:description" content="One-way valve, six-step exhale resistance, O-ring sealed, S/M/L mouthpieces. Concept to tested prototype.">
+<meta property="og:image" content="../img/breathing/final-batch.webp">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23111'/><text x='16' y='22' font-family='Arial' font-weight='700' font-size='15' text-anchor='middle' fill='%23ff5a1f'>HA</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="nav"><a class="logo" href="../#top">HA<span>.</span></a>
+<nav><a href="../#work">Work</a><a href="../#experience">Experience</a><a href="../#skills">Skills</a><a href="../#contact">Contact</a></nav></header>
+
+<main class="cs">
+<a class="back mono" href="../#work">← All work</a>
+
+<section class="cs-hero">
+  <div class="meta"><span>Health · Breathing</span><span>Case study</span></div>
+  <h1>Nose-In / Mouth-Out<br>Breathing Trainer</h1>
+  <p class="lead">A compact trainer that makes one habit physical: breathe in through the nose, out through the mouth, slowly.</p>
+  <figure class="cs-cover zoom"><img src="../img/breathing/final-batch.webp" alt="Six black prototype breathing trainers with knurled resistance wheels"></figure>
+  <dl class="cs-facts">
+    <div><dt>Role</dt><dd>Product Design &amp; Development Engineer</dd></div>
+    <div><dt>Scope</dt><dd>Concept → CAD → prototyping → testing</dd></div>
+    <div><dt>Methods</dt><dd>SolidWorks, FDM (PLA / TPU), SLA</dd></div>
+    <div><dt>Status</dt><dd>Mechanism validated, next phase defined</dd></div>
+  </dl>
+</section>
+
+<section class="cs-sec">
+  <div class="sec-head"><span class="mono">01</span><h2>Overview</h2></div>
+  <div class="cs-text">
+    <p>A one-way valve blocks inhaling through the mouth, so every breath in has to come through the nose. Breathing out goes through the mouthpiece against a resistance wheel, set so the exhale stretches to 6–8 seconds. A soft mouthpiece and a small housing keep it comfortable and discreet.</p>
+  </div>
+</section>
+
+<section class="cs-sec">
+  <div class="sec-head"><span class="mono">02</span><h2>The challenge</h2></div>
+  <div class="cs-text">
+    <p>Turn a breathing exercise into a device that enforces it. It had to shut off mouth inhalation completely, meter the exhale at a rate the user can tune, seal at the lips without clenching, and stay cheap enough to make in volume.</p>
+  </div>
+</section>
+
+<section class="cs-sec">
+  <div class="sec-head"><span class="mono">03</span><h2>Process</h2></div>
+
+  <article class="step">
+    <div class="step-head"><span class="mono">3.1</span><h3>Requirements</h3></div>
+    <ul class="req">
+      <li>Nose-in only</li><li>Mouth-out only</li><li>One-way valve</li>
+      <li>Adjustable exhale resistance</li><li>Comfortable mouthpiece</li><li>Low unit cost</li>
+    </ul>
+  </article>
+
+  <article class="step">
+    <div class="step-head"><span class="mono">3.2</span><h3>Mechanism first</h3></div>
+    <p>Rather than invent a valve from zero, I adapted a proven one-way valve and resistance mechanism. That saved development time and cost, and put the effort where this product is different: fit, feel and adjustment. The first CAD packed it into a round housing behind a contoured mouthpiece.</p>
+    <div class="cs-grid g3 zoom white">
+      <img src="../img/breathing/cad-v1-side.webp" alt="First CAD concept, side view" loading="lazy">
+      <img src="../img/breathing/cad-v1-top.webp" alt="First CAD concept, mouthpiece view" loading="lazy">
+      <img src="../img/breathing/cad-v1-cap.webp" alt="First CAD concept, housing cap" loading="lazy">
+    </div>
+  </article>
+
+  <article class="step">
+    <div class="step-head"><span class="mono">3.3</span><h3>FDM prototypes</h3></div>
+    <p>Quick FDM and TPU builds proved the airflow path part by part: the valve membrane, the perforated valve plate, the housing and the rotating resistance wheel.</p>
+    <div class="cs-grid g4 zoom">
+      <img src="../img/breathing/mech-parts.webp" alt="Valve plate, resistance wheel and housing laid out" loading="lazy">
+      <img src="../img/breathing/mech-valve.webp" alt="One-way valve membrane seated in its plate" loading="lazy">
+      <img src="../img/breathing/mech-plate.webp" alt="Perforated valve plate" loading="lazy">
+      <img src="../img/breathing/mech-wheel-inside.webp" alt="Inside of the resistance wheel" loading="lazy">
+      <img src="../img/breathing/mech-housing.webp" alt="Housing with inner sealing wall" loading="lazy">
+      <img src="../img/breathing/mech-dial.webp" alt="Resistance wheel with curved airflow slots" loading="lazy">
+      <img src="../img/breathing/mech-knurl.webp" alt="Knurled grip on the resistance wheel" loading="lazy">
+      <img src="../img/breathing/mouth-assembled.webp" alt="Assembled prototypes with mouthpieces" loading="lazy">
+    </div>
+  </article>
+
+  <article class="step">
+    <div class="step-head"><span class="mono">3.4</span><h3>Fixing the air leak</h3></div>
+    <p>Early assemblies leaked around the housing. I sourced O-rings in four sizes, tested each one in the assembly, kept the one that sealed cleanly and updated the CAD to seat it. The next print held with no leak.</p>
+    <div class="cs-grid g-seal zoom">
+      <img class="wide" src="../img/breathing/seal-orings.webp" alt="Four O-ring sizes tested for the seal" loading="lazy">
+      <img src="../img/breathing/seal-assembly.webp" alt="Valve assembly with the new seal" loading="lazy">
+      <img src="../img/breathing/seal-oring-seat.webp" alt="O-ring seated in the housing" loading="lazy">
+      <img src="../img/breathing/seal-dial.webp" alt="Six-setting resistance dial" loading="lazy">
+    </div>
+  </article>
+
+  <article class="step">
+    <div class="step-head"><span class="mono">3.5</span><h3>Mouthpiece fit</h3></div>
+    <p>The mouthpiece came in three sizes, S, M and L, with bite tabs, to find a shape that seals at the lips without effort.</p>
+    <div class="cs-grid g3 zoom">
+      <img src="../img/breathing/mouth-pair.webp" alt="Two mouthpiece sizes side by side" loading="lazy">
+      <img src="../img/breathing/mouth-sizes.webp" alt="Mouthpiece iterations in a row" loading="lazy">
+      <img src="../img/breathing/mouth-lineup.webp" alt="Mouthpiece iterations next to two assemblies" loading="lazy">
+    </div>
+  </article>
+
+  <article class="step">
+    <div class="step-head"><span class="mono">3.6</span><h3>Refined build</h3></div>
+    <p>The refined CAD added a knurled wheel for grip and moulded bite tabs. FDM/TPU and SLA iterations followed, ending in a full set of black prototypes for testing.</p>
+    <div class="cs-grid g2 zoom white">
+      <img src="../img/breathing/hero.webp" alt="Refined CAD, three-quarter view" loading="lazy">
+      <img src="../img/breathing/cad-front.webp" alt="Refined CAD, mouthpiece view" loading="lazy">
+    </div>
+    <div class="cs-grid g3 zoom">
+      <img src="../img/breathing/final-exploded.webp" alt="Three prototypes exploded into their parts" loading="lazy">
+      <img src="../img/breathing/final-dials.webp" alt="Resistance dials numbered 1 to 6" loading="lazy">
+      <img src="../img/breathing/final-top.webp" alt="Six finished prototypes, top view" loading="lazy">
+    </div>
+    <figure class="cs-video">
+      <video src="../img/breathing/dial.mp4" poster="../img/breathing/dial-poster.webp" autoplay muted loop playsinline preload="metadata"></video>
+      <figcaption class="mono">Turning the resistance wheel between settings</figcaption>
+    </figure>
+  </article>
+
+  <article class="step">
+    <div class="step-head"><span class="mono">3.7</span><h3>Testing</h3></div>
+    <div class="tests">
+      <div><h4>Sealing</h4><p>No air leak after the O-ring change.</p></div>
+      <div><h4>Airflow resistance</h4><p>Checked across the dial settings.</p></div>
+      <div><h4>Exhale timing</h4><p>Measured against the 6–8 second target.</p></div>
+    </div>
+    <p>The client confirmed the mechanism and function worked as intended.</p>
+  </article>
+</section>
+
+<section class="cs-sec">
+  <div class="sec-head"><span class="mono">04</span><h2>Key features</h2></div>
+  <div class="feats">
+    <div><h3>Nose-in only</h3><p>A one-way valve shuts off inhaling through the mouth.</p></div>
+    <div><h3>Slow mouth-out</h3><p>Exhale runs through a metered path set for 6–8 seconds.</p></div>
+    <div><h3>Six-step dial</h3><p>A knurled wheel sets resistance from 1 to 6.</p></div>
+    <div><h3>Sealed</h3><p>An O-ring sized by test, not guesswork.</p></div>
+    <div><h3>Three fits</h3><p>S, M and L mouthpieces with bite tabs.</p></div>
+    <div><h3>Compact</h3><p>Small enough to carry and use anywhere.</p></div>
+  </div>
+</section>
+
+<section class="cs-sec">
+  <div class="sec-head"><span class="mono">05</span><h2>Results &amp; next steps</h2></div>
+  <div class="cs-text">
+    <p>The mechanism works: nose-in, mouth-out, sealed and adjustable, confirmed on the prototype. The next phase moves it toward production:</p>
+    <ul class="next">
+      <li>More compact housing</li>
+      <li>Curved, oral-safe silicone mouthpiece</li>
+      <li>Easier-grip adjustment wheel</li>
+      <li>Production-ready DFM</li>
+    </ul>
+  </div>
+  <a class="btn" href="../#work">Back to all work</a>
+</section>
+</main>
+<footer>© <span id="y">2026</span> Haris A. B. Ashraf</footer>
+<dialog class="lightbox" aria-label="Image viewer"><img alt=""></dialog>
+<script src="../main.js"></script>
+</body>
+</html>

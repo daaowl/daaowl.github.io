@@ -16,7 +16,7 @@ document.querySelectorAll('dialog:not(.lightbox)').forEach(d => {
 const lb = document.querySelector('.lightbox');
 const lbImg = lb.querySelector('img');
 document.addEventListener('click', e => {
-  const img = e.target.closest('.gal img, .strip img');
+  const img = e.target.closest('.gal img, .strip img, .zoom img');
   if (!img) return;
   lbImg.src = img.src;
   lbImg.alt = img.alt;
