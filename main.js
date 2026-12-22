@@ -3,7 +3,7 @@ var viewer = document.querySelector('.viewer');
 var viewerImg = viewer.querySelector('img');
 
 document.addEventListener('click', function (e) {
-  var img = e.target.closest('.lab img, .lead-img img, .pics img, .row img');
+  var img = e.target.closest('.lab img, .lead-img img, .g-row img, .row img');
   if (!img) return;
   viewerImg.src = img.src;
   viewerImg.alt = img.alt;
