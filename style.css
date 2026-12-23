@@ -242,6 +242,7 @@ li:last-child { margin-bottom: 0; }
 .g-row.half { max-width: 720px; }
 .cap { margin: var(--s2) 0 0; font-size: var(--f-sm); color: var(--muted); }
 video { display: block; width: 100%; margin-top: var(--s4); background: #000; border-radius: var(--radius); }
+.g-row video { height: auto; max-height: 80vh; margin-top: 0; }
 
 /* ---------- image viewer ---------- */
 .viewer { max-width: 94vw; max-height: 94vh; padding: 0; border: 0; background: transparent; }
