@@ -30,7 +30,7 @@ generator scripts were never committed, so edit the HTML directly.
 Header and footer markup is copied into every page. Change it in all of them.
 
 Project order, which also sets the previous/next links (they loop):
-breathing-trainer, arah, rolli, album, redlight, games, mask, vcrs, rachio, bathtub.
+breathing-trainer, vest, arah, rolli, album, redlight, games, mask, vcrs, rachio, bathtub.
 The breathing trainer page keeps its images in `img/breathing/`.
 
 ## Design direction
@@ -101,6 +101,7 @@ The cloud browser may lack H.264, so an MP4 failure there is not a site bug.
 
 - More projects are coming.
 - 3D model viewers for projects: planned for later. Don't start until asked.
-- Only the breathing trainer page lists Role and Tools. The other nine need that info from Haris.
+- Only the breathing trainer and red light pages list Role and Tools. The other nine need that info from Haris.
+- Red light page: keep it general, as it is now. Ask Haris before adding technical detail or numbers.
 - The breathing trainer page says six resistance settings, read from the wheel's 1 to 6
   numbering in photos. Not confirmed.
