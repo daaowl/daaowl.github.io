@@ -101,7 +101,7 @@ The cloud browser may lack H.264, so an MP4 failure there is not a site bug.
 
 - More projects are coming.
 - 3D model viewers for projects: planned for later. Don't start until asked.
-- Only the breathing trainer and red light pages list Role and Tools. The other nine need that info from Haris.
-- Red light page: keep it general, as it is now. Ask Haris before adding technical detail or numbers.
+- Only the breathing trainer, red light and album pages list Role and Tools. The other eight need that info from Haris.
+- Red light and album pages: keep them general, as they are now. Ask Haris before adding technical detail or numbers.
 - The breathing trainer page says six resistance settings, read from the wheel's 1 to 6
   numbering in photos. Not confirmed.
