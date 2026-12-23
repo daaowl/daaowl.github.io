@@ -237,6 +237,7 @@ li:last-child { margin-bottom: 0; }
 .row.cad img { object-fit: contain; background: var(--white); border: 1px solid var(--line); }
 .text + .g-row { margin-top: var(--s5); }
 .g-row + .g-row { margin-top: var(--s4); }
+.cap + .g-row { margin-top: var(--s5); }
 .gallery .g-row + .g-row { margin-top: 0; }
 .g-row.cad img { background: var(--white); border: 1px solid var(--line); }
 .g-row.half { max-width: 720px; }
