@@ -222,6 +222,9 @@ Red Light notes:
 - The home card uses `img/redlight/card.webp`, a render of his own design. `01.webp` is a supplied concept, so don't use it as the card.
 
 Digital Photo Album notes:
+- Last page now: the switched-on album is a cut-out tilted up to the right, above the navy, with the status text on one screen blurred.
+  Haris saw it tilted the other way and preferred this. The site uses the same blurred photo, upright (`img/album/01.webp`).
+- The site lead image, home card and exploded render now match Canva: light blue `#bcd3ea`, his own products on the screens. No wooden table.
 - Light blue `#bcd3ea` pages, navy `#14284b` text, orange album. Renders come from his STEP file.
 - The photos on the rendered screens are his own projects,
   one product per photo on a flat colour. No busy crops.
