@@ -111,9 +111,13 @@ The cloud browser may lack H.264, so an MP4 failure there is not a site bug.
 Chats don't share memory. Record Canva decisions here.
 
 - Old deck `DAHetFCI5uY` "Haris A. B. Ashraf - Product Portfolio" (12 pages): finished. Don't touch it.
-- New style, one file `DAHetVHiH1w` "Portfolio new style - bottle sample" (https://canva.link/0hos534zd5mw6vz).
-  It follows a reference PDF portfolio Haris supplied. Every new project goes into this same file.
-- Done so far: pages 1 and 2 are the Inspire water bottle (approved in principle). Pages 3 and 4 are ARAH, and pages 5 and 6 are Red Light (both built, waiting for Haris to check them).
+- New style, following a reference PDF portfolio Haris supplied. Three files, kept side by side so he can compare:
+  - Version 1: `DAHet2vLnto` "previous version" (6 pages, two per project).
+  - Version 2: `DAHetVHiH1w` "bottle sample" (6 pages, two per project, https://canva.link/0hos534zd5mw6vz).
+    Haris found the ARAH and Red Light second pages too empty and liked version 1 better there.
+  - Version 3: `DAHet0JiSZ4` "version 3" (9 pages, three per project). His idea. Waiting for him to pick.
+- Never edit an older version to make a new one. Copy the file first.
+- Projects so far, in order: Inspire water bottle, ARAH, Red Light.
 - Next: other projects, only after Haris says go.
 
 Style, from the bottle pages:
@@ -122,10 +126,13 @@ Style, from the bottle pages:
 - Title 148px bold white, line height 1.05, letter spacing -0.03, at (64,44). Blurb 22px.
   Photos radius 22. No status, version or year pills ("Prototyped", "2025"): Haris doesn't want them.
 - Each project gets its own accent. ARAH uses an amber hero page `#eeb04c`, petrol blue `#123540` for the title.
-- Two pages per project: a hero page, then a story page. Every story page needs its own composition.
-  Haris rejected one template for all (circle in the middle, small photos and captions around it).
-- Follow the reference PDF: big cut-out products at different sizes, overlapping or running off the page,
-  almost no text, no section headings or captions on story pages. No black covers.
+- Version 3 has three pages per project:
+  1. Hero: title, short blurb, cut-out products.
+  2. Cinematic: one full-page image, a headline and one or two short paragraphs. Dark is fine here.
+  3. Prototypes: his strongest material. Photos in build order, each with a short caption that says what it tested.
+- The pages need real text. Haris said the reference portfolio "isn't empty with zero text".
+- Every project gets its own composition. Haris rejected one template for all (circle in the middle,
+  small photos and captions around it). No black covers.
 
 What Haris liked and rejected:
 - The bottle hero stays: a prototype in hand plus three scattered bottle cut-outs. A full-page render banner was rejected.
@@ -134,8 +141,8 @@ What Haris liked and rejected:
 - No AI-looking sketches or images. Use only his real sketches, photos and renders.
 - Be selective: few images, the same aspect ratio, ones that tell the story. Lots of prototypes are good.
   It should be an articulate portfolio, not a pile of random photos.
-- Bottle story page 2: teal diagonal, navy bottle running off the bottom with three caps floating above it,
-  cap concepts and three prototype photos on the right.
+- Bottle page 2 in version 2: teal diagonal, navy bottle running off the bottom with three caps floating above it,
+  cap concepts and three prototype photos on the right. Version 3 uses a Blender render of the three bottles in window light.
 
 ARAH notes:
 - Chest-worn light for makeup artists. Two arms on hinges light the face evenly, and both hands stay free.
@@ -147,12 +154,14 @@ ARAH notes:
   Don't call them patent drawings, and don't claim high CRI, unless Haris shows proof.
 - Left out on purpose: employer name and logo, PCB orders and prices, competitor photos, and
   unbacked claims (sweat resistance, weight, user trials).
-- Story page 4: full amber page, sketches drawn on the colour, concept cut-outs, two photos, and a large
+- Version 3 cinematic page: Blender render of the lit device on a figure in the dark.
+- Story page 4 in version 2: full amber page, sketches drawn on the colour, concept cut-outs, two photos, and a large
   exploded render from his Blender file on the right.
-- The hero (Canva page 3 and the site lead image) is a Blender render from his file: petrol blue device and straps on a
+- The hero (the ARAH cover and the site lead image) is a Blender render from his file: petrol blue device and straps on a
   line-drawn figure. Haris asked for it, and said the colour doesn't have to be black. The real prototype is black.
 
 Red Light notes:
 - Cover: red `#e8473a` diagonal with cut-outs of the white and black version 2 prototypes.
-- Story page 6: exploded CAD, four cut-out prototypes in a row, and the glowing tray photo filling the right side.
+- Version 3 cinematic page: the glowing tray photo faded into black, with the exploded CAD.
+- Story page 6 in version 2: exploded CAD, four cut-out prototypes in a row, and the glowing tray photo filling the right side.
 - Copy kept as general as the site page. No numbers, and no competitor teardown photos.
