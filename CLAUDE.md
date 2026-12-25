@@ -147,6 +147,10 @@ Style, from the bottle pages:
   When he says "add", keep everything already on the page. Show a mockup in chat before changing Canva.
 - Cinematic doesn't mean window light. It got repetitive, so take the idea from the product's own story.
 - Don't reuse one third-page layout across projects, and avoid uniform photo grids. Photos rounded, cut-outs transparent (he hated white cards behind them).
+- Last pages of the bottle, Red Light and Photo Album are white with a soft fade of the project colour in one corner, dark text
+  and soft shadows on the cut-outs. The album keeps its navy diagonal, the bottle keeps its yellow circle. ARAH stays petrol blue
+  on purpose: Haris saw it in white and chose bottle only. Covers stay in full colour.
+- Red Light is sealed against water. Haris confirmed it.
 - Page types in version 3:
   1. Hero: title, short blurb, cut-out products.
   2. Cinematic: one full-page image, a headline and one or two short paragraphs. Dark is fine here.
