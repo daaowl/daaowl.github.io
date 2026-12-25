@@ -1,0 +1,49 @@
+/* Bottle case study only. Same look as home.css. */
+*{box-sizing:border-box;margin:0}body{font:18px/1.5 "Helvetica Neue",Helvetica,Arial,Inter,sans-serif;color:#1c1c1a;background:#fff;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;width:auto;height:auto}a{color:inherit}
+.w{max-width:1360px;margin:auto;padding:0 40px}
+h1,h2{font-weight:700;letter-spacing:-.04em;line-height:1}h2{font-size:clamp(38px,5.6vw,80px);max-width:13ch}h3{font-size:28px;letter-spacing:-.02em;line-height:1.15}
+.p{font-size:20px;max-width:27em;margin-top:24px}
+section{padding:112px 0;overflow:hidden}
+.cut{filter:drop-shadow(0 22px 22px rgba(0,0,0,.24))}
+.ph{border-radius:22px;width:100%;height:100%;object-fit:cover}
+figcaption{font-size:16px;margin-top:12px}
+header{position:absolute;inset:0 0 auto;color:#fff;z-index:2}header .w{display:flex;justify-content:space-between;align-items:center;padding-top:16px}header a{text-decoration:none;display:flex;align-items:center;min-height:44px;font-size:16px}header b a{font-size:18px}nav{display:flex;gap:28px}
+header a:hover{text-decoration:underline;text-underline-offset:4px}a:focus-visible{outline:3px solid #fff;outline-offset:4px}.next a:focus-visible{outline-offset:-8px}
+/* hero */
+.hero{background:#43a098;color:#fff;padding:112px 0 0}.hero h1{font-size:min(9.7vw,140px);white-space:nowrap}
+.hg{display:grid;grid-template-columns:4fr 8fr;gap:32px;align-items:end;margin-top:24px}
+.hg .t{padding-bottom:72px;align-self:end}.hg .p{font-size:22px;margin:0 0 40px}
+dl div{border-top:1px solid rgba(255,255,255,.5);padding:12px 0;display:flex;gap:16px;font-size:16px}dt{width:72px;font-weight:600}
+.trio{display:flex;justify-content:center;align-items:flex-end;height:min(58vw,820px);padding-bottom:56px;margin-top:-16px}.trio img{height:88%}.trio img:nth-child(2){height:100%;margin:0 2%}.trio img:first-child{transform:rotate(-7deg)}.trio img:last-child{transform:rotate(7deg)}
+/* caps */
+.caps{padding:0}.caps .hd{padding:112px 40px 64px}.cg{display:grid;grid-template-columns:repeat(3,1fr)}.cg{max-width:none}.cg div{padding:56px 40px 48px}.cg img{width:100%;max-width:400px;margin:0 auto 40px}.cg p{margin-top:8px;max-width:20em}
+.c1{background:#b4d8d3}.c2{background:#14284b;color:#fff}.c3{background:#f6d9cf}
+/* panel */
+.pan{background:#e8573a;color:#fff}.pg{display:grid;grid-template-columns:6fr 5fr;gap:64px;align-items:center}.pg .big{height:820px;margin:auto}
+.opts{background:#fff;border-radius:22px;padding:28px;margin-top:48px;color:#1c1c1a}.opts img{width:100%}.opts ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,1fr);text-align:center;font-size:16px;font-weight:600}
+/* five */
+.five{background:#f2efe9}.fr{display:grid;grid-template-columns:3fr 2fr;gap:16px;align-items:end;margin-top:48px}.fr img{width:100%;mix-blend-mode:multiply}
+/* first print */
+.first{background:#0f3f3b;color:#fff}
+.fp2{display:grid;grid-template-columns:5fr 8.2fr;gap:24px;align-items:stretch}.fp2 .r{display:flex;flex-direction:column;justify-content:space-between;gap:48px}.duo{display:grid;grid-template-columns:1fr 1fr;gap:24px}.duo .ph{aspect-ratio:3/4}
+/* lineup */
+.line{padding-bottom:0;position:relative}.row{display:flex;justify-content:space-between;align-items:flex-end;margin-top:56px;position:relative;z-index:1;padding-bottom:64px}.row img{height:min(35vw,500px)}.row img:nth-child(4){height:min(41vw,590px)}
+.line:after{content:"";position:absolute;inset:auto 0 0;height:min(26vw,380px);background:#f3c04b}
+.swap{background:#f3c04b;padding-top:24px}.sg{display:grid;grid-template-columns:1.613fr .75fr;gap:24px}
+/* base */
+.base{background:#14284b;color:#fff}.bg{display:grid;grid-template-columns:4fr 7fr;gap:80px;align-items:center}.bg .cut{height:780px;margin:auto}.bg figure{margin-top:48px}.bg figure{display:grid;grid-template-columns:minmax(0,460px) minmax(0,1fr);gap:24px;align-items:end}.bg figcaption{max-width:12em}.bg .ph{aspect-ratio:1}
+/* end */
+.end{background:#fff}.end .w{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:end}
+.next{background:#e8473a;color:#fff;padding:0}.next a{display:block;text-decoration:none}.next .w{display:grid;grid-template-columns:1fr 1fr;align-items:center;min-height:440px}.next p{font-size:20px;margin-bottom:12px}.next div div{display:flex;align-items:center;justify-content:center}.next img{height:360px}.next img+img{height:310px;margin-left:-90px;order:-1;margin:0 -90px 0 0}
+footer{background:#1c1c1a;color:#cfcac0;font-size:14px;padding:32px 0}footer .w{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:1100px){.bg figure{grid-template-columns:1fr;gap:0}.bg figcaption{max-width:none}section{padding:88px 0}.pg .big{height:640px}.bg{gap:40px}.bg .cut{height:640px}.pg{gap:32px}}
+@media(max-width:700px){.w{padding:0 20px}section{padding:64px 0}.p,.hg .p{font-size:18px}header nav a:nth-child(2){display:none}nav{gap:18px}header b a{font-size:16px}
+.hero{padding:96px 0 0}.hero h1{font-size:17vw;white-space:normal}.hg,.pg,.fp2,.sg,.bg,.end .w,.next .w{grid-template-columns:minmax(0,1fr);gap:32px}.hg .t{padding:0}.hg .p{margin-bottom:24px}.trio{height:112vw;padding-bottom:36px}
+.caps{padding:0}.caps .hd{padding:64px 20px 40px}.cg{grid-template-columns:1fr}.cg div{padding:40px 20px}.cg img{max-width:290px;margin-bottom:24px}
+.pg .big{height:560px}.opts{padding:16px;margin-top:32px}.opts ul{font-size:14px}
+.fr{grid-template-columns:1fr;gap:32px}.fp2>.ph{height:auto}.fp2 .r{gap:32px}.duo{gap:12px}.duo figcaption{font-size:14px}
+.row{flex-wrap:nowrap;margin:40px 0 0;padding-bottom:28px}.row img:nth-child(1),.row img:nth-child(7){display:none}.row img{height:51vw}.row img:nth-child(4){height:60vw}.line{padding-bottom:0}.line:after{height:40vw}
+.bg .cut{height:540px}.bg .r{order:-1}.bg figure{grid-template-columns:1fr;gap:0;margin-top:32px}.bg figcaption{max-width:none}.next .w{padding-top:56px;padding-bottom:56px}.next img{height:270px}.next img+img{height:230px}}
+.duo .ph,.bg .ph{height:auto}h2{text-wrap:balance}
+@media(max-width:700px){.row .cut{filter:drop-shadow(0 6px 7px rgba(0,0,0,.22))}}
