@@ -23,6 +23,7 @@ generator scripts were never committed, so edit the HTML directly.
 - `index.html`: hero line-up, a colour section plus a prototype band for each of the top four, More projects list, About, contact, footer.
   Styled by `home.css` only. Its images are in `img/home/`.
 - `projects/<slug>.html`: one page per project
+- `bottle.css`: the bottle case study only, rebuilt in the home page style. It also uses cut-outs from `img/home/`.
 - `style.css`: styles for the project pages, design tokens at the top
 - `main.js`: click a photo to enlarge it (`<dialog class="viewer">`)
 - `img/<slug>/NN.webp`: project images; `img/lab/`: Prototypes section
@@ -50,6 +51,9 @@ What was tried:
    cut-outs, then a band of real prototypes. Case studies open only from a button. **Current for the home page.**
    Haris wants only strong renders and prototype photos there. The weaker nine projects are a plain text list.
    The design system below covers the project pages. They keep the old look until he asks for a restyle.
+7. Bottle case study rebuilt in the same style: selling points first (caps, writing panel), then concepts, prints and base,
+   very short text, one colour per section, a large next-project banner. Each other case study should get its own layout
+   and colours at this quality, not a copy of this one. Mock up and show Haris first.
 
 Don't bring back: numbered sections or cards, monospace labels, `//` comment labels,
 pill chips, gradient or grid-paper backgrounds, stat rows, decorative arrows,
