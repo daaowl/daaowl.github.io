@@ -74,7 +74,9 @@ Use the CSS variables in `style.css`. Don't add one-off values.
   No cut-off products, no big empty areas. Check every image by eye at 390px and 1440px.
 - For each version show the complete assembled prototype first, then the parts.
 - Every photo must make sense in two seconds. No photos of loose parts that explain nothing.
-  Never use the bottle base lids photo (old `img/bottle/35.webp`) again.
+  Never use the bottle base lids photo (old `img/bottle/35.webp`) again. Same for the Red Light snap-fit test rings
+  (old `25.webp`) and the button and USB-C seal photos (old `28.webp`, `29.webp`). The Red Light page has no Sealing section.
+- Variants of one thing (such as the three writing panels) go side by side in one image, so they don't stack on phones.
 - Lead images keep their shape on phones. Use `whole` on `.lead-img` for a photo that isn't 16:9.
 - Cards 4:3, lead images 16:9, prototype tiles 1:1.
 - Renders on a plain or transparent background: add `fit` to the wrapper (contain plus padding).
@@ -120,8 +122,6 @@ The cloud browser may lack H.264, so an MP4 failure there is not a site bug.
 
 ## Canva portfolio (separate from the website)
 
-Haris says version 3 has many wrong crops too. He said not to touch Canva for now, so wait until he asks.
-
 Chats don't share memory. Record Canva decisions here.
 
 - Old deck `DAHetFCI5uY` "Haris A. B. Ashraf - Product Portfolio" (12 pages): finished. Don't touch it.
@@ -144,7 +144,13 @@ Style, from the bottle pages:
 - Version 3 has three pages per project:
   1. Hero: title, short blurb, cut-out products.
   2. Cinematic: one full-page image, a headline and one or two short paragraphs. Dark is fine here.
-  3. Prototypes: his strongest material. Photos in build order, each with a short caption that says what it tested.
+  3. How it was built: his strongest material. Never title or name this page "Prototypes" or "Prototyping".
+     Big line-up of real prototypes, backgrounds removed, on the full project colour. Lots of prototypes, no captions.
+     Headline and one short paragraph top left, extras top right (caps, lit devices, rounded photos of it worn).
+     Whole products only, nothing cut by the page edge. Fill the page.
+     Rejected: small captioned photos with empty space, and edge-to-edge tiles of raw green cutting-mat photos ("ugly").
+- Copy sells Haris to clients: one end-to-end designer who takes an idea to an Amazon-ready product.
+  No process headlines such as "From CAD to a full print". Don't claim a product is on sale unless he confirms it.
 - The pages need real text. Haris said the reference portfolio "isn't empty with zero text".
 - Every project gets its own composition. Haris rejected one template for all (circle in the middle,
   small photos and captions around it). No black covers.
@@ -152,6 +158,7 @@ Style, from the bottle pages:
 What Haris liked and rejected:
 - The bottle hero stays: a prototype in hand plus three scattered bottle cut-outs. A full-page render banner was rejected.
 - Renders in new colours (navy, coral, yellow), with handwriting on the text pad. The pad and swappable caps are the bottle's selling points.
+- No exploded view of the bottle. Haris hated it.
 - Name it "Inspire water bottle", not "reusable water bottle".
 - No AI-looking sketches or images. Use only his real sketches, photos and renders.
 - Be selective: few images, the same aspect ratio, ones that tell the story. Lots of prototypes are good.
@@ -176,9 +183,10 @@ ARAH notes:
   line-drawn figure. Haris asked for it, and said the colour doesn't have to be black. The real prototype is black.
 
 Red Light notes:
-- Version 3 uses Blender renders made from his STEP file. Hero: red `#e8473a` diagonal with the white and black devices.
+- Version 3 uses Blender renders from his STEP file on the cinematic page only. Not for the hero:
+  Haris wants the real white and black prototypes there, cut out on the red `#e8473a` diagonal.
 - Version 3 cinematic page: the lit device lying on a dark table, plus an exploded render of the four moulded parts.
-- Version 3 prototypes page: four cut-outs on red, then snap ring tests, version 1 taken apart, the unplugged mouthguard and blue mode.
+- Version 3 third page: line-up of five prototypes on red, with two lit version 2 devices above.
 - Version 2 (reference only) keeps the older photo layouts.
 - Copy kept as general as the site page. No numbers, materials or dimensions, and no competitor teardown photos.
 - The home card uses `img/redlight/card.webp`, a render of his own design. `01.webp` is a supplied concept, so don't use it as the card.
@@ -186,6 +194,6 @@ Red Light notes:
 Digital Photo Album notes:
 - Light blue `#bcd3ea` pages, navy `#14284b` text, orange album. Renders come from his STEP file.
 - The photos on the rendered screens are his own projects.
-- Hero: open and closed album. Cinematic: album on a dark wooden table, about the hinge. Prototypes: hinge tests, spine,
-  battery housing, first album, second album, finished one.
+- Hero: open and closed album. Cinematic: album on a dark wooden table, about the hinge. Third page: real album
+  open and closed, printed hinge, inside of the case, first prototype.
 - Never put the STEP files or 2D drawings in this repo.
