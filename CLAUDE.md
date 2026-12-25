@@ -105,3 +105,40 @@ The cloud browser may lack H.264, so an MP4 failure there is not a site bug.
 - Red light and album pages: keep them general, as they are now. Ask Haris before adding technical detail or numbers.
 - The breathing trainer page says six resistance settings, read from the wheel's 1 to 6
   numbering in photos. Not confirmed.
+
+## Canva portfolio (separate from the website)
+
+Chats don't share memory. Record Canva decisions here.
+
+- Old deck `DAHetFCI5uY` "Haris A. B. Ashraf - Product Portfolio" (12 pages): finished. Don't touch it.
+- New style, one file `DAHetVHiH1w` "Portfolio new style - bottle sample" (https://canva.link/0hos534zd5mw6vz).
+  It follows a reference PDF portfolio Haris supplied. Every new project goes into this same file.
+- Done so far: pages 1 and 2 are the Inspire water bottle (approved in principle). Pages 3 and 4 are ARAH (built, waiting for Haris to check them).
+- Next: other projects, only after Haris says go.
+
+Style, from the bottle pages:
+- Page 1588 x 1123. Font `YAFdJvSyp_k,3`.
+- Page bg `#e9ebea`, teal `#43a098`, tint `#b4d8d3`, ink `#1f2b2b`.
+- Title 148px bold white, line height 1.05, letter spacing -0.03, at (64,44). Blurb 22px.
+  Section headings 24px bold. Captions 20px. Pills 40px tall, radius 20, 18px text, centred.
+  Photos radius 22. Bottom photo strip y822, h262, x500 to 1527.
+- Each project gets its own accent. ARAH uses a dark hero page `#141518` and a warm amber tint `#f3dcae`.
+- Layout: hero page, then a story page (sketches, concepts, exploded view, problem solved, prototype strip).
+
+What Haris liked and rejected:
+- The bottle hero stays: a prototype in hand plus three scattered bottle cut-outs. A full-page render banner was rejected.
+- Renders in new colours (navy, coral, yellow), with handwriting on the text pad. The pad and swappable caps are the bottle's selling points.
+- Name it "Inspire water bottle", not "reusable water bottle".
+- No AI-looking sketches or images. Use only his real sketches, photos and renders.
+- Be selective: few images, the same aspect ratio, ones that tell the story. Lots of prototypes are good.
+  It should be an articulate portfolio, not a pile of random photos.
+
+ARAH notes:
+- Chest-worn light for makeup artists. Two arms on hinges light the face evenly, and both hands stay free.
+- Hinge story: the arms leaned off the chest. He tried three hinges and picked config 3, which sits flush.
+- "2025" and "Prototyped" were inferred from his reports. He hasn't confirmed them.
+- Left out on purpose: employer name and logo, PCB orders and prices, competitor photos, and
+  unbacked claims (sweat resistance, weight, user trials).
+
+Open for Haris: ARAH CAD for a rendered hero, how ARAH ended, and the year and status of each project.
+"2026" on the bottle is a guess.
