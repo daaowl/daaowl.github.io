@@ -136,7 +136,11 @@ What Haris liked and rejected:
 ARAH notes:
 - Chest-worn light for makeup artists. Two arms on hinges light the face evenly, and both hands stay free.
 - Hinge story: the arms leaned off the chest. He tried three hinges and picked config 3, which sits flush.
-- "2025" and "Prototyped" were inferred from his reports. He hasn't confirmed them.
+- Timeline from the full report set: LED strip prototypes in April 2025, hinge fix in May, custom LED boards and
+  final assembly in June (ready to ship 20 June), numbered line drawings and parts list in July.
+- The houndstooth-shirt photos are the April prototype. The white-shirt photos are the final one.
+- Part names come from the 24 July 2025 report. The reports call the line drawings "technical drawings".
+  Don't call them patent drawings, and don't claim high CRI, unless Haris shows proof.
 - Left out on purpose: employer name and logo, PCB orders and prices, competitor photos, and
   unbacked claims (sweat resistance, weight, user trials).
 
@@ -144,5 +148,5 @@ Red Light notes:
 - Dark hero `#140f10`, accent red `#e8473a`, tint `#f6d3cc`. Hero photo is the glowing version 1 tray.
 - Copy kept as general as the site page. No numbers, and no competitor teardown photos.
 
-Open for Haris: ARAH CAD for a rendered hero, how ARAH ended, and the year and status of each project.
+Open for Haris: ARAH CAD for a rendered hero, and the year and status of each project.
 "2026" on the bottle is a guess.
