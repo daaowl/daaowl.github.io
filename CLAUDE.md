@@ -146,7 +146,7 @@ Style, from the bottle pages:
 - Not every project needs all three page types. Haris cut the yellow ARAH hero and the Red Light and Photo Album cinematic pages.
   When he says "add", keep everything already on the page. Show a mockup in chat before changing Canva.
 - Cinematic doesn't mean window light. It got repetitive, so take the idea from the product's own story.
-- Don't reuse one third-page layout: Red Light's copies the old ARAH one (list and shape left, photo block right).
+- Don't reuse one third-page layout across projects, and avoid uniform photo grids. Photos rounded, cut-outs transparent (he hated white cards behind them).
 - Page types in version 3:
   1. Hero: title, short blurb, cut-out products.
   2. Cinematic: one full-page image, a headline and one or two short paragraphs. Dark is fine here.
@@ -208,7 +208,9 @@ Red Light notes:
 - Version 3 uses Blender renders from his STEP file only on the cinematic page, which he has since cut. Not for the hero:
   Haris wants the real white and black prototypes there, cut out on the red `#e8473a` diagonal.
 - The cut cinematic page was: the lit device lying on a dark table, plus an exploded render of the four moulded parts.
-- Version 3 third page follows the two Red Light pages of his older portfolio PDF (version 5): "What I solved" list,
+- Version 3 last page now: white fading to soft pink, dark plum text `#2b1230`, four prototypes growing across the middle, one strip of the
+  three light modes, CAD and mouthpiece as large cut-outs, two stacked photos on the right. No arch, no lights close-up photo.
+- The earlier last page (replaced) followed the two Red Light pages of his older portfolio PDF (version 5): "What I solved" list,
   four prototypes growing in size, CAD and the detached mouthpiece on a dark red arch, shells, laid-out parts,
   lights close up, and a row of red and blue, blue, red. Haris hated the earlier emptier version.
 - Version 2 (reference only) keeps the older photo layouts.
