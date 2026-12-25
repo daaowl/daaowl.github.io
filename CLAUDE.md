@@ -111,11 +111,12 @@ The cloud browser may lack H.264, so an MP4 failure there is not a site bug.
 Chats don't share memory. Record Canva decisions here.
 
 - Old deck `DAHetFCI5uY` "Haris A. B. Ashraf - Product Portfolio" (12 pages): finished. Don't touch it.
-- New style, following a reference PDF portfolio Haris supplied. Three files, kept side by side so he can compare:
+- New style, following a reference PDF portfolio Haris supplied. Three files. **Version 3 is the one to build on** (Haris picked it):
   - Version 1: `DAHet2vLnto` "previous version" (6 pages, two per project).
   - Version 2: `DAHetVHiH1w` "bottle sample" (6 pages, two per project, https://canva.link/0hos534zd5mw6vz).
     Haris found the ARAH and Red Light second pages too empty and liked version 1 better there.
-  - Version 3: `DAHet0JiSZ4` "version 3" (9 pages, three per project). His idea. Waiting for him to pick.
+  - Version 3: `DAHet0JiSZ4` "version 3" (9 pages, three per project). His idea, and his pick.
+    Every new project goes into this file. Versions 1 and 2 are kept for reference only, so don't edit them.
 - Never edit an older version to make a new one. Copy the file first.
 - Projects so far, in order: Inspire water bottle, ARAH, Red Light.
 - Next: other projects, only after Haris says go.
