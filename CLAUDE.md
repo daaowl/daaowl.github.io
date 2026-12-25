@@ -166,8 +166,9 @@ What Haris liked and rejected:
 - No AI-looking sketches or images. Use only his real sketches, photos and renders.
 - Be selective: few images, the same aspect ratio, ones that tell the story. Lots of prototypes are good.
   It should be an articulate portfolio, not a pile of random photos.
-- Version 3 third page: seven bottles overlapped as one group on a yellow circle, with photos of the hand check, caps and base cup.
-  Use the circle only on this page.
+- Version 3 third page: seven bottles overlapped as one group on a yellow circle, with a column of photos on each side
+  (hand check, taken apart, caps, two bottles, base cup). Haris wants this page dense, with no empty space.
+  Use the circle and photo columns only on this page.
 - Bottle page 2 in version 2: teal diagonal, navy bottle running off the bottom with three caps floating above it,
   cap concepts and three prototype photos on the right. Version 3 uses a Blender render of the three bottles in window light.
 
@@ -202,5 +203,6 @@ Digital Photo Album notes:
 - Light blue `#bcd3ea` pages, navy `#14284b` text, orange album. Renders come from his STEP file.
 - The photos on the rendered screens are his own projects.
 - Hero: open and closed album. Cinematic: album on a dark wooden table, about the hinge. Third page: navy diagonal, real album
-  open and closed, photos of the print, the first hinge test and the inside of the case.
+  open and closed, the album switched on, the inside of the case, and the exploded render.
+  Haris rejected the printer, grey hinge test and bare red tray photos here.
 - Never put the STEP files or 2D drawings in this repo.
