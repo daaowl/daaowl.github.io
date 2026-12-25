@@ -243,7 +243,6 @@ li:last-child { margin-bottom: 0; }
 .cap + .g-row { margin-top: var(--s5); }
 .gallery .g-row + .g-row { margin-top: 0; }
 .g-row.cad img { background: var(--white); border: 1px solid var(--line); }
-.g-row.tiles { grid-template-columns: repeat(3, 1fr); }
 .g-row.half { max-width: 720px; }
 .cap { margin: var(--s2) 0 0; font-size: var(--f-sm); color: var(--muted); }
 video { display: block; width: 100%; margin-top: var(--s4); background: #000; border-radius: var(--radius); }
@@ -280,7 +279,6 @@ video { display: block; width: 100%; margin-top: var(--s4); background: #000; bo
   .cols { margin-bottom: var(--s7); }
   .text h2 { margin-top: var(--s7); }
   .g-row { grid-template-columns: 1fr !important; }
-  .g-row.tiles { grid-template-columns: 1fr 1fr !important; }
   .pn { grid-template-columns: 1fr; }
   .foot-in { flex-direction: column; }
 }
