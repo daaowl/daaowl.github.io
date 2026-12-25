@@ -199,7 +199,9 @@ Red Light notes:
 - Version 3 uses Blender renders from his STEP file on the cinematic page only. Not for the hero:
   Haris wants the real white and black prototypes there, cut out on the red `#e8473a` diagonal.
 - Version 3 cinematic page: the lit device lying on a dark table, plus an exploded render of the four moulded parts.
-- Version 3 third page: four prototypes growing in size on a dark red arch, plus a lit photo and a parts photo.
+- Version 3 third page follows the two Red Light pages of his older portfolio PDF (version 5): "What I solved" list,
+  four prototypes growing in size, CAD and the detached mouthpiece on a dark red arch, shells, laid-out parts,
+  lights close up, and a row of red and blue, blue, red. Haris hated the earlier emptier version.
 - Version 2 (reference only) keeps the older photo layouts.
 - Copy kept as general as the site page. No numbers, materials or dimensions, and no competitor teardown photos.
 - The home card uses `img/redlight/card.webp`, a render of his own design. `01.webp` is a supplied concept, so don't use it as the card.
