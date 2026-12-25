@@ -115,10 +115,10 @@ Chats don't share memory. Record Canva decisions here.
   - Version 1: `DAHet2vLnto` "previous version" (6 pages, two per project).
   - Version 2: `DAHetVHiH1w` "bottle sample" (6 pages, two per project, https://canva.link/0hos534zd5mw6vz).
     Haris found the ARAH and Red Light second pages too empty and liked version 1 better there.
-  - Version 3: `DAHet0JiSZ4` "version 3" (9 pages, three per project). His idea, and his pick.
+  - Version 3: `DAHet0JiSZ4` "version 3" (12 pages, three per project). His idea, and his pick.
     Every new project goes into this file. Versions 1 and 2 are kept for reference only, so don't edit them.
 - Never edit an older version to make a new one. Copy the file first.
-- Projects so far, in order: Inspire water bottle, ARAH, Red Light.
+- Projects so far, in order: Inspire water bottle, ARAH, Red Light, Digital Photo Album.
 - Next: other projects, only after Haris says go.
 
 Style, from the bottle pages:
@@ -162,7 +162,16 @@ ARAH notes:
   line-drawn figure. Haris asked for it, and said the colour doesn't have to be black. The real prototype is black.
 
 Red Light notes:
-- Cover: red `#e8473a` diagonal with cut-outs of the white and black version 2 prototypes.
-- Version 3 cinematic page: the glowing tray photo faded into black, with the exploded CAD.
-- Story page 6 in version 2: exploded CAD, four cut-out prototypes in a row, and the glowing tray photo filling the right side.
-- Copy kept as general as the site page. No numbers, and no competitor teardown photos.
+- Version 3 uses Blender renders made from his STEP file. Hero: red `#e8473a` diagonal with the white and black devices.
+- Version 3 cinematic page: the lit device lying on a dark table, plus an exploded render of the four moulded parts.
+- Version 3 prototypes page: four cut-outs on red, then snap ring tests, version 1 taken apart, the unplugged mouthguard and blue mode.
+- Version 2 (reference only) keeps the older photo layouts.
+- Copy kept as general as the site page. No numbers, materials or dimensions, and no competitor teardown photos.
+- The home card uses `img/redlight/card.webp`, a render of his own design. `01.webp` is a supplied concept, so don't use it as the card.
+
+Digital Photo Album notes:
+- Light blue `#bcd3ea` pages, navy `#14284b` text, orange album. Renders come from his STEP file.
+- The photos on the rendered screens are his own projects.
+- Hero: open and closed album. Cinematic: album on a dark wooden table, about the hinge. Prototypes: hinge tests, spine,
+  battery housing, first album, second album, finished one.
+- Never put the STEP files or 2D drawings in this repo.
