@@ -129,11 +129,13 @@ Chats don't share memory. Record Canva decisions here.
   - Version 1: `DAHet2vLnto` "previous version" (6 pages, two per project).
   - Version 2: `DAHetVHiH1w` "bottle sample" (6 pages, two per project, https://canva.link/0hos534zd5mw6vz).
     Haris found the ARAH and Red Light second pages too empty and liked version 1 better there.
-  - Version 3: `DAHet0JiSZ4` "version 3" (12 pages, three per project). His idea, and his pick.
+  - Version 3: `DAHet0JiSZ4` "version 3" (9 pages: bottle 3, ARAH 2, Red Light 2, Photo Album 2). His idea, and his pick.
     Every new project goes into this file. Versions 1 and 2 are kept for reference only, so don't edit them.
 - Never edit an older version to make a new one. Copy the file first.
 - Projects so far, in order: Inspire water bottle, ARAH, Red Light, Digital Photo Album.
 - Next: other projects, only after Haris says go.
+  - 4-in-1 Games Set: previews shown, not approved. He didn't ask for a rebuilt green box. Use the real black box, or his STEP file if he sends it.
+  - Breathing trainer: parked until he sends the file. Third page like the bottle's, with fewer similar photos.
 
 Style, from the bottle pages:
 - Page 1588 x 1123. Font `YAFdJvSyp_k,3`.
@@ -141,7 +143,11 @@ Style, from the bottle pages:
 - Title 148px bold white, line height 1.05, letter spacing -0.03, at (64,44). Blurb 22px.
   Photos radius 22. No status, version or year pills ("Prototyped", "2025"): Haris doesn't want them.
 - Each project gets its own accent. ARAH uses an amber hero page `#eeb04c`, petrol blue `#123540` for the title.
-- Version 3 has three pages per project:
+- Not every project needs all three page types. Haris cut the yellow ARAH hero and the Red Light and Photo Album cinematic pages.
+  When he says "add", keep everything already on the page. Show a mockup in chat before changing Canva.
+- Cinematic doesn't mean window light. It got repetitive, so take the idea from the product's own story.
+- Don't reuse one third-page layout: Red Light's copies the old ARAH one (list and shape left, photo block right).
+- Page types in version 3:
   1. Hero: title, short blurb, cut-out products.
   2. Cinematic: one full-page image, a headline and one or two short paragraphs. Dark is fine here.
   3. How it was built: his strongest material. Never title or name this page "Prototypes" or "Prototyping".
@@ -185,20 +191,23 @@ ARAH notes:
 - Left out on purpose: employer name and logo, PCB orders and prices, competitor photos, and
   unbacked claims (sweat resistance, weight, user trials).
 - Version 3 cinematic page: Blender render of the lit device on a figure in the dark.
-- Version 3 third page follows the ARAH page of his own older portfolio PDF (version 5), which he prefers:
+- The first version 3 third page (since replaced) followed the ARAH page of his own older portfolio PDF (version 5), which he prefers:
   exploded drawing on a pale V down the left, short "What I solved" list, black render, green CAD, 3D body strip,
   back straps, warm and white light photos, and a large photo of the client wearing it, captioned "My client wearing it."
   Don't bring back the four grey hinge side views. For other third pages, check that PDF's layout first.
   The LED-board and diffuser photos (old `boards-in`, `boards-lid`) cut off the right arm tip, so don't cut those out.
 - Story page 4 in version 2: full amber page, sketches drawn on the colour, concept cut-outs, two photos, and a large
   exploded render from his Blender file on the right.
-- The hero (the ARAH cover and the site lead image) is a Blender render from his file: petrol blue device and straps on a
+- The old hero (the site lead image, no longer in version 3) is a Blender render from his file: petrol blue device and straps on a
   line-drawn figure. Haris asked for it, and said the colour doesn't have to be black. The real prototype is black.
+- Version 3 now: the dark page carries the ARAH name and opens the project. The third page is petrol blue `#1c4d5c` with one
+  huge amber V across the whole page, the line figure cut out at the top and a large exploded drawing. He finds plain yellow
+  backgrounds ugly. The black render and green CAD were dropped from it.
 
 Red Light notes:
-- Version 3 uses Blender renders from his STEP file on the cinematic page only. Not for the hero:
+- Version 3 uses Blender renders from his STEP file only on the cinematic page, which he has since cut. Not for the hero:
   Haris wants the real white and black prototypes there, cut out on the red `#e8473a` diagonal.
-- Version 3 cinematic page: the lit device lying on a dark table, plus an exploded render of the four moulded parts.
+- The cut cinematic page was: the lit device lying on a dark table, plus an exploded render of the four moulded parts.
 - Version 3 third page follows the two Red Light pages of his older portfolio PDF (version 5): "What I solved" list,
   four prototypes growing in size, CAD and the detached mouthpiece on a dark red arch, shells, laid-out parts,
   lights close up, and a row of red and blue, blue, red. Haris hated the earlier emptier version.
