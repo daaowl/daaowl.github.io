@@ -74,6 +74,10 @@ Use the CSS variables in `style.css`. Don't add one-off values.
   `top` on a card thumb anchors the crop to the top.
 - Galleries: `.g-row` rows of 2 or 3 at equal height. Set `grid-template-columns` to each
   image's width/height ratio in `fr`. No masonry, no lone leftover image.
+- Be selective. Haris hates photo dumps. One strong lead render, then one row per step, about 12 to 20 images a page.
+  Skip near-duplicates and anything that doesn't move the story on. Don't upload images that no page uses;
+  the ones dropped in December 2026 are in the git history.
+- When a better render is made for Canva, bring it to the site too. Lead images need the subject centred, since no text sits over them.
 - Video: MP4 plus WebM, poster frame, normal controls, no autoplay.
 
 ## Copy
@@ -102,6 +106,7 @@ The cloud browser may lack H.264, so an MP4 failure there is not a site bug.
 - More projects are coming.
 - 3D model viewers for projects: planned for later. Don't start until asked.
 - Only the breathing trainer, red light, album, bottle and dispenser pages list Role and Tools. The other eight need that info from Haris.
+- The dispenser page still leads with CAD. It has no proper render, because no STEP or Blender file has been supplied.
 - Red light and album pages: keep them general, as they are now. Ask Haris before adding technical detail or numbers.
 - The breathing trainer page says six resistance settings, read from the wheel's 1 to 6
   numbering in photos. Not confirmed.
