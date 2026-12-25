@@ -166,8 +166,10 @@ What Haris liked and rejected:
 - No AI-looking sketches or images. Use only his real sketches, photos and renders.
 - Be selective: few images, the same aspect ratio, ones that tell the story. Lots of prototypes are good.
   It should be an articulate portfolio, not a pile of random photos.
-- Version 3 third page: seven bottles overlapped as one group on a yellow circle, with a column of photos on each side
-  (hand check, taken apart, caps, two bottles, base cup). Haris wants this page dense, with no empty space.
+- Version 3 third page: seven bottles overlapped as one group on a yellow circle, with a column of photos on each side.
+  Left: caps on white, two bottles with spare caps. Right, all the same size: caps on the mat, two bottles, base cup.
+  Captions must say what the photo shows. He rejected "Size checked in the hand", "Every part comes off" and
+  "Two colours, one design". Show him a preview in chat before changing this page. Haris wants this page dense, with no empty space.
   Use the circle and photo columns only on this page.
 - Bottle page 2 in version 2: teal diagonal, navy bottle running off the bottom with three caps floating above it,
   cap concepts and three prototype photos on the right. Version 3 uses a Blender render of the three bottles in window light.
