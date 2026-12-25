@@ -208,8 +208,10 @@ Red Light notes:
 
 Digital Photo Album notes:
 - Light blue `#bcd3ea` pages, navy `#14284b` text, orange album. Renders come from his STEP file.
-- The photos on the rendered screens are his own projects.
-- Hero: open and closed album. Cinematic: album on a dark wooden table, about the hinge. Third page: navy diagonal, real album
+- The photos on the rendered screens are his own projects,
+  one product per photo on a flat colour. No busy crops.
+- Hero: one Blender scene, open album standing behind a closed one, real shadows on light blue. Cinematic: open album standing
+  in window light on deep blue, about the hinge. Haris hated the earlier flat renders and the dark wooden table. Third page: navy diagonal, real album
   open and closed, the album switched on, the inside of the case, and the exploded render.
   Haris rejected the printer, grey hinge test and bare red tray photos here.
 - Never put the STEP files or 2D drawings in this repo.
