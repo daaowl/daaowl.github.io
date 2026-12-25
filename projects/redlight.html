@@ -24,213 +24,94 @@
 </section>
 <main class="project">
 <div class="wrap">
-<figure class="lead-img"><img src="../img/redlight/lead.webp" alt="Three version 2 prototypes with clear mouthpieces, and spare clear parts"></figure>
+<figure class="lead-img"><img src="../img/redlight/hero.webp" alt="Render of the device lying on a dark table with its mouthguard lit red"></figure>
 
 <div class="text">
 <h2>Overview</h2>
 <p>A handheld device with a mouthpiece that shines red light on the teeth, gums, lips and the inside of the mouth. It is rechargeable and has a small display and one button. I took it from a supplied concept through a proof of concept and two full versions.</p>
-
 <h2>The problem</h2>
 <p>The LEDs sit inside a part that goes in the mouth, so that part has to be clear, comfortable and small, with the electronics sealed in. The boards have to bend to follow the curve of the teeth and lips. Everything else, including the battery, main board, display and charging port, has to fit in a body you can hold in one hand.</p>
-
 <h2>Process</h2>
-
-<h3>Starting point</h3>
-<p>The concept set the overall shape: a round body, a mouthpiece that lights up, a hidden display and a single button. My job was to turn that into parts that fit together, seal and work.</p>
-</div>
-<div class="g-row cad" style="grid-template-columns:1.200fr 1.200fr">
-  <img src="../img/redlight/34.webp" alt="Concept render from the front with the mouthpiece lit red" loading="lazy">
-  <img src="../img/redlight/35.webp" alt="Concept render from the back with the charging port" loading="lazy">
-</div>
-<p class="cap">The starting concept</p>
-
-<div class="text">
-<h3>Existing devices</h3>
-<p>I took apart two light therapy mouthpieces already on the market to see how their housings, boards and mouthpieces fit together.</p>
-</div>
-
-<div class="g-row" style="grid-template-columns:1.464fr 1.244fr">
-  <img src="../img/redlight/41.webp" alt="Existing gold light therapy device with its mouthpiece removed" loading="lazy">
-  <img src="../img/redlight/42.webp" alt="Existing white light therapy device with a clear mouthpiece" loading="lazy">
-</div>
-
-<div class="g-row" style="grid-template-columns:1.604fr 1.832fr">
-  <img src="../img/redlight/43.webp" alt="Gold device taken apart into housing, battery, boards, cover and mouthpiece" loading="lazy">
-  <img src="../img/redlight/44.webp" alt="White device taken apart into housing, battery, board and mouthpiece" loading="lazy">
-</div>
-
-<p class="cap">Other companies' products, taken apart for research</p>
-
-<div class="text">
 <h3>Proof of concept</h3>
 <p>The first goal was to show that the idea worked. I printed the housing and mouth tray in PLA and PETG. The first snap fits kept chipping, so I tested them on short ring sections and reprinted until they held. The finished prototype ran on its own battery, with a 10-minute timer on the display.</p>
 </div>
 
-<div class="g-row" style="grid-template-columns:1.334fr 0.750fr 0.750fr">
-  <img src="../img/redlight/23.webp" alt="First working prototype with the red LEDs on" loading="lazy">
-  <img src="../img/redlight/24.webp" alt="First prototype held in hand, with the timer showing on the display" loading="lazy">
+<div class="g-row" style="grid-template-columns:0.750fr 0.750fr 1.334fr">
   <img src="../img/redlight/25.webp" alt="Test prints of the snap fits and mouth tray" loading="lazy">
+  <img src="../img/redlight/24.webp" alt="First prototype held in hand, with the timer showing on the display" loading="lazy">
+  <img src="../img/redlight/23.webp" alt="First working prototype with the red LEDs on" loading="lazy">
 </div>
 
-<p class="cap">The first working prototype, and the test prints behind it</p>
+<p class="cap">Snap fit test rings, then the first working prototype</p>
 
 <div class="text">
+
 <h3>Version 1</h3>
-<p>I rebuilt the CAD with the final product in mind. The body splits into an upper and lower housing, and the mouth tray locks in between them. LEDs behind the tray light the lips, and a flexible board inside the tray lights the teeth and gums.</p>
-<p>The first layout had a detachable tongue light. It added bulk and another joint to seal, so it was later replaced with a single light fixed in the tray.</p>
+<p>I rebuilt the CAD with the final product in mind. The body splits into an upper and lower housing, and the mouth tray locks in between them. LEDs behind the tray light the lips, and a flexible board inside the tray lights the teeth and gums. The display sits behind a membrane, so it only shows when it is lit.</p>
+<p>The first layout had a detachable tongue light. It added bulk and another joint to seal, so a single light fixed in the tray replaced it.</p>
 </div>
 
-<div class="g-row cad" style="grid-template-columns:1.850fr 1.520fr">
-  <img src="../img/redlight/03.webp" alt="Exploded CAD view with labelled parts" loading="lazy">
-  <img src="../img/redlight/26.webp" alt="CAD of the mouth tray with the detachable tongue light" loading="lazy">
-</div>
-
-<div class="g-row" style="grid-template-columns:1.333fr 0.638fr 0.750fr">
-  <img src="../img/redlight/27.webp" alt="Clear mouth tray lit up, with the tongue light plugged in" loading="lazy">
-  <img src="../img/redlight/38.webp" alt="Version 1 with the clear tray and detachable tongue light" loading="lazy">
+<div class="g-row" style="grid-template-columns:1.408fr 0.750fr">
+  <img src="../img/redlight/17.webp" alt="Parts of the first version laid out: housing halves, circuit board, battery and clear mouth tray" loading="lazy">
   <img src="../img/redlight/39.webp" alt="Tray and tongue light glowing red in the dark" loading="lazy">
 </div>
-<p class="cap">The tray with the detachable tongue light</p>
 
-<div class="g-row" style="grid-template-columns:1.039fr 1.485fr">
-  <img src="../img/redlight/02.webp" alt="Mouth tray lit with red LEDs" loading="lazy">
-  <img src="../img/redlight/36.webp" alt="CAD of version 1 with the fixed light in the tray" loading="lazy">
-</div>
-<p class="cap">The fixed light that replaced it</p>
+<p class="cap">Version 1 taken apart, and the tray lit with the tongue light in place</p>
 
 <div class="text">
+
 <h3>Sealing</h3>
 <p>The button and the charging port were the two openings in the body. I put an O-ring around the button and tested it in small printed housings before adding it to the full part. The charging port was changed to a sealed USB-C connector.</p>
 </div>
 
-<div class="g-row" style="grid-template-columns:1.329fr 1.067fr 1.360fr">
+<div class="g-row" style="grid-template-columns:1.329fr 1.067fr">
   <img src="../img/redlight/28.webp" alt="Button and its housing with an O-ring" loading="lazy">
   <img src="../img/redlight/29.webp" alt="Sealed USB-C port and its test housing" loading="lazy">
-  <img src="../img/redlight/30.webp" alt="CAD of the upper housing with the button seat" loading="lazy">
 </div>
+
+<p class="cap">Button with its O-ring, and the sealed port with its test housing</p>
 
 <div class="text">
-<h3>Electronics and assembly</h3>
-<p>Version 1 has a round main board with the display and button on it, and two flexible LED boards, one for the lips and one for the teeth. I checked the board shapes with paper cut-outs in printed housings before they were made. The display sits behind a membrane, so it only shows when it is lit.</p>
-</div>
 
-<div class="g-row" style="grid-template-columns:1.518fr 0.750fr">
-  <img src="../img/redlight/37.webp" alt="CAD of version 1 opened to show the main board" loading="lazy">
-  <img src="../img/redlight/40.webp" alt="Two main boards and two flexible LED boards" loading="lazy">
-</div>
-
-<div class="g-row" style="grid-template-columns:1.408fr 0.906fr">
-  <img src="../img/redlight/17.webp" alt="Parts of the first version laid out: housing halves, circuit board, battery and clear mouth tray" loading="lazy">
-  <img src="../img/redlight/05.webp" alt="Printed housing halves, one with the circuit board and one with the battery" loading="lazy">
-</div>
-
-<div class="g-row" style="grid-template-columns:1.153fr 1.427fr">
-  <img src="../img/redlight/18.webp" alt="Clear mouth tray with the flexible LED board and wiring" loading="lazy">
-  <img src="../img/redlight/22.webp" alt="Front of the clear mouth tray with the LEDs visible inside" loading="lazy">
-</div>
-
-<div class="g-row" style="grid-template-columns:0.5625fr 1.7778fr">
-  <div><video poster="../img/redlight/teardown-poster.webp" aria-label="Taking the prototype apart" controls muted playsinline preload="none">
-    <source src="../img/redlight/teardown.webm" type="video/webm">
-    <source src="../img/redlight/teardown.mp4" type="video/mp4">
-  </video><p class="cap">Taking the prototype apart</p></div>
-  <div><video poster="../img/redlight/demo-poster.webp" aria-label="Turning it on and off" controls muted playsinline preload="none">
-    <source src="../img/redlight/demo.webm" type="video/webm">
-    <source src="../img/redlight/demo.mp4" type="video/mp4">
-  </video><p class="cap">Turning it on and off</p></div>
-</div>
-
-<div class="g-row" style="grid-template-columns:0.829fr 0.700fr 0.802fr">
-  <img src="../img/redlight/04.webp" alt="Prototype held in hand with the mouth tray and display lit" loading="lazy">
-  <img src="../img/redlight/19.webp" alt="Black printed housing with the clear mouth tray attached" loading="lazy">
-  <img src="../img/redlight/20.webp" alt="Five black 3D-printed housing halves" loading="lazy">
-</div>
-
-<div class="text">
 <h3>Version 2</h3>
-<p>Version 2 has a smaller body and a smaller main board. The push button was still hard to seal, so it became a touch button under a flat surface with only a slight indent to mark it. It also switches between light modes, including blue.</p>
+<p>Version 2 has a smaller body and a smaller main board. The push button was still hard to seal, so it became a touch button under a flat surface with a slight indent to mark it.</p>
+<p>The mouthguard now plugs in with a USB-C connector, so it can be taken off to clean or replaced on its own. It is designed to be silicone, moulded over the flexible LED boards.</p>
 </div>
 
-<div class="g-row cad" style="grid-template-columns:1.443fr 1.250fr">
-  <img src="../img/redlight/31.webp" alt="CAD of version 2 from the front" loading="lazy">
-  <img src="../img/redlight/32.webp" alt="CAD of version 2 with the mouthguard removed, showing the USB-C socket" loading="lazy">
-</div>
-
-<div class="text">
-<h3>Detachable mouthguard</h3>
-<p>The mouthguard now plugs into the body with a USB-C connector, so it can be taken off to clean or replaced on its own. I made it shorter and rounded the ends so it sits better in the mouth. It is designed to be silicone, moulded over the flexible LED boards.</p>
-<p>The first mount for the lip LEDs didn't work, so I redesigned it and printed it again.</p>
-</div>
-
-<div class="g-row cad" style="grid-template-columns:1.585fr 0.998fr">
-  <img src="../img/redlight/08.webp" alt="Exploded CAD view with numbered parts" loading="lazy">
-  <img src="../img/redlight/33.webp" alt="See-through CAD of the version 2 mouthguard" loading="lazy">
-</div>
-
-<p class="cap">1 Upper housing, 2 Main board, 3 Battery, 4 Lower housing, 5 Clear window, 6 Mouthguard, 7 Lip LED board</p>
-
-<div class="g-row" style="grid-template-columns:1.333fr 1.137fr">
-  <img src="../img/redlight/11.webp" alt="Opened prototype showing the circuit board, display and flexible LED board" loading="lazy">
-  <img src="../img/redlight/12.webp" alt="Flexible LED board fitted in the mouthpiece, with a plug connector" loading="lazy">
-</div>
-
-<div class="g-row" style="grid-template-columns:1.323fr 0.986fr 1.317fr">
-  <img src="../img/redlight/13.webp" alt="Closed white housing next to the opened mouthpiece" loading="lazy">
+<div class="g-row" style="grid-template-columns:1.776fr 0.986fr">
+  <img src="../img/redlight/lead.webp" alt="Three version 2 prototypes with clear mouthpieces, and spare clear parts" loading="lazy">
   <img src="../img/redlight/47.webp" alt="Version 2 with the mouthguard unplugged, showing its USB-C connector" loading="lazy">
-  <img src="../img/redlight/21.webp" alt="Socket in the housing where the mouthpiece plugs in" loading="lazy">
 </div>
+
+<p class="cap">Three version 2 prototypes, and one with its mouthguard unplugged</p>
 
 <div class="text">
-<h3>Prototypes</h3>
-<p>I printed the housings in several rounds to check the fit of the smaller board, the display and the mouthguard.</p>
-</div>
 
-<div class="g-row" style="grid-template-columns:1.139fr 0.967fr 0.822fr 0.784fr">
-  <img src="../img/redlight/14.webp" alt="Orange 3D-printed housing" loading="lazy">
-  <img src="../img/redlight/15.webp" alt="Black housing held in hand" loading="lazy">
-  <img src="../img/redlight/16.webp" alt="Black housing with the clear mouthpiece attached" loading="lazy">
-  <img src="../img/redlight/10.webp" alt="Printed housings, mouthpieces and electronics laid out" loading="lazy">
-</div>
-
-<div class="text">
 <h3>Light modes</h3>
 <p>Version 2 runs in red, blue or both together. The lip LEDs and the mouthguard change at the same time, and the lip LEDs stay on when the mouthguard is unplugged.</p>
 </div>
 
-<div class="g-row" style="grid-template-columns:1.123fr 1.333fr 1.333fr">
-  <img src="../img/redlight/07.webp" alt="Version 2 with red light on" loading="lazy">
+<div class="g-row" style="grid-template-columns:1.333fr 1.778fr">
   <img src="../img/redlight/46.webp" alt="Version 2 with blue light on" loading="lazy">
-  <img src="../img/redlight/45.webp" alt="Version 2 with red and blue light on together" loading="lazy">
+  <video poster="../img/redlight/modes-poster.webp" aria-label="Switching between the light modes and unplugging the mouthguard" controls muted playsinline preload="none">
+    <source src="../img/redlight/modes.webm" type="video/webm">
+    <source src="../img/redlight/modes.mp4" type="video/mp4">
+  </video>
 </div>
 
-<p class="cap">Red, blue and mixed</p>
-
-<video poster="../img/redlight/modes-poster.webp" aria-label="Switching between the light modes and unplugging the mouthguard" controls muted playsinline preload="none">
-  <source src="../img/redlight/modes.webm" type="video/webm">
-  <source src="../img/redlight/modes.mp4" type="video/mp4">
-</video>
-<p class="cap">Switching modes, then unplugging the mouthguard</p>
+<p class="cap">Blue mode, and a video of the modes switching</p>
 
 <div class="text">
+
 <h3>Parts for moulding</h3>
 <p>The latest CAD has four moulded parts: two housings, the clear window and the mouthguard. I made a drawing for each one, and the housings are drawn for injection moulding.</p>
 </div>
 
-<div class="g-row cad" style="grid-template-columns:1fr">
+<div class="g-row cad" style="grid-template-columns:2.000fr">
   <img src="../img/redlight/49.webp" alt="Exploded render of the front housing, back housing, clear window and mouthguard" loading="lazy">
 </div>
 
 <div class="text">
-<h2>Features</h2>
-<ul>
-  <li>Red light for the teeth, gums, lips and inside of the mouth</li>
-  <li>A blue light mode</li>
-  <li>A detachable mouthguard with a USB-C connector</li>
-  <li>A touch button with no moving parts</li>
-  <li>A display that is hidden when off</li>
-  <li>A rechargeable battery</li>
-</ul>
-
 <h2>Result and next steps</h2>
 <p>Both versions were built as working prototypes, and all the boards fit in the smaller version 2 body. The drawings for the moulded parts are done. Still to do before it can be manufactured:</p>
 <ul>
@@ -242,7 +123,7 @@
 </div>
 </main>
 <section class="pn-band">
-  <div class="wrap pn"><a class="pn-card prev" href="../projects/bottle.html"><span class="pn-thumb"><img src="../img/bottle/card.webp" alt="" loading="lazy"></span><span class="pn-text"><span class="pn-label">Previous project</span><span class="pn-title">Water Bottle with Writing Panel</span></span></a><a class="pn-card next" href="../projects/dispenser.html"><span class="pn-thumb"><img src="../img/dispenser/card.webp" alt="" loading="lazy"></span><span class="pn-text"><span class="pn-label">Next project</span><span class="pn-title">Wearable Drinks Dispenser</span></span></a></div>
+  <div class="wrap pn"><a class="pn-card prev" href="../projects/bottle.html"><span class="pn-thumb"><img src="../img/bottle/card.webp" alt="" loading="lazy"></span><span class="pn-text"><span class="pn-label">Previous project</span><span class="pn-title">Inspire Water Bottle</span></span></a><a class="pn-card next" href="../projects/dispenser.html"><span class="pn-thumb"><img src="../img/dispenser/card.webp" alt="" loading="lazy"></span><span class="pn-text"><span class="pn-label">Next project</span><span class="pn-title">Wearable Drinks Dispenser</span></span></a></div>
 </section>
 <footer class="foot">
   <div class="wrap foot-in">
