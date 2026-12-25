@@ -30,7 +30,8 @@ generator scripts were never committed, so edit the HTML directly.
 Header and footer markup is copied into every page. Change it in all of them.
 
 Project order, which also sets the previous/next links (they loop):
-breathing-trainer, vest, arah, rolli, album, bottle, redlight, dispenser, games, mask, vcrs, rachio, bathtub.
+bottle, redlight, arah, album, breathing-trainer, rolli, dispenser, games, vest, vcrs, mask, rachio, bathtub.
+Most impressive first, bottle at the top. Haris asked for this order by quality.
 The breathing trainer page keeps its images in `img/breathing/`.
 
 ## Design direction
@@ -69,6 +70,12 @@ Use the CSS variables in `style.css`. Don't add one-off values.
 ## Images
 
 - WebP, lazy-loaded below the fold, with real alt text for content photos.
+- Wrong crops are what Haris hates most. The whole prototype must be in frame, centred, and fill most of it.
+  No cut-off products, no big empty areas. Check every image by eye at 390px and 1440px.
+- For each version show the complete assembled prototype first, then the parts.
+- Every photo must make sense in two seconds. No photos of loose parts that explain nothing.
+  Never use the bottle base lids photo (old `img/bottle/35.webp`) again.
+- Lead images keep their shape on phones. Use `whole` on `.lead-img` for a photo that isn't 16:9.
 - Cards 4:3, lead images 16:9, prototype tiles 1:1.
 - Renders on a plain or transparent background: add `fit` to the wrapper (contain plus padding).
   `top` on a card thumb anchors the crop to the top.
@@ -112,6 +119,8 @@ The cloud browser may lack H.264, so an MP4 failure there is not a site bug.
   numbering in photos. Not confirmed.
 
 ## Canva portfolio (separate from the website)
+
+Haris says version 3 has many wrong crops too. He said not to touch Canva for now, so wait until he asks.
 
 Chats don't share memory. Record Canva decisions here.
 
