@@ -185,7 +185,10 @@ ARAH notes:
 - Left out on purpose: employer name and logo, PCB orders and prices, competitor photos, and
   unbacked claims (sweat resistance, weight, user trials).
 - Version 3 cinematic page: Blender render of the lit device on a figure in the dark.
-- Version 3 third page: pale V behind the finished prototype, two early prototypes, the worn photo and the hinge CAD.
+- Version 3 third page follows the ARAH page of his own older portfolio PDF (version 5), which he prefers:
+  exploded drawing on a pale V down the left, short "What I solved" list, black render, green CAD, 3D body strip,
+  back straps, warm and white light photos, and a large photo of the client wearing it, captioned "My client wearing it."
+  Don't bring back the four grey hinge side views. For other third pages, check that PDF's layout first.
   The LED-board and diffuser photos (old `boards-in`, `boards-lid`) cut off the right arm tip, so don't cut those out.
 - Story page 4 in version 2: full amber page, sketches drawn on the colour, concept cut-outs, two photos, and a large
   exploded render from his Blender file on the right.
