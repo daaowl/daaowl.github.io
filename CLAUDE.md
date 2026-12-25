@@ -145,10 +145,13 @@ Style, from the bottle pages:
   1. Hero: title, short blurb, cut-out products.
   2. Cinematic: one full-page image, a headline and one or two short paragraphs. Dark is fine here.
   3. How it was built: his strongest material. Never title or name this page "Prototypes" or "Prototyping".
-     Big line-up of real prototypes, backgrounds removed, on the full project colour. Lots of prototypes, no captions.
-     Headline and one short paragraph top left, extras top right (caps, lit devices, rounded photos of it worn).
-     Whole products only, nothing cut by the page edge. Fill the page.
-     Rejected: small captioned photos with empty space, and edge-to-edge tiles of raw green cutting-mat photos ("ugly").
+     Project colour plus one big shape behind the products, a different shape for each project. Flat colour alone looked plain.
+     One large focal product or group, backgrounds removed. Around it, two or three rounded photos with their backgrounds kept.
+     Every photo has a reason to be there and one short line saying it. No reason, no photo.
+     Near-identical prototypes never stand side by side. Group them as one overlapping cluster, or vary size and angle.
+     Whole products only, nothing cut by the page edge or by the source photo. Headline top left. Fill the page.
+     Rejected: edge-to-edge tiles of raw green cutting-mat photos ("ugly"), flat line-ups of near-twins,
+     and small captioned photos floating in empty space.
 - Copy sells Haris to clients: one end-to-end designer who takes an idea to an Amazon-ready product.
   No process headlines such as "From CAD to a full print". Don't claim a product is on sale unless he confirms it.
 - The pages need real text. Haris said the reference portfolio "isn't empty with zero text".
@@ -163,6 +166,8 @@ What Haris liked and rejected:
 - No AI-looking sketches or images. Use only his real sketches, photos and renders.
 - Be selective: few images, the same aspect ratio, ones that tell the story. Lots of prototypes are good.
   It should be an articulate portfolio, not a pile of random photos.
+- Version 3 third page: seven bottles overlapped as one group on a yellow circle, with photos of the hand check, caps and base cup.
+  Use the circle only on this page.
 - Bottle page 2 in version 2: teal diagonal, navy bottle running off the bottom with three caps floating above it,
   cap concepts and three prototype photos on the right. Version 3 uses a Blender render of the three bottles in window light.
 
@@ -177,6 +182,8 @@ ARAH notes:
 - Left out on purpose: employer name and logo, PCB orders and prices, competitor photos, and
   unbacked claims (sweat resistance, weight, user trials).
 - Version 3 cinematic page: Blender render of the lit device on a figure in the dark.
+- Version 3 third page: pale V behind the finished prototype, two early prototypes, the worn photo and the hinge CAD.
+  The LED-board and diffuser photos (old `boards-in`, `boards-lid`) cut off the right arm tip, so don't cut those out.
 - Story page 4 in version 2: full amber page, sketches drawn on the colour, concept cut-outs, two photos, and a large
   exploded render from his Blender file on the right.
 - The hero (the ARAH cover and the site lead image) is a Blender render from his file: petrol blue device and straps on a
@@ -186,7 +193,7 @@ Red Light notes:
 - Version 3 uses Blender renders from his STEP file on the cinematic page only. Not for the hero:
   Haris wants the real white and black prototypes there, cut out on the red `#e8473a` diagonal.
 - Version 3 cinematic page: the lit device lying on a dark table, plus an exploded render of the four moulded parts.
-- Version 3 third page: line-up of five prototypes on red, with two lit version 2 devices above.
+- Version 3 third page: four prototypes growing in size on a dark red arch, plus a lit photo and a parts photo.
 - Version 2 (reference only) keeps the older photo layouts.
 - Copy kept as general as the site page. No numbers, materials or dimensions, and no competitor teardown photos.
 - The home card uses `img/redlight/card.webp`, a render of his own design. `01.webp` is a supplied concept, so don't use it as the card.
@@ -194,6 +201,6 @@ Red Light notes:
 Digital Photo Album notes:
 - Light blue `#bcd3ea` pages, navy `#14284b` text, orange album. Renders come from his STEP file.
 - The photos on the rendered screens are his own projects.
-- Hero: open and closed album. Cinematic: album on a dark wooden table, about the hinge. Third page: real album
-  open and closed, printed hinge, inside of the case, first prototype.
+- Hero: open and closed album. Cinematic: album on a dark wooden table, about the hinge. Third page: navy diagonal, real album
+  open and closed, photos of the print, the first hinge test and the inside of the case.
 - Never put the STEP files or 2D drawings in this repo.
