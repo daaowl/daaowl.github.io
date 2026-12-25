@@ -20,9 +20,10 @@ pricing, private messages or a phone number in any file here.
 Plain static HTML, CSS and JS. No framework, build step or web fonts. The old
 generator scripts were never committed, so edit the HTML directly.
 
-- `index.html`: header, hero, info strip, Selected work, Prototypes, About, contact banner, footer
+- `index.html`: hero line-up, a colour section plus a prototype band for each of the top four, More projects list, About, contact, footer.
+  Styled by `home.css` only. Its images are in `img/home/`.
 - `projects/<slug>.html`: one page per project
-- `style.css`: all styles, design tokens at the top
+- `style.css`: styles for the project pages, design tokens at the top
 - `main.js`: click a photo to enlarge it (`<dialog class="viewer">`)
 - `img/<slug>/NN.webp`: project images; `img/lab/`: Prototypes section
 - `.nojekyll`: keep it
@@ -44,7 +45,11 @@ What was tried:
 2. Bare Helvetica on white with no decoration: rejected as too simple.
 3. Studio style with huge type and offset images: rejected. Version 2 was better, minus the white background.
 4. Version 2 on warm off-white, plus a header, banners, section bands and footer: good, but the spacing was uneven.
-5. The same layout on a strict spacing, type and grid system: **current**. Build on this one.
+5. The same layout on a strict spacing, type and grid system: still used on the project pages.
+6. Home page rebuilt in December 2026 to match the Canva portfolio: huge type, one full-colour section per product,
+   cut-outs, then a band of real prototypes. Case studies open only from a button. **Current for the home page.**
+   Haris wants only strong renders and prototype photos there. The weaker nine projects are a plain text list.
+   The design system below covers the project pages. They keep the old look until he asks for a restyle.
 
 Don't bring back: numbered sections or cards, monospace labels, `//` comment labels,
 pill chips, gradient or grid-paper backgrounds, stat rows, decorative arrows,
@@ -101,7 +106,7 @@ Use the CSS variables in `style.css`. Don't add one-off values.
 2. Copy an existing page such as `projects/rolli.html`. For a long case study, copy `projects/breathing-trainer.html`.
 3. Page order: title banner (breadcrumb, h1, subtitle, facts), lead image, Overview plus
    Challenges panel, gallery, previous/next cards.
-4. Add a card to `index.html` and fix the previous/next links on both neighbouring pages.
+4. Add it to the More projects list in `index.html` and fix the previous/next links on both neighbouring pages.
 
 ## Check before pushing
 
@@ -129,11 +134,13 @@ Chats don't share memory. Record Canva decisions here.
   - Version 1: `DAHet2vLnto` "previous version" (6 pages, two per project).
   - Version 2: `DAHetVHiH1w` "bottle sample" (6 pages, two per project, https://canva.link/0hos534zd5mw6vz).
     Haris found the ARAH and Red Light second pages too empty and liked version 1 better there.
-  - Version 3: `DAHet0JiSZ4` "version 3" (12 pages, three per project). His idea, and his pick.
+  - Version 3: `DAHet0JiSZ4` "version 3" (9 pages: bottle 3, ARAH 2, Red Light 2, Photo Album 2). His idea, and his pick.
     Every new project goes into this file. Versions 1 and 2 are kept for reference only, so don't edit them.
 - Never edit an older version to make a new one. Copy the file first.
 - Projects so far, in order: Inspire water bottle, ARAH, Red Light, Digital Photo Album.
 - Next: other projects, only after Haris says go.
+  - 4-in-1 Games Set: previews shown, not approved. He didn't ask for a rebuilt green box. Use the real black box, or his STEP file if he sends it.
+  - Breathing trainer: parked until he sends the file. Third page like the bottle's, with fewer similar photos.
 
 Style, from the bottle pages:
 - Page 1588 x 1123. Font `YAFdJvSyp_k,3`.
@@ -141,14 +148,25 @@ Style, from the bottle pages:
 - Title 148px bold white, line height 1.05, letter spacing -0.03, at (64,44). Blurb 22px.
   Photos radius 22. No status, version or year pills ("Prototyped", "2025"): Haris doesn't want them.
 - Each project gets its own accent. ARAH uses an amber hero page `#eeb04c`, petrol blue `#123540` for the title.
-- Version 3 has three pages per project:
+- Not every project needs all three page types. Haris cut the yellow ARAH hero and the Red Light and Photo Album cinematic pages.
+  When he says "add", keep everything already on the page. Show a mockup in chat before changing Canva.
+- Cinematic doesn't mean window light. It got repetitive, so take the idea from the product's own story.
+- Don't reuse one third-page layout across projects, and avoid uniform photo grids. Photos rounded, cut-outs transparent (he hated white cards behind them).
+- Last pages of the bottle, Red Light and Photo Album are white with a soft fade of the project colour in one corner, dark text
+  and soft shadows on the cut-outs. The album keeps its navy diagonal, the bottle keeps its yellow circle. ARAH stays petrol blue
+  on purpose: Haris saw it in white and chose bottle only. Covers stay in full colour.
+- Red Light is sealed against water. Haris confirmed it.
+- Page types in version 3:
   1. Hero: title, short blurb, cut-out products.
   2. Cinematic: one full-page image, a headline and one or two short paragraphs. Dark is fine here.
   3. How it was built: his strongest material. Never title or name this page "Prototypes" or "Prototyping".
-     Big line-up of real prototypes, backgrounds removed, on the full project colour. Lots of prototypes, no captions.
-     Headline and one short paragraph top left, extras top right (caps, lit devices, rounded photos of it worn).
-     Whole products only, nothing cut by the page edge. Fill the page.
-     Rejected: small captioned photos with empty space, and edge-to-edge tiles of raw green cutting-mat photos ("ugly").
+     Project colour plus one big shape behind the products, a different shape for each project. Flat colour alone looked plain.
+     One large focal product or group, backgrounds removed. Around it, two or three rounded photos with their backgrounds kept.
+     Every photo has a reason to be there and one short line saying it. No reason, no photo.
+     Near-identical prototypes never stand side by side. Group them as one overlapping cluster, or vary size and angle.
+     Whole products only, nothing cut by the page edge or by the source photo. Headline top left. Fill the page.
+     Rejected: edge-to-edge tiles of raw green cutting-mat photos ("ugly"), flat line-ups of near-twins,
+     and small captioned photos floating in empty space.
 - Copy sells Haris to clients: one end-to-end designer who takes an idea to an Amazon-ready product.
   No process headlines such as "From CAD to a full print". Don't claim a product is on sale unless he confirms it.
 - The pages need real text. Haris said the reference portfolio "isn't empty with zero text".
@@ -163,6 +181,11 @@ What Haris liked and rejected:
 - No AI-looking sketches or images. Use only his real sketches, photos and renders.
 - Be selective: few images, the same aspect ratio, ones that tell the story. Lots of prototypes are good.
   It should be an articulate portfolio, not a pile of random photos.
+- Version 3 third page: seven bottles overlapped as one group on a yellow circle, with a column of photos on each side.
+  Left: caps on white, two bottles with spare caps. Right, all the same size: caps on the mat, two bottles, base cup.
+  Captions must say what the photo shows. He rejected "Size checked in the hand", "Every part comes off" and
+  "Two colours, one design". Show him a preview in chat before changing this page. Haris wants this page dense, with no empty space.
+  Use the circle and photo columns only on this page.
 - Bottle page 2 in version 2: teal diagonal, navy bottle running off the bottom with three caps floating above it,
   cap concepts and three prototype photos on the right. Version 3 uses a Blender render of the three bottles in window light.
 
@@ -177,23 +200,41 @@ ARAH notes:
 - Left out on purpose: employer name and logo, PCB orders and prices, competitor photos, and
   unbacked claims (sweat resistance, weight, user trials).
 - Version 3 cinematic page: Blender render of the lit device on a figure in the dark.
+- The first version 3 third page (since replaced) followed the ARAH page of his own older portfolio PDF (version 5), which he prefers:
+  exploded drawing on a pale V down the left, short "What I solved" list, black render, green CAD, 3D body strip,
+  back straps, warm and white light photos, and a large photo of the client wearing it, captioned "My client wearing it."
+  Don't bring back the four grey hinge side views. For other third pages, check that PDF's layout first.
+  The LED-board and diffuser photos (old `boards-in`, `boards-lid`) cut off the right arm tip, so don't cut those out.
 - Story page 4 in version 2: full amber page, sketches drawn on the colour, concept cut-outs, two photos, and a large
   exploded render from his Blender file on the right.
-- The hero (the ARAH cover and the site lead image) is a Blender render from his file: petrol blue device and straps on a
+- The old hero (the site lead image, no longer in version 3) is a Blender render from his file: petrol blue device and straps on a
   line-drawn figure. Haris asked for it, and said the colour doesn't have to be black. The real prototype is black.
+- Version 3 now: the dark page carries the ARAH name and opens the project. The third page is petrol blue `#1c4d5c` with one
+  huge amber V across the whole page, the line figure cut out at the top and a large exploded drawing. He finds plain yellow
+  backgrounds ugly. The black render and green CAD were dropped from it.
 
 Red Light notes:
-- Version 3 uses Blender renders from his STEP file on the cinematic page only. Not for the hero:
+- Version 3 uses Blender renders from his STEP file only on the cinematic page, which he has since cut. Not for the hero:
   Haris wants the real white and black prototypes there, cut out on the red `#e8473a` diagonal.
-- Version 3 cinematic page: the lit device lying on a dark table, plus an exploded render of the four moulded parts.
-- Version 3 third page: line-up of five prototypes on red, with two lit version 2 devices above.
+- The cut cinematic page was: the lit device lying on a dark table, plus an exploded render of the four moulded parts.
+- Version 3 last page now: white fading to soft pink, dark plum text `#2b1230`, four prototypes growing across the middle, one strip of the
+  three light modes, CAD and mouthpiece as large cut-outs, two stacked photos on the right. No arch, no lights close-up photo.
+- The earlier last page (replaced) followed the two Red Light pages of his older portfolio PDF (version 5): "What I solved" list,
+  four prototypes growing in size, CAD and the detached mouthpiece on a dark red arch, shells, laid-out parts,
+  lights close up, and a row of red and blue, blue, red. Haris hated the earlier emptier version.
 - Version 2 (reference only) keeps the older photo layouts.
 - Copy kept as general as the site page. No numbers, materials or dimensions, and no competitor teardown photos.
 - The home card uses `img/redlight/card.webp`, a render of his own design. `01.webp` is a supplied concept, so don't use it as the card.
 
 Digital Photo Album notes:
+- Last page now: the switched-on album is a cut-out tilted up to the right, above the navy, with the status text on one screen blurred.
+  Haris saw it tilted the other way and preferred this. The site uses the same blurred photo, upright (`img/album/01.webp`).
+- The site lead image, home card and exploded render now match Canva: light blue `#bcd3ea`, his own products on the screens. No wooden table.
 - Light blue `#bcd3ea` pages, navy `#14284b` text, orange album. Renders come from his STEP file.
-- The photos on the rendered screens are his own projects.
-- Hero: open and closed album. Cinematic: album on a dark wooden table, about the hinge. Third page: real album
-  open and closed, printed hinge, inside of the case, first prototype.
+- The photos on the rendered screens are his own projects,
+  one product per photo on a flat colour. No busy crops.
+- Hero: one Blender scene, open album standing behind a closed one, real shadows on light blue. Cinematic: open album standing
+  in window light on deep blue, about the hinge. Haris hated the earlier flat renders and the dark wooden table. Third page: navy diagonal, real album
+  open and closed, the album switched on, the inside of the case, and the exploded render.
+  Haris rejected the printer, grey hinge test and bare red tray photos here.
 - Never put the STEP files or 2D drawings in this repo.
