@@ -143,10 +143,12 @@ Style, from the bottle pages:
   1. Hero: title, short blurb, cut-out products.
   2. Cinematic: one full-page image, a headline and one or two short paragraphs. Dark is fine here.
   3. How it was built: his strongest material. Never title or name this page "Prototypes" or "Prototyping".
-     Edge-to-edge photo grid: no margins, no rounded corners, 8px gaps in the project colour, four or five big images.
-     Mix photos of complete prototypes with one CAD view. One tile holds a headline and one short paragraph. No captions.
-     Size each tile to its photo's own aspect ratio so nothing gets cut.
-     Haris rejected small photos with captions and empty space around them. Fewer and bigger is better.
+     Big line-up of real prototypes, backgrounds removed, on the full project colour. Lots of prototypes, no captions.
+     Headline and one short paragraph top left, extras top right (caps, lit devices, rounded photos of it worn).
+     Whole products only, nothing cut by the page edge. Fill the page.
+     Rejected: small captioned photos with empty space, and edge-to-edge tiles of raw green cutting-mat photos ("ugly").
+- Copy sells Haris to clients: one end-to-end designer who takes an idea to an Amazon-ready product.
+  No process headlines such as "From CAD to a full print". Don't claim a product is on sale unless he confirms it.
 - The pages need real text. Haris said the reference portfolio "isn't empty with zero text".
 - Every project gets its own composition. Haris rejected one template for all (circle in the middle,
   small photos and captions around it). No black covers.
@@ -179,9 +181,10 @@ ARAH notes:
   line-drawn figure. Haris asked for it, and said the colour doesn't have to be black. The real prototype is black.
 
 Red Light notes:
-- Version 3 uses Blender renders made from his STEP file. Hero: red `#e8473a` diagonal with the white and black devices.
+- Version 3 uses Blender renders from his STEP file on the cinematic page only. Not for the hero:
+  Haris wants the real white and black prototypes there, cut out on the red `#e8473a` diagonal.
 - Version 3 cinematic page: the lit device lying on a dark table, plus an exploded render of the four moulded parts.
-- Version 3 third page: proof of concept, version 1, version 1 in CAD, version 2 with its mouthguard unplugged, version 2 in red and blue.
+- Version 3 third page: line-up of five prototypes on red, with two lit version 2 devices above.
 - Version 2 (reference only) keeps the older photo layouts.
 - Copy kept as general as the site page. No numbers, materials or dimensions, and no competitor teardown photos.
 - The home card uses `img/redlight/card.webp`, a render of his own design. `01.webp` is a supplied concept, so don't use it as the card.
@@ -189,6 +192,6 @@ Red Light notes:
 Digital Photo Album notes:
 - Light blue `#bcd3ea` pages, navy `#14284b` text, orange album. Renders come from his STEP file.
 - The photos on the rendered screens are his own projects.
-- Hero: open and closed album. Cinematic: album on a dark wooden table, about the hinge. Third page: finished album,
-  printed hinge, hinge in CAD, exploded render on navy.
+- Hero: open and closed album. Cinematic: album on a dark wooden table, about the hinge. Third page: real album
+  open and closed, printed hinge, inside of the case, first prototype.
 - Never put the STEP files or 2D drawings in this repo.
