@@ -188,7 +188,6 @@ li:last-child { margin-bottom: 0; }
 .project { padding-bottom: var(--band); }
 .lead-img { margin: calc(-1 * var(--s9)) 0 var(--s8); overflow: hidden; background: var(--img-bg); border-radius: var(--radius); }
 .lead-img img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; cursor: zoom-in; }
-.lead-img.right img { object-position: right; }
 .lead-img.fit { background: var(--white); }
 .lead-img.fit img { object-fit: contain; padding: var(--s7); }
 
