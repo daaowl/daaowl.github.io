@@ -113,7 +113,7 @@ Chats don't share memory. Record Canva decisions here.
 - Old deck `DAHetFCI5uY` "Haris A. B. Ashraf - Product Portfolio" (12 pages): finished. Don't touch it.
 - New style, one file `DAHetVHiH1w` "Portfolio new style - bottle sample" (https://canva.link/0hos534zd5mw6vz).
   It follows a reference PDF portfolio Haris supplied. Every new project goes into this same file.
-- Done so far: pages 1 and 2 are the Inspire water bottle (approved in principle). Pages 3 and 4 are ARAH (built, waiting for Haris to check them).
+- Done so far: pages 1 and 2 are the Inspire water bottle (approved in principle). Pages 3 and 4 are ARAH, and pages 5 and 6 are Red Light (both built, waiting for Haris to check them).
 - Next: other projects, only after Haris says go.
 
 Style, from the bottle pages:
@@ -139,6 +139,10 @@ ARAH notes:
 - "2025" and "Prototyped" were inferred from his reports. He hasn't confirmed them.
 - Left out on purpose: employer name and logo, PCB orders and prices, competitor photos, and
   unbacked claims (sweat resistance, weight, user trials).
+
+Red Light notes:
+- Dark hero `#140f10`, accent red `#e8473a`, tint `#f6d3cc`. Hero photo is the glowing version 1 tray.
+- Copy kept as general as the site page. No numbers, and no competitor teardown photos.
 
 Open for Haris: ARAH CAD for a rendered hero, how ARAH ended, and the year and status of each project.
 "2026" on the bottle is a guess.
