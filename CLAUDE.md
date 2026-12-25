@@ -120,10 +120,12 @@ Style, from the bottle pages:
 - Page 1588 x 1123. Font `YAFdJvSyp_k,3`.
 - Page bg `#e9ebea`, teal `#43a098`, tint `#b4d8d3`, ink `#1f2b2b`.
 - Title 148px bold white, line height 1.05, letter spacing -0.03, at (64,44). Blurb 22px.
-  Section headings 24px bold. Captions 20px. Pills 40px tall, radius 20, 18px text, centred.
-  Photos radius 22. Bottom photo strip y822, h262, x500 to 1527.
-- Each project gets its own accent. ARAH uses an amber hero page `#eeb04c`, petrol blue `#123540` for the title and pills, and a warm amber tint `#f3dcae`.
-- Layout: hero page, then a story page (sketches, concepts, exploded view, problem solved, prototype strip).
+  Photos radius 22. No status, version or year pills ("Prototyped", "2025"): Haris doesn't want them.
+- Each project gets its own accent. ARAH uses an amber hero page `#eeb04c`, petrol blue `#123540` for the title.
+- Two pages per project: a hero page, then a story page. Every story page needs its own composition.
+  Haris rejected one template for all (circle in the middle, small photos and captions around it).
+- Follow the reference PDF: big cut-out products at different sizes, overlapping or running off the page,
+  almost no text, no section headings or captions on story pages. No black covers.
 
 What Haris liked and rejected:
 - The bottle hero stays: a prototype in hand plus three scattered bottle cut-outs. A full-page render banner was rejected.
@@ -132,6 +134,8 @@ What Haris liked and rejected:
 - No AI-looking sketches or images. Use only his real sketches, photos and renders.
 - Be selective: few images, the same aspect ratio, ones that tell the story. Lots of prototypes are good.
   It should be an articulate portfolio, not a pile of random photos.
+- Bottle story page 2: teal diagonal, navy bottle running off the bottom with three caps floating above it,
+  cap concepts and three prototype photos on the right.
 
 ARAH notes:
 - Chest-worn light for makeup artists. Two arms on hinges light the face evenly, and both hands stay free.
@@ -143,13 +147,12 @@ ARAH notes:
   Don't call them patent drawings, and don't claim high CRI, unless Haris shows proof.
 - Left out on purpose: employer name and logo, PCB orders and prices, competitor photos, and
   unbacked claims (sweat resistance, weight, user trials).
-
+- Story page 4: full amber page, sketches drawn on the colour, concept cut-outs, two photos, and a large
+  exploded render from his Blender file on the right.
 - The hero (Canva page 3 and the site lead image) is a Blender render from his file: petrol blue device and straps on a
   line-drawn figure. Haris asked for it, and said the colour doesn't have to be black. The real prototype is black.
 
 Red Light notes:
-- Dark hero `#140f10`, accent red `#e8473a`, tint `#f6d3cc`. Hero photo is the glowing version 1 tray.
+- Cover: red `#e8473a` diagonal with cut-outs of the white and black version 2 prototypes.
+- Story page 6: exploded CAD, four cut-out prototypes in a row, and the glowing tray photo filling the right side.
 - Copy kept as general as the site page. No numbers, and no competitor teardown photos.
-
-Open for Haris: the year and status of each project.
-"2026" on the bottle is a guess.
