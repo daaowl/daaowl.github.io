@@ -24,6 +24,7 @@ generator scripts were never committed, so edit the HTML directly.
   Styled by `home.css` only. Its images are in `img/home/`.
 - `projects/<slug>.html`: one page per project
 - `bottle.css`: the bottle case study only, rebuilt in the home page style. It also uses cut-outs from `img/home/`.
+- `case.css`: the Red Light, ARAH and Photo Album case studies, scoped by a body class (`rl`, `ar`, `al`).
 - `style.css`: styles for the project pages, design tokens at the top
 - `main.js`: click a photo to enlarge it (`<dialog class="viewer">`)
 - `img/<slug>/NN.webp`: project images; `img/lab/`: Prototypes section
@@ -54,6 +55,7 @@ What was tried:
 7. Bottle case study rebuilt in the same style: selling points first (caps, writing panel), then concepts, prints and base,
    very short text, one colour per section, a large next-project banner. Each other case study should get its own layout
    and colours at this quality, not a copy of this one. Mock up and show Haris first.
+8. Red Light, ARAH and Photo Album rebuilt the same way, each with its own layout. The other nine case studies keep the old look.
 
 Don't bring back: numbered sections or cards, monospace labels, `//` comment labels,
 pill chips, gradient or grid-paper backgrounds, stat rows, decorative arrows,
@@ -123,6 +125,7 @@ The cloud browser may lack H.264, so an MP4 failure there is not a site bug.
 
 - More projects are coming.
 - 3D model viewers for projects: planned for later. Don't start until asked.
+- The ARAH client photo is in Canva only. Don't put it on the public site unless Haris confirms the client agrees.
 - Only the breathing trainer, red light, album, bottle and dispenser pages list Role and Tools. The other eight need that info from Haris.
 - The dispenser page still leads with CAD. It has no proper render, because no STEP or Blender file has been supplied.
 - Red light and album pages: keep them general, as they are now. Ask Haris before adding technical detail or numbers.
@@ -228,12 +231,12 @@ Red Light notes:
   lights close up, and a row of red and blue, blue, red. Haris hated the earlier emptier version.
 - Version 2 (reference only) keeps the older photo layouts.
 - Copy kept as general as the site page. No numbers, materials or dimensions, and no competitor teardown photos.
-- The home card uses `img/redlight/card.webp`, a render of his own design. `01.webp` is a supplied concept, so don't use it as the card.
+- The site page opens with the real white and black prototypes on the red diagonal. The supplied concept image is not on the site. Don't bring it back.
 
 Digital Photo Album notes:
 - Last page now: the switched-on album is a cut-out tilted up to the right, above the navy, with the status text on one screen blurred.
-  Haris saw it tilted the other way and preferred this. The site uses the same blurred photo, upright (`img/album/01.webp`).
-- The site lead image, home card and exploded render now match Canva: light blue `#bcd3ea`, his own products on the screens. No wooden table.
+  Haris saw it tilted the other way and preferred this. The site uses the same blurred cut-out, upright (`img/album/switched-on.webp`).
+- The site renders match Canva: light blue `#bcd3ea`, his own products on the screens. No wooden table.
 - Light blue `#bcd3ea` pages, navy `#14284b` text, orange album. Renders come from his STEP file.
 - The photos on the rendered screens are his own projects,
   one product per photo on a flat colour. No busy crops.
