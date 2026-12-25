@@ -20,9 +20,10 @@ pricing, private messages or a phone number in any file here.
 Plain static HTML, CSS and JS. No framework, build step or web fonts. The old
 generator scripts were never committed, so edit the HTML directly.
 
-- `index.html`: header, hero, info strip, Selected work, Prototypes, About, contact banner, footer
+- `index.html`: hero line-up, a colour section plus a prototype band for each of the top four, More projects list, About, contact, footer.
+  Styled by `home.css` only. Its images are in `img/home/`.
 - `projects/<slug>.html`: one page per project
-- `style.css`: all styles, design tokens at the top
+- `style.css`: styles for the project pages, design tokens at the top
 - `main.js`: click a photo to enlarge it (`<dialog class="viewer">`)
 - `img/<slug>/NN.webp`: project images; `img/lab/`: Prototypes section
 - `.nojekyll`: keep it
@@ -44,7 +45,11 @@ What was tried:
 2. Bare Helvetica on white with no decoration: rejected as too simple.
 3. Studio style with huge type and offset images: rejected. Version 2 was better, minus the white background.
 4. Version 2 on warm off-white, plus a header, banners, section bands and footer: good, but the spacing was uneven.
-5. The same layout on a strict spacing, type and grid system: **current**. Build on this one.
+5. The same layout on a strict spacing, type and grid system: still used on the project pages.
+6. Home page rebuilt in December 2026 to match the Canva portfolio: huge type, one full-colour section per product,
+   cut-outs, then a band of real prototypes. Case studies open only from a button. **Current for the home page.**
+   Haris wants only strong renders and prototype photos there. The weaker nine projects are a plain text list.
+   The design system below covers the project pages. They keep the old look until he asks for a restyle.
 
 Don't bring back: numbered sections or cards, monospace labels, `//` comment labels,
 pill chips, gradient or grid-paper backgrounds, stat rows, decorative arrows,
@@ -101,7 +106,7 @@ Use the CSS variables in `style.css`. Don't add one-off values.
 2. Copy an existing page such as `projects/rolli.html`. For a long case study, copy `projects/breathing-trainer.html`.
 3. Page order: title banner (breadcrumb, h1, subtitle, facts), lead image, Overview plus
    Challenges panel, gallery, previous/next cards.
-4. Add a card to `index.html` and fix the previous/next links on both neighbouring pages.
+4. Add it to the More projects list in `index.html` and fix the previous/next links on both neighbouring pages.
 
 ## Check before pushing
 
