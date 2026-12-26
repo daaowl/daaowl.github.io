@@ -33,7 +33,7 @@ generator scripts were never committed, so edit the HTML directly.
 Header and footer markup is copied into every page. Change it in all of them.
 
 Project order, which also sets the previous/next links (they loop):
-bottle, redlight, arah, album, breathing-trainer, rolli, dispenser, games, vest, vcrs, mask, rachio, bathtub.
+bottle, redlight, arah, album, baby-monitor, breathing-trainer, rolli, dispenser, games, vest, vcrs, mask, rachio, bathtub.
 Most impressive first, bottle at the top. Haris asked for this order by quality.
 The breathing trainer page keeps its images in `img/breathing/`.
 
@@ -131,6 +131,8 @@ The cloud browser may lack H.264, so an MP4 failure there is not a site bug.
 - Only the breathing trainer, red light, album, bottle and dispenser pages list Role and Tools. The other eight need that info from Haris.
 - The dispenser page still leads with CAD. It has no proper render, because no STEP or Blender file has been supplied.
 - Red light and album pages: keep them general, as they are now. Ask Haris before adding technical detail or numbers.
+- Baby monitor page: the two renders are a Blender remake sized by eye from the reports, because no STEP file was supplied.
+  The strap is not tested on rails or with the real electronics, so keep the cot render labelled as a concept.
 - The breathing trainer page says six resistance settings, read from the wheel's 1 to 6
   numbering in photos. Not confirmed.
 
