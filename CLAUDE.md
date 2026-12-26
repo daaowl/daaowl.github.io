@@ -141,10 +141,10 @@ Chats don't share memory. Record Canva decisions here.
   - Version 1: `DAHet2vLnto` "previous version" (6 pages, two per project).
   - Version 2: `DAHetVHiH1w` "bottle sample" (6 pages, two per project, https://canva.link/0hos534zd5mw6vz).
     Haris found the ARAH and Red Light second pages too empty and liked version 1 better there.
-  - Version 3: `DAHet0JiSZ4` "version 3" (9 pages: bottle 3, ARAH 2, Red Light 2, Photo Album 2). His idea, and his pick.
+  - Version 3: `DAHet0JiSZ4` "version 3" (11 pages: bottle 3, ARAH 2, Red Light 2, Photo Album 2, vest 2). His idea, and his pick.
     Every new project goes into this file. Versions 1 and 2 are kept for reference only, so don't edit them.
 - Never edit an older version to make a new one. Copy the file first.
-- Projects so far, in order: Inspire water bottle, ARAH, Red Light, Digital Photo Album.
+- Projects so far, in order: Inspire water bottle, ARAH, Red Light, Digital Photo Album, Air Sampling Vest.
 - Next: other projects, only after Haris says go.
   - 4-in-1 Games Set: previews shown, not approved. He didn't ask for a rebuilt green box. Use the real black box, or his STEP file if he sends it.
   - Breathing trainer: parked until he sends the file. Third page like the bottle's, with fewer similar photos.
@@ -232,6 +232,17 @@ Red Light notes:
 - Version 2 (reference only) keeps the older photo layouts.
 - Copy kept as general as the site page. No numbers, materials or dimensions, and no competitor teardown photos.
 - The site page opens with the real white and black prototypes on the red diagonal. The supplied concept image is not on the site. Don't bring it back.
+
+Air Sampling Vest notes:
+- Two pages. Haris rejected the first mockup (old green model, sketch and small photos joined by an orange tube).
+  He asked for a Blender remake on the ARAH figure, and approved that version.
+- Page 1: pale sage `#d5e3cb`, dark green `#16351f` strip at the bottom with the first sketch and the two white-shirt photos.
+- The harness follows his green 3D model, sized by eye. The pump, tube and sampler are generic stand-ins, not his parts.
+- The white-shirt photos are only about 360px wide, so keep them small. In the jumper photos the straps
+  only show from the back.
+- Page 2, "Less fabric. Better fit.": white fading to green, the harness floating with no body, concept sketches 2 and 3,
+  the jumper back photo, and close-ups of the tube channel and the pump.
+- Leave out the company name and logo, the stock photos from the reports, and anything about patents.
 
 Digital Photo Album notes:
 - Last page now: the switched-on album is a cut-out tilted up to the right, above the navy, with the status text on one screen blurred.
