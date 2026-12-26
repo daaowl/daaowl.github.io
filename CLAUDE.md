@@ -24,7 +24,7 @@ generator scripts were never committed, so edit the HTML directly.
   Styled by `home.css` only. Its images are in `img/home/`.
 - `projects/<slug>.html`: one page per project
 - `bottle.css`: the bottle case study only, rebuilt in the home page style. It also uses cut-outs from `img/home/`.
-- `case.css`: the Red Light, ARAH and Photo Album case studies, scoped by a body class (`rl`, `ar`, `al`).
+- `case.css`: the Red Light, ARAH, Photo Album and Air Sampling Vest case studies, scoped by a body class (`rl`, `ar`, `al`, `av`).
 - `style.css`: styles for the project pages, design tokens at the top
 - `main.js`: click a photo to enlarge it (`<dialog class="viewer">`)
 - `img/<slug>/NN.webp`: project images; `img/lab/`: Prototypes section
@@ -55,7 +55,8 @@ What was tried:
 7. Bottle case study rebuilt in the same style: selling points first (caps, writing panel), then concepts, prints and base,
    very short text, one colour per section, a large next-project banner. Each other case study should get its own layout
    and colours at this quality, not a copy of this one. Mock up and show Haris first.
-8. Red Light, ARAH and Photo Album rebuilt the same way, each with its own layout. The other nine case studies keep the old look.
+8. Red Light, ARAH and Photo Album rebuilt the same way, each with its own layout.
+9. Air Sampling Vest rebuilt the same way with the Canva Blender renders. The other eight case studies keep the old look.
 
 Don't bring back: numbered sections or cards, monospace labels, `//` comment labels,
 pill chips, gradient or grid-paper backgrounds, stat rows, decorative arrows,
@@ -242,6 +243,7 @@ Air Sampling Vest notes:
   only show from the back.
 - Page 2, "Less fabric. Better fit.": white fading to green, the harness floating with no body, concept sketches 2 and 3,
   the jumper back photo, and close-ups of the tube channel and the pump.
+- The site page uses the same renders: sage hero, floating harness, sketches on dark green, back view on sand, sewn photos.
 - Leave out the company name and logo, the stock photos from the reports, and anything about patents.
 
 Digital Photo Album notes:
