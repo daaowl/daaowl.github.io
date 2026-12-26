@@ -24,7 +24,7 @@ generator scripts were never committed, so edit the HTML directly.
   Styled by `home.css` only. Its images are in `img/home/`.
 - `projects/<slug>.html`: one page per project
 - `bottle.css`: the bottle case study only, rebuilt in the home page style. It also uses cut-outs from `img/home/`.
-- `case.css`: the Red Light, ARAH, Photo Album and Air Sampling Vest case studies, scoped by a body class (`rl`, `ar`, `al`, `av`).
+- `case.css`: the Red Light, ARAH, Photo Album, Air Sampling Vest, Breathing Mask and Baby Monitor case studies, scoped by a body class (`rl`, `ar`, `al`, `av`, `mk`, `bm`).
 - `style.css`: styles for the project pages, design tokens at the top
 - `main.js`: click a photo to enlarge it (`<dialog class="viewer">`)
 - `img/<slug>/NN.webp`: project images; `img/lab/`: Prototypes section
@@ -57,7 +57,8 @@ What was tried:
    very short text, one colour per section, a large next-project banner. Each other case study should get its own layout
    and colours at this quality, not a copy of this one. Mock up and show Haris first.
 8. Red Light, ARAH and Photo Album rebuilt the same way, each with its own layout.
-9. Air Sampling Vest rebuilt the same way with the Canva Blender renders. The other eight case studies keep the old look.
+9. Air Sampling Vest rebuilt the same way with the Canva Blender renders. 
+10. Breathing Mask and Baby Monitor rebuilt the same way. The other six case studies keep the old look.
 
 Don't bring back: numbered sections or cards, monospace labels, `//` comment labels,
 pill chips, gradient or grid-paper backgrounds, stat rows, decorative arrows,
@@ -251,6 +252,11 @@ Air Sampling Vest notes:
   the jumper back photo, and close-ups of the tube channel and the pump.
 - The site page uses the same renders: sage hero, floating harness, sketches on dark green, back view on sand, sewn photos.
 - Leave out the company name and logo, the stock photos from the reports, and anything about patents.
+
+Breathing Mask notes:
+- Lilac, indigo and coral. Renders use his STEP file on the ARAH head. That file is the version before the front valve,
+  so the valve cap and rubber disc are modelled by eye from his photos, and the filter pads are plain generic discs.
+- Nothing here backs filtration performance, so never claim it. No certification, brand comparison, client name or pad brand.
 
 Digital Photo Album notes:
 - Last page now: the switched-on album is a cut-out tilted up to the right, above the navy, with the status text on one screen blurred.
