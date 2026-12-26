@@ -128,11 +128,12 @@ The cloud browser may lack H.264, so an MP4 failure there is not a site bug.
 - More projects are coming.
 - 3D model viewers for projects: planned for later. Don't start until asked.
 - The ARAH client photo is in Canva only. Don't put it on the public site unless Haris confirms the client agrees.
-- Only the breathing trainer, red light, album, bottle and dispenser pages list Role and Tools. The other eight need that info from Haris.
+- Only the breathing trainer, red light, album, bottle, dispenser and baby monitor pages list Role and Tools. The other eight need that info from Haris.
 - The dispenser page still leads with CAD. It has no proper render, because no STEP or Blender file has been supplied.
 - Red light and album pages: keep them general, as they are now. Ask Haris before adding technical detail or numbers.
 - Baby monitor page: the two renders are a Blender remake sized by eye from the reports, because no STEP file was supplied.
   The strap is not tested on rails or with the real electronics, so keep the cot render labelled as a concept.
+  The demo clip shows the case working with the electronics. The app's product name is blurred in it, so keep that name off the site.
 - The breathing trainer page says six resistance settings, read from the wheel's 1 to 6
   numbering in photos. Not confirmed.
 
