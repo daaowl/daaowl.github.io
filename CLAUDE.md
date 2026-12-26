@@ -20,7 +20,7 @@ pricing, private messages or a phone number in any file here.
 Plain static HTML, CSS and JS. No framework, build step or web fonts. The old
 generator scripts were never committed, so edit the HTML directly.
 
-- `index.html`: hero line-up, a colour section plus a prototype band for each of the top four, More projects list, About, contact, footer.
+- `index.html`: hero line-up, a colour section plus a prototype band for each of the top five, More projects list, About, contact, footer.
   Styled by `home.css` only. Its images are in `img/home/`.
 - `projects/<slug>.html`: one page per project
 - `bottle.css`: the bottle case study only, rebuilt in the home page style. It also uses cut-outs from `img/home/`.
@@ -50,7 +50,8 @@ What was tried:
 5. The same layout on a strict spacing, type and grid system: still used on the project pages.
 6. Home page rebuilt in December 2026 to match the Canva portfolio: huge type, one full-colour section per product,
    cut-outs, then a band of real prototypes. Case studies open only from a button. **Current for the home page.**
-   Haris wants only strong renders and prototype photos there. The weaker nine projects are a plain text list.
+   Haris wants only strong renders and prototype photos there. The vest joined the top four once it had good renders.
+   The weaker eight projects are a plain text list.
    The design system below covers the project pages. They keep the old look until he asks for a restyle.
 7. Bottle case study rebuilt in the same style: selling points first (caps, writing panel), then concepts, prints and base,
    very short text, one colour per section, a large next-project banner. Each other case study should get its own layout
