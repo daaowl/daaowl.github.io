@@ -133,6 +133,7 @@ The cloud browser may lack H.264, so an MP4 failure there is not a site bug.
 - Red light and album pages: keep them general, as they are now. Ask Haris before adding technical detail or numbers.
 - Baby monitor page: the renders use Haris's real case CAD (v7). Only the strap is modelled by eye, because it wasn't in the files.
   The grille is two straight slots. The light is one small, sharp red point beside the button. The soft glow in the video is a prototype flaw, so never render it diffused. Haris hated the old CAD and concept screenshots.
+  The circuit board and battery in the open-case render are modelled from his photos. The board's wireless module is plain metal on purpose: no brand, model number or QR code. The battery has no maker print either.
   The strap is not tested on rails or with the real electronics, so keep the cot render labelled as a concept.
   The demo clip shows the case working with the electronics. The app's product name is blurred in it, so keep that name off the site.
 - The breathing trainer page says six resistance settings, read from the wheel's 1 to 6
