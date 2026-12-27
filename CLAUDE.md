@@ -20,7 +20,7 @@ pricing, private messages or a phone number in any file here.
 Plain static HTML, CSS and JS. No framework, build step or web fonts. The old
 generator scripts were never committed, so edit the HTML directly.
 
-- `index.html`: hero line-up, a colour section plus a prototype band for each of the top seven (bottle, ARAH, Red Light, album, baby monitor, mask, vest), More projects list, About, contact, footer.
+- `index.html`: hero line-up of the same seven products (the mask sits on a head, because alone it reads as a dumbbell), a colour section plus a prototype band for each of the top seven (bottle, ARAH, Red Light, album, baby monitor, mask, vest), More projects list, About, contact, footer.
   Styled by `home.css` only. Its images are in `img/home/`.
 - `projects/<slug>.html`: one page per project
 - `bottle.css`: the bottle case study only, rebuilt in the home page style. It also uses cut-outs from `img/home/`.
