@@ -20,7 +20,7 @@ pricing, private messages or a phone number in any file here.
 Plain static HTML, CSS and JS. No framework, build step or web fonts. The old
 generator scripts were never committed, so edit the HTML directly.
 
-- `index.html`: hero line-up, a colour section plus a prototype band for each of the top five, More projects list, About, contact, footer.
+- `index.html`: hero line-up, a colour section plus a prototype band for each of the top seven (bottle, ARAH, Red Light, album, baby monitor, mask, vest), More projects list, About, contact, footer.
   Styled by `home.css` only. Its images are in `img/home/`.
 - `projects/<slug>.html`: one page per project
 - `bottle.css`: the bottle case study only, rebuilt in the home page style. It also uses cut-outs from `img/home/`.
@@ -34,6 +34,7 @@ Header and footer markup is copied into every page. Change it in all of them.
 
 Project order, which also sets the previous/next links (they loop):
 bottle, redlight, arah, album, baby-monitor, breathing-trainer, rolli, dispenser, games, vest, vcrs, mask, rachio, bathtub.
+The home page shows baby monitor and mask before the vest, so picture sides alternate.
 Most impressive first, bottle at the top. Haris asked for this order by quality.
 The breathing trainer page keeps its images in `img/breathing/`.
 
@@ -51,7 +52,8 @@ What was tried:
 6. Home page rebuilt in December 2026 to match the Canva portfolio: huge type, one full-colour section per product,
    cut-outs, then a band of real prototypes. Case studies open only from a button. **Current for the home page.**
    Haris wants only strong renders and prototype photos there. The vest joined the top four once it had good renders.
-   The weaker eight projects are a plain text list.
+   The baby monitor and breathing mask joined it on 27 December, as wide renders (`img/home/*-wide.webp`). The other seven projects are a plain text list.
+   When a project page gets new renders, check whether the home page needs them too. Haris judges the site by its home page.
    The design system below covers the project pages. They keep the old look until he asks for a restyle.
 7. Bottle case study rebuilt in the same style: selling points first (caps, writing panel), then concepts, prints and base,
    very short text, one colour per section, a large next-project banner. Each other case study should get its own layout
