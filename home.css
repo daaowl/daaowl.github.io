@@ -37,6 +37,7 @@ h1{font-size:clamp(50px,8.2vw,118px);white-space:nowrap}h2{font-size:clamp(48px,
 /* wide renders: the section grows on big screens so the picture is never cropped top and bottom */
 .mn,.ms{height:min(60vw,max(860px,44vw))}.mn .bg,.ms .bg{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover}
 .mn{background:#a5c8bb;color:#143a36}.mn .bg{object-position:0 50%}.mn .txt{margin-left:60%;padding-top:13%}
+@media(max-width:1100px) and (min-width:701px){.ms .txt{padding-top:72px;max-width:40%!important}}
 .ms{background:#c3b1da;color:#1d1745}.ms .bg{object-position:100% 50%}.ms .txt{padding-top:104px;max-width:52%}.ms h2{font-size:clamp(44px,6.5vw,94px)}.ms .lead{max-width:19em}
 .mnm{background:#1f4a50;color:#fff;height:min(48vw,690px)}.mnm .k1{left:40px;bottom:9%;width:60%;border-radius:4px}.mnm .k2{height:84%;right:4%;bottom:8%}
 .msm{background:#fff;color:#1d1745;height:min(54vw,780px)}.msm .c{position:absolute;left:-10%;width:120%;top:62%;height:100%;border-radius:50%;background:#f4a79b}.msm .k0{width:49%;right:40px;top:5%}.msm .k1{width:24%;left:40px;bottom:9%}.msm .k2{width:28%;left:29%;bottom:9%}.msm .k3{width:33%;right:5%;bottom:7%}
