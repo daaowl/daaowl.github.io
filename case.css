@@ -1,4 +1,4 @@
-/* Case studies in the home page style: Red Light (.rl), ARAH (.ar), Photo Album (.al), Air Sampling Vest (.av), Breathing Mask (.mk), Baby Monitor (.bm), Breathing Trainer (.bt), Tattoo Syringe Warmer (.ht). The bottle uses bottle.css. */
+/* Case studies in the home page style: Red Light (.rl), ARAH (.ar), Photo Album (.al), Air Sampling Vest (.av), Breathing Mask (.mk), Baby Monitor (.bm), Breathing Trainer (.bt), Low Temperature Heating Device (.ht). The bottle uses bottle.css. */
 *{box-sizing:border-box;margin:0}body{font:18px/1.5 "Helvetica Neue",Helvetica,Arial,Inter,sans-serif;color:#1c1c1a;background:#fff;overflow-x:clip;-webkit-font-smoothing:antialiased}
 img{display:block;max-width:100%;width:auto;height:auto}a{color:inherit}
 .w{max-width:1360px;margin:auto;padding:0 40px;position:relative}
@@ -87,8 +87,8 @@ footer{background:#1c1c1a;color:#cfcac0;font-size:14px;padding:32px 0}footer .w{
 .mou{background:#f6d3cb}.mou .w{display:grid;grid-template-columns:1fr 1.35fr;gap:56px;align-items:center}
 .tst{background:#17256e;color:#fff}.tst .g,.amp .g{display:grid;grid-template-columns:1.524fr 1.328fr;gap:32px;margin-top:56px}.tst .g img,.amp .g img{width:100%}
 .nt2{background:#3b4a52}
-/* tattoo syringe warmer */
-.ht{color:#3d1530}.ht .hero{background:#4d1b3c;color:#fff}.ht .hero .w{padding-top:104px}.ht h1{max-width:7em}.ht .hero .p{max-width:19em}
+/* low temperature heating device */
+.ht{color:#3d1530}.ht .hero{background:#4d1b3c;color:#fff}.ht .hero .w{padding-top:104px}.ht h1{max-width:9em;font-size:min(6.9vw,104px)}.und{background:#e4e6ee;color:#1b1e2b}.und .w{display:grid;grid-template-columns:1fr 1fr;gap:32px 64px;align-items:end}.und h2,.und .p{grid-column:1/-1;max-width:none}.und .p{margin-top:-8px;max-width:36em}.und img{width:100%}.ht .hero .p{max-width:19em}
 .bth{background:#f3c9a8}.bth .w{display:grid;grid-template-columns:1fr 1.05fr;gap:64px;align-items:center}.bth img{max-height:1080px;margin:auto}.bth dl{max-width:none}
 .flm{background:#f7dcc6}.flm h2{max-width:none}.flm .p{max-width:36em}.flm .g{display:grid;grid-template-columns:1.781fr 1.307fr;gap:32px;margin-top:56px}.flm .g img{width:100%}
 .amp{background:#ee5a2a;color:#fff}.amp h2{max-width:none}.amp .g{grid-template-columns:1.75fr 2.222fr}
@@ -97,6 +97,6 @@ footer{background:#1c1c1a;color:#cfcac0;font-size:14px;padding:32px 0}footer .w{
 .lit{background:#4d1b3c;color:#fff}.lit .w{display:grid;grid-template-columns:1.3fr 1fr;gap:56px;align-items:center}.lit img{width:100%}.lit dl{max-width:none}
 .nh{background:#8a3a1c}
 @media(max-width:1100px){.prt ol{grid-template-columns:repeat(3,1fr)}.bt .p,.ht .p{font-size:18px}.hng .w{padding-top:56px}.hng .p{max-width:17em}.lit .w,.prn .w,.bth .w,.mou .w{gap:32px}}
-@media(max-width:900px){.bt h1,.ht h1{font-size:14vw}.bt .hero>img,.ht .hero>img,.nose>img,.hng>img{height:88vw;object-fit:cover}.bt .hero{padding-top:72px}.ht .hero{padding-top:56px}.ht .hero>img{object-position:78% 50%}.nose>img{object-position:72% 40%}.nose{background:#d9a99f}.hng>img{object-position:85% 50%}.bt .hero .w,.nose .w,.ht .hero .w,.hng .w{position:relative;inset:auto;display:block;padding-top:32px;padding-bottom:56px}.nose .w div{max-width:none}.nose .w div+div{margin-top:40px}.lek .w{grid-template-columns:1fr 1fr}.lek .w>div{grid-column:1/-1}.mou .w,.bth .w,.lit .w{grid-template-columns:minmax(0,1fr)}.bth img{max-height:none}}
-@media(max-width:700px){.prt ol{grid-template-columns:1fr}.tst .g,.amp .g,.flm .g,.prn .w{grid-template-columns:minmax(0,1fr)}.prn .ph,.prn .cut{grid-column:1;grid-row:auto}}
+@media(max-width:900px){.bt h1{font-size:14vw}.ht h1{font-size:12vw}.bt .hero>img,.ht .hero>img,.nose>img,.hng>img{height:88vw;object-fit:cover}.bt .hero{padding-top:72px}.ht .hero{padding-top:56px}.ht .hero>img{object-position:78% 50%}.nose>img{object-position:72% 40%}.nose{background:#d9a99f}.hng>img{object-position:85% 50%}.bt .hero .w,.nose .w,.ht .hero .w,.hng .w{position:relative;inset:auto;display:block;padding-top:32px;padding-bottom:56px}.nose .w div{max-width:none}.nose .w div+div{margin-top:40px}.lek .w{grid-template-columns:1fr 1fr}.lek .w>div{grid-column:1/-1}.mou .w,.bth .w,.lit .w{grid-template-columns:minmax(0,1fr)}.bth img{max-height:none}}
+@media(max-width:700px){.prt ol{grid-template-columns:1fr}.tst .g,.amp .g,.flm .g,.prn .w,.und .w{grid-template-columns:minmax(0,1fr)}.prn .ph,.prn .cut{grid-column:1;grid-row:auto}}
 a:focus-visible{outline:3px solid;outline-offset:4px}.next a:focus-visible{outline-offset:-8px}
