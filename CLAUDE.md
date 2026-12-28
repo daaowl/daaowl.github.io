@@ -24,7 +24,7 @@ generator scripts were never committed, so edit the HTML directly.
   Styled by `home.css` only. Its images are in `img/home/`.
 - `projects/<slug>.html`: one page per project
 - `bottle.css`: the bottle case study only, rebuilt in the home page style. It also uses cut-outs from `img/home/`.
-- `case.css`: the Red Light, ARAH, Photo Album, Air Sampling Vest, Breathing Mask and Baby Monitor case studies, scoped by a body class (`rl`, `ar`, `al`, `av`, `mk`, `bm`).
+- `case.css`: the Red Light, ARAH, Photo Album, Air Sampling Vest, Breathing Mask, Baby Monitor, Breathing Trainer and Five-Channel Heater case studies, scoped by a body class (`rl`, `ar`, `al`, `av`, `mk`, `bm`, `bt`, `ht`).
 - `style.css`: styles for the project pages, design tokens at the top
 - `main.js`: click a photo to enlarge it (`<dialog class="viewer">`)
 - `img/<slug>/NN.webp`: project images; `img/lab/`: Prototypes section
@@ -33,7 +33,7 @@ generator scripts were never committed, so edit the HTML directly.
 Header and footer markup is copied into every page. Change it in all of them.
 
 Project order, which also sets the previous/next links (they loop):
-bottle, redlight, arah, album, baby-monitor, breathing-trainer, rolli, dispenser, games, vest, vcrs, mask, rachio, bathtub.
+bottle, redlight, arah, album, baby-monitor, breathing-trainer, rolli, dispenser, games, vest, heater, vcrs, mask, rachio, bathtub.
 The home page shows baby monitor and mask before the vest, so picture sides alternate.
 Most impressive first, bottle at the top. Haris asked for this order by quality.
 The breathing trainer page keeps its images in `img/breathing/`.
@@ -52,7 +52,7 @@ What was tried:
 6. Home page rebuilt in December 2026 to match the Canva portfolio: huge type, one full-colour section per product,
    cut-outs, then a band of real prototypes. Case studies open only from a button. **Current for the home page.**
    Haris wants only strong renders and prototype photos there. The vest joined the top four once it had good renders.
-   The baby monitor and breathing mask joined it on 27 December, as wide renders (`img/home/*-wide.webp`). The other seven projects are a plain text list.
+   The baby monitor and breathing mask joined it on 27 December, as wide renders (`img/home/*-wide.webp`). The other eight projects are a plain text list.
    When a project page gets new renders, check whether the home page needs them too. Haris judges the site by its home page.
    The design system below covers the project pages. They keep the old look until he asks for a restyle.
 7. Bottle case study rebuilt in the same style: selling points first (caps, writing panel), then concepts, prints and base,
@@ -60,7 +60,9 @@ What was tried:
    and colours at this quality, not a copy of this one. Mock up and show Haris first.
 8. Red Light, ARAH and Photo Album rebuilt the same way, each with its own layout.
 9. Air Sampling Vest rebuilt the same way with the Canva Blender renders.
-10. Breathing Mask and Baby Monitor rebuilt the same way. The other six case studies keep the old look.
+10. Breathing Mask and Baby Monitor rebuilt the same way. 
+11. Breathing Trainer rebuilt and Five-Channel Heater added on 28 December, both from his CAD. They are in the More projects list, not in
+   the big home sections. The other five case studies keep the old look.
 
 Don't bring back: numbered sections or cards, monospace labels, `//` comment labels,
 pill chips, gradient or grid-paper backgrounds, stat rows, decorative arrows,
@@ -114,7 +116,7 @@ Use the CSS variables in `style.css`. Don't add one-off values.
 ## Adding a project
 
 1. Add images to `img/<slug>/`.
-2. Copy an existing page such as `projects/rolli.html`. For a long case study, copy `projects/breathing-trainer.html`.
+2. Copy an existing page such as `projects/rolli.html`. For the newer style, copy `projects/heater.html` and give it its own layout and colours.
 3. Page order: title banner (breadcrumb, h1, subtitle, facts), lead image, Overview plus
    Challenges panel, gallery, previous/next cards.
 4. Add it to the More projects list in `index.html` and fix the previous/next links on both neighbouring pages.
@@ -131,7 +133,7 @@ The cloud browser may lack H.264, so an MP4 failure there is not a site bug.
 - More projects are coming.
 - 3D model viewers for projects: planned for later. Don't start until asked.
 - The ARAH client photo is in Canva only. Don't put it on the public site unless Haris confirms the client agrees.
-- Only the breathing trainer, red light, album, bottle, dispenser and baby monitor pages list Role and Tools. The other eight need that info from Haris.
+- Only the breathing trainer, red light, album, bottle, dispenser and baby monitor pages list Role and Tools. The others need that info from Haris.
 - The dispenser page still leads with CAD. It has no proper render, because no STEP or Blender file has been supplied.
 - Red light and album pages: keep them general, as they are now. Ask Haris before adding technical detail or numbers.
 - Baby monitor page: the renders use Haris's real case CAD (v7). Only the strap is modelled by eye, because it wasn't in the files.
@@ -139,8 +141,10 @@ The cloud browser may lack H.264, so an MP4 failure there is not a site bug.
   The circuit board and battery in the open-case render are modelled from his photos. The board's wireless module is plain metal on purpose: no brand, model number or QR code. The battery has no maker print either.
   The strap is not tested on rails or with the real electronics, so keep the cot render labelled as a concept.
   The demo clip shows the case working with the electronics. The app's product name is blurred in it, so keep that name off the site.
-- The breathing trainer page says six resistance settings, read from the wheel's 1 to 6
-  numbering in photos. Not confirmed.
+- The breathing trainer's six settings are confirmed by the numbers engraved in his CAD.
+- Five-Channel Heater is a working name. Haris calls it LTHD, but no report says what that stands for or what it warms, so don't claim either.
+  Facts on the page come from his two reports. The cream and orange colours are a render; the real one is black and white.
+  Keep chip brands, the firmware details and the monitor behind the prototype off the site.
 
 ## Canva portfolio (separate from the website)
 
@@ -151,13 +155,13 @@ Chats don't share memory. Record Canva decisions here.
   - Version 1: `DAHet2vLnto` "previous version" (6 pages, two per project).
   - Version 2: `DAHetVHiH1w` "bottle sample" (6 pages, two per project, https://canva.link/0hos534zd5mw6vz).
     Haris found the ARAH and Red Light second pages too empty and liked version 1 better there.
-  - Version 3: `DAHet0JiSZ4` "version 3" (16 pages: bottle 3, ARAH 2, Red Light 2, Photo Album 2, vest 2, breathing mask 2, baby monitor 3). His idea, and his pick.
+  - Version 3: `DAHet0JiSZ4` "version 3" (22 pages: bottle 3, ARAH 2, Red Light 2, Photo Album 2, vest 2, breathing mask 2, baby monitor 3, breathing trainer 3, heater 3). His idea, and his pick.
     Every new project goes into this file. Versions 1 and 2 are kept for reference only, so don't edit them.
 - Never edit an older version to make a new one. Copy the file first.
-- Projects so far, in order: Inspire water bottle, ARAH, Red Light, Digital Photo Album, Air Sampling Vest, Industrial Breathing Mask, Baby Monitor.
+- Projects so far, in order: Inspire water bottle, ARAH, Red Light, Digital Photo Album, Air Sampling Vest, Industrial Breathing Mask, Baby Monitor, Breathing Trainer, Five-Channel Heater.
 - Next: other projects, only after Haris says go.
   - 4-in-1 Games Set: previews shown, not approved. He didn't ask for a rebuilt green box. Use the real black box, or his STEP file if he sends it.
-  - Breathing trainer: parked until he sends the STEP file. He thought he had uploaded it, but it never arrived. Third page like the bottle's, with fewer similar photos.
+  - Breathing trainer and Five-Channel Heater: done, three pages each, at the end of version 3.
 
 Style, from the bottle pages:
 - Page 1588 x 1123. Font `YAFdJvSyp_k,3`.
