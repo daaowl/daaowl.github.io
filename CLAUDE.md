@@ -140,6 +140,9 @@ The cloud browser may lack H.264, so an MP4 failure there is not a site bug.
   The circuit board and battery in the open-case render are modelled from his photos. The board's wireless module is plain metal on purpose: no brand, model number or QR code. The battery has no maker print either.
   The strap is not tested on rails or with the real electronics, so keep the cot render labelled as a concept.
   The demo clip shows the case working with the electronics. The app's product name is blurred in it, so keep that name off the site.
+- Baby monitor role: a separate team designed the circuit board. Haris did product design: concepts, detailed CAD, and help placing parts on the board.
+  Never say the case was built around a finished board.
+- Bottle writing panel: magnets in the bottle's surface hold a magnetic whiteboard, and a hook on the bottle carries the pen. The base stores treats.
 - The breathing trainer's six settings are confirmed by the numbers engraved in his CAD.
 - Low Temperature Heating Device (LTHD; the page file and folder are still `heater`). Haris chose this name over "Tattoo Syringe Warmer". It warms tattoo syringes, the target is 37 °C
   and each channel takes three syringe sizes. How a channel does that isn't in any report, so don't explain it until he does.
@@ -272,7 +275,7 @@ Breathing Mask notes:
 - Canva page 2 puts the parts and three prototypes over a coral curve. His fabric mask Blender file has a hood and a pad assembly not used yet.
 
 Baby Monitor notes (Canva):
-- Cover on mint, a cot scene marked as a concept render, then "Built around the board." on terracotta with a petrol diagonal.
+- Cover on mint, a cot scene marked as a concept render, then "From concepts to detailed CAD." on terracotta with a petrol diagonal.
 
 Digital Photo Album notes:
 - Last page now: the switched-on album is a cut-out tilted up to the right, above the navy, with the status text on one screen blurred.
