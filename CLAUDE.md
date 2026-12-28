@@ -24,7 +24,7 @@ generator scripts were never committed, so edit the HTML directly.
   Styled by `home.css` only. Its images are in `img/home/`.
 - `projects/<slug>.html`: one page per project
 - `bottle.css`: the bottle case study only, rebuilt in the home page style. It also uses cut-outs from `img/home/`.
-- `case.css`: the Red Light, ARAH, Photo Album, Air Sampling Vest, Breathing Mask, Baby Monitor, Breathing Trainer and Five-Channel Heater case studies, scoped by a body class (`rl`, `ar`, `al`, `av`, `mk`, `bm`, `bt`, `ht`).
+- `case.css`: the Red Light, ARAH, Photo Album, Air Sampling Vest, Breathing Mask, Baby Monitor, Breathing Trainer and Low Temperature Heating Device case studies, scoped by a body class (`rl`, `ar`, `al`, `av`, `mk`, `bm`, `bt`, `ht`).
 - `style.css`: styles for the project pages, design tokens at the top
 - `main.js`: click a photo to enlarge it (`<dialog class="viewer">`)
 - `img/<slug>/NN.webp`: project images; `img/lab/`: Prototypes section
@@ -61,7 +61,7 @@ What was tried:
 8. Red Light, ARAH and Photo Album rebuilt the same way, each with its own layout.
 9. Air Sampling Vest rebuilt the same way with the Canva Blender renders.
 10. Breathing Mask and Baby Monitor rebuilt the same way. 
-11. Breathing Trainer rebuilt and Five-Channel Heater added on 28 December, both from his CAD. They are in the More projects list, not in
+11. Breathing Trainer rebuilt and Low Temperature Heating Device added on 28 December, both from his CAD. They are in the More projects list, not in
    the big home sections. The other five case studies keep the old look.
 
 Don't bring back: numbered sections or cards, monospace labels, `//` comment labels,
@@ -142,9 +142,13 @@ The cloud browser may lack H.264, so an MP4 failure there is not a site bug.
   The strap is not tested on rails or with the real electronics, so keep the cot render labelled as a concept.
   The demo clip shows the case working with the electronics. The app's product name is blurred in it, so keep that name off the site.
 - The breathing trainer's six settings are confirmed by the numbers engraved in his CAD.
-- Five-Channel Heater is a working name. Haris calls it LTHD, but no report says what that stands for or what it warms, so don't claim either.
-  Facts on the page come from his two reports. The cream and orange colours are a render; the real one is black and white.
-  Keep chip brands, the firmware details and the monitor behind the prototype off the site.
+- Low Temperature Heating Device (LTHD; the page file and folder are still `heater`). Haris chose this name over "Tattoo Syringe Warmer". It warms tattoo syringes, the target is 37 °C
+  and each channel takes three syringe sizes. How a channel does that isn't in any report, so don't explain it until he does.
+  His report's ten-heater test was set to 36 °C, so the page gives 37 as the target and 36 as the test.
+  Flexible film heaters, a thermistor per channel, PWM. The syringes in the render are generic. The cream and orange colours are a render; the real one is black and white.
+  Keep chip brands and the monitor behind the prototype off the site.
+  Haris asked for CAD views here (`cad-*.webp`, rendered grey with edge lines from his STEP file). The Canva cover has the syringe render.
+- Breathing trainer: the mouthpiece is clear. Never render it white or solid.
 
 ## Canva portfolio (separate from the website)
 
@@ -158,10 +162,10 @@ Chats don't share memory. Record Canva decisions here.
   - Version 3: `DAHet0JiSZ4` "version 3" (22 pages: bottle 3, ARAH 2, Red Light 2, Photo Album 2, vest 2, breathing mask 2, baby monitor 3, breathing trainer 3, heater 3). His idea, and his pick.
     Every new project goes into this file. Versions 1 and 2 are kept for reference only, so don't edit them.
 - Never edit an older version to make a new one. Copy the file first.
-- Projects so far, in order: Inspire water bottle, ARAH, Red Light, Digital Photo Album, Air Sampling Vest, Industrial Breathing Mask, Baby Monitor, Breathing Trainer, Five-Channel Heater.
+- Projects so far, in order: Inspire water bottle, ARAH, Red Light, Digital Photo Album, Air Sampling Vest, Industrial Breathing Mask, Baby Monitor, Breathing Trainer, Low Temperature Heating Device.
 - Next: other projects, only after Haris says go.
   - 4-in-1 Games Set: previews shown, not approved. He didn't ask for a rebuilt green box. Use the real black box, or his STEP file if he sends it.
-  - Breathing trainer and Five-Channel Heater: done, three pages each, at the end of version 3.
+  - Breathing trainer and Low Temperature Heating Device: done, three pages each, at the end of version 3.
 
 Style, from the bottle pages:
 - Page 1588 x 1123. Font `YAFdJvSyp_k,3`.
