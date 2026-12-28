@@ -144,10 +144,13 @@ The cloud browser may lack H.264, so an MP4 failure there is not a site bug.
 - Low Temperature Heating Device (LTHD; the page file and folder are still `heater`). Haris chose this name over "Tattoo Syringe Warmer". It warms tattoo syringes, the target is 37 °C
   and each channel takes three syringe sizes. How a channel does that isn't in any report, so don't explain it until he does.
   His report's ten-heater test was set to 36 °C, so the page gives 37 as the target and 36 as the test.
-  Flexible film heaters, a thermistor per channel, PWM. The syringes in the render are generic. The cream and orange colours are a render; the real one is black and white.
+  Flexible film heaters, a thermistor per channel, PWM. The syringes in the render are generic: clear barrels with cobalt ink (red ink looked like blood).
+  Renders are black and white like the real one, on dusty pink `#dcaabd`. The old cream and orange version is gone, so don't bring it back.
   Keep chip brands and the monitor behind the prototype off the site.
   Haris asked for CAD views here (`cad-*.webp`, rendered grey with edge lines from his STEP file). The Canva cover has the syringe render.
-- Breathing trainer: the mouthpiece is clear. Never render it white or solid.
+- Breathing trainer: the mouthpiece is clear. Never render it white or solid. The body is one colour, orange `#ff8a12`, on deep teal `#14505c`.
+  Haris hated two-tone bodies. Trainers must rest where gravity puts them and never cover each other.
+  In the home page line-up three stand together (two in front, one on a cream stand) at the same width as the other products.
 
 ## Canva portfolio (separate from the website)
 
