@@ -153,6 +153,8 @@ The cloud browser may lack H.264, so an MP4 failure there is not a site bug.
   Haris asked for CAD views here (`cad-*.webp`, rendered grey with edge lines from his STEP file). The Canva cover has the syringe render.
 - Breathing trainer: the mouthpiece is clear. Never render it white or solid. The body is one colour, orange `#ff8a12`, on deep teal `#14505c`.
   Haris hated two-tone bodies. Trainers must rest where gravity puts them and never cover each other.
+  Assembly order from his CAD, mouth end first: mouthpiece, ring, housing, valve plate (six holes), wheel. The valve plate clips into the back
+  of the housing, on the wheel side. An early exploded render had those two swapped and Haris caught it.
   In the home page line-up three stand together (two in front, one on a cream stand) at the same width as the other products.
 
 ## Canva portfolio (separate from the website)
