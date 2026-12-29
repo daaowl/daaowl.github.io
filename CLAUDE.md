@@ -156,6 +156,12 @@ The cloud browser may lack H.264, so an MP4 failure there is not a site bug.
   On 29 December he sent a photo of the real prototypes: three small red covers, a square orange version, then the long white case, clips, wired board and
   sensor in a blue case. So it was built and wired, and the page still says 3D CAD only: fix that and add prototype photos with the next batch.
   Every white front has the other company's logo and approval marks, so crop, blur or avoid them.
+  More arrived the same day: 16 photos and two clips. Order of versions: small red case around the board, orange case with a side switch,
+  blue full-size case with clip and screws, then white. The blue sensor has the same fan grille and four holes as the CAD, so the particle sensor is confirmed.
+  A small temperature and humidity board sits in the orange version, and the final case has three slits on that side.
+  Logo-free material: the hand-held side view, the two sensor photos, the board photo, the blue back (crop out the front beside it),
+  and parts of the clip that puts the battery, sensor and board into the white case. The fronts and the approval marks stay out:
+  nothing shows the device was certified. The screen is off in every photo, so don't claim it was shown working.
 - Still to add to the site: foldable medical trolley and motorised hair brush.
 - Foldable medical trolley: never prototyped. The files were sent to the client, so the page runs on renders from his CAD and must not say it was built.
   The CAD, reports, part drawings and his own renders are received. Skip the renders with another brand's bottle, the price sheet and the drawings.
