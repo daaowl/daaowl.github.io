@@ -20,11 +20,12 @@ pricing, private messages or a phone number in any file here.
 Plain static HTML, CSS and JS. No framework, build step or web fonts. The old
 generator scripts were never committed, so edit the HTML directly.
 
-- `index.html`: hero line-up of the same eleven products (the mask sits on a head, because alone it reads as a dumbbell), a colour section plus a prototype band for each of the top eleven (bottle, ARAH, Red Light, album, baby monitor, mask, vest, heating device, breathing trainer, drinks dispenser, chicken coop), More projects list, About, contact, footer.
+- `index.html`: hero line-up of fourteen products on two shelves (the mask sits on a head, because alone it reads as a dumbbell), a colour section plus a prototype band for each of the fourteen, More projects list, About, contact, footer.
   Styled by `home.css` only. Its images are in `img/home/`.
 - `projects/<slug>.html`: one page per project
 - `bottle.css`: the bottle case study only, rebuilt in the home page style. It also uses cut-outs from `img/home/`.
-- `case.css`: the Red Light, ARAH, Photo Album, Air Sampling Vest, Breathing Mask, Baby Monitor, Breathing Trainer, Low Temperature Heating Device Wearable Drinks Dispenser, Backyard Chicken Coop and Air Sample Tester case studies, scoped by a body class (`rl`, `ar`, `al`, `av`, `mk`, `bm`, `bt`, `ht`, `ds`, `cp`, `at`).
+- `case.css`: the Red Light, ARAH, Photo Album, Air Sampling Vest, Breathing Mask, Baby Monitor, Breathing Trainer, Low Temperature Heating Device Wearable Drinks Dispenser, Backyard Chicken Coop, Air Sample Tester, Motorised Hair Brush and Foldable Medical Trolley case studies, scoped by a body class (`rl`, `ar`, `al`, `av`, `mk`, `bm`, `bt`, `ht`, `ds`, `cp`, `at`, `hb`, `ty`).
+  `.mats` is the shared section for the photo of every part laid out on the green mat.
 - `style.css`: styles for the project pages, design tokens at the top
 - `main.js`: click a photo to enlarge it (`<dialog class="viewer">`)
 - `img/<slug>/NN.webp`: project images; `img/lab/`: Prototypes section
@@ -33,9 +34,10 @@ generator scripts were never committed, so edit the HTML directly.
 Header and footer markup is copied into every page. Change it in all of them.
 
 Project order, which also sets the previous/next links (they loop):
-bottle, redlight, arah, album, baby-monitor, breathing-trainer, rolli, dispenser, coop, air-tester, games, vest, heater, vcrs, mask, rachio, bathtub.
+bottle, redlight, arah, album, baby-monitor, breathing-trainer, rolli, dispenser, coop, hair-brush, air-tester, trolley, games, vest, heater, vcrs, mask, rachio, bathtub.
 The home page shows baby monitor and mask before the vest, then the heating device and the trainer, so picture sides alternate.
 Most impressive first, bottle at the top. Haris asked for this order by quality.
+The home page ends with coop, hair brush, air tester, trolley.
 The breathing trainer page keeps its images in `img/breathing/`.
 
 ## Design direction
@@ -52,7 +54,7 @@ What was tried:
 6. Home page rebuilt in December 2026 to match the Canva portfolio: huge type, one full-colour section per product,
    cut-outs, then a band of real prototypes. Case studies open only from a button. **Current for the home page.**
    Haris wants only strong renders and prototype photos there. The vest joined the top four once it had good renders.
-   The baby monitor and breathing mask joined it on 27 December, as wide renders (`img/home/*-wide.webp`). The heating device and breathing trainer joined on 28 December. The other six projects are a plain text list.
+   The baby monitor and breathing mask joined it on 27 December, as wide renders (`img/home/*-wide.webp`). The heating device and breathing trainer joined on 28 December. The dispenser, coop, hair brush, air tester and trolley followed on 29 December. The rest are a plain text list.
    When a project page gets new renders, check whether the home page needs them too. Haris judges the site by its home page.
    The design system below covers the project pages. They keep the old look until he asks for a restyle.
 7. Bottle case study rebuilt in the same style: selling points first (caps, writing panel), then concepts, prints and base,
@@ -90,6 +92,10 @@ Use the CSS variables in `style.css`. Don't add one-off values.
 - Wrong crops are what Haris hates most. The whole prototype must be in frame, centred, and fill most of it.
   No cut-off products, no big empty areas. Check every image by eye at 390px and 1440px.
 - For each version show the complete assembled prototype first, then the parts.
+- **Must have, on every platform (site, home page, both Canva decks, both PDFs):** the photo of the green mat loaded with every prototype and part,
+  for every project that has one. Bottle, Red Light, album, trainer, heating device, air tester and hair brush have one. ARAH's spread is on a white table.
+  The rest have none. When Haris sends one, add it everywhere. Next in line: the product in a hand, then assembled photos. Never pick loose sensor or board shots over these.
+- `img/redlight/mat.webp` is turned upright on purpose. Don't rotate it back.
 - Every photo must make sense in two seconds. No photos of loose parts that explain nothing.
   Never use the bottle base lids photo (old `img/bottle/35.webp`) again. Same for the Red Light snap-fit test rings
   (old `25.webp`) and the button and USB-C seal photos (old `28.webp`, `29.webp`). The Red Light page has no Sealing section.
@@ -130,14 +136,10 @@ The cloud browser may lack H.264, so an MP4 failure there is not a site bug.
 ## Open items
 
 - More projects are coming.
-- Motorised hair brush: next new project. CAD, reports, five prototype photos and two clips received on 29 December. He is sending more, so wait for his go.
-  Photos: parts laid out on the mat (three end covers, five roller plates, ribbed roller mounts, handle covers, bearings), a glossy black
-  version with ribbed rollers and an open handle, and an assembled one with a white slotted belt. One clip shows it held and pressed at the
-  handle buttons on a desk: crop out the monitor and desk clutter. He asked for pictures from the reports: 14 picked, from boxy CAD to powered prototype.
-  Leave out report images of stock brush belts, supplier orders, the circuit board and company logos.
-  A motor drives a belt of bristles around an oval head, the battery sits in the handle,
-  and the front cover comes off to swap the belt. Story: boxy first CAD to oval printed body, removable cover, printed bristle tests, wired prototype.
-  Ask him whether the softer remade belt worked and who designed the circuit board. Leave out company names, suppliers and stock belt photos.
+- Every new project goes everywhere without being asked twice: site page, home page, both Canva decks, both PDFs.
+- Motorised hair brush page (`projects/hair-brush.html`): built from his photos, CAD and report images. The belt and bristles in the renders are drawn for the picture.
+  Leave out report images of stock brush belts, supplier orders, the circuit board and company logos. In the clip, crop out the monitor and desk clutter.
+  Still to ask him: did the softer remade belt work, and who designed the circuit board. Claim neither.
 - 3D model viewers for projects: planned for later. Don't start until asked.
 - The ARAH client photo is in Canva only. Don't put it on the public site unless Haris confirms the client agrees.
 - Only the breathing trainer, red light, album, bottle, dispenser and baby monitor pages list Role and Tools. The others need that info from Haris.
@@ -148,21 +150,12 @@ The cloud browser may lack H.264, so an MP4 failure there is not a site bug.
   Don't say it was built, and don't use photos of or links to the shop-bought coop it was based on, because that is another company's product.
   The wood and roof colours are chosen for the render. His CAD has no floor in the main body and no mesh on the frames, so don't claim either.
   Role is not listed until he gives it.
-- Air Sample Tester page (`projects/air-tester.html`, images in `img/air-tester/`): lime, charcoal and white, renders from his CAD. Haris knows little about
-  this project and asked for a best reading of the CAD. The biggest part inside is 50 x 38 x 21 mm with a fan grille and vents, which matches a common
-  particle sensor, so the page calls it a clip-on air monitor. The PM2.5 number on the screen and the colours are examples. The CAD has another company's
-  logo moulded into the front: it is covered in the renders and must stay off the site. No role, tools, accuracy, app or test claims until he gives them.
-  It sits in the More projects list, not in the big home sections.
-  Four prototype rounds were printed and wired: red, orange, blue, white. The page has a section for them and one for the assembly, with a cropped clip.
-  Every white front has the other company's logo and approval marks, so crop, blur or avoid them.
-  More arrived the same day: 16 photos and two clips. Order of versions: small red case around the board, orange case with a side switch,
-  blue full-size case with clip and screws, then white. The blue sensor has the same fan grille and four holes as the CAD, so the particle sensor is confirmed.
-  A small temperature and humidity board sits in the orange version, and the final case has three slits on that side.
-  Logo-free material: the hand-held side view, the two sensor photos, the board photo, the blue back (crop out the front beside it),
-  and parts of the clip that puts the battery, sensor and board into the white case. The wireless module's code is blurred. The fronts and the approval marks stay out:
-  nothing shows the device was certified. The screen is off in every photo, so don't claim it was shown working.
-- Still to add to the site: foldable medical trolley and motorised hair brush.
-- Foldable medical trolley: never prototyped. The files were sent to the client, so the page runs on renders from his CAD and must not say it was built.
+- Air Sample Tester page (`projects/air-tester.html`, images in `img/air-tester/`): Haris knows little about this project and asked for a best reading of the CAD.
+  The particle sensor is confirmed by the photos: same fan grille and four holes as the CAD. The PM2.5 number on the screen and the colours in the render are examples.
+  The white fronts carry another company's logo and approval marks, and the wireless module has a code: cover, blur or crop them everywhere.
+  Nothing shows it was certified. The screen is off in every photo, so don't claim it was shown working. No role, tools, accuracy or app claims until he gives them.
+  Lead with the hand-held photo, the assembled fronts and backs, and the loaded mat. He called an earlier version built on sensor close-ups an abomination.
+- Foldable medical trolley (`projects/trolley.html`, images in `img/trolley/`): never prototyped. The files were sent to the client, so the page runs on renders from his CAD and must not say it was built.
   The CAD, reports, part drawings and his own renders are received. Skip the renders with another brand's bottle, the price sheet and the drawings.
 - Drinks dispenser is worn on the chest, with straps through the mounts in his CAD. The straps are a concept.
 - Red light and album pages: keep them general, as they are now. Ask Haris before adding technical detail or numbers.
@@ -197,10 +190,11 @@ Chats don't share memory. Record Canva decisions here.
   - Version 1: `DAHet2vLnto` "previous version" (6 pages, two per project).
   - Version 2: `DAHetVHiH1w` "bottle sample" (6 pages, two per project, https://canva.link/0hos534zd5mw6vz).
     Haris found the ARAH and Red Light second pages too empty and liked version 1 better there.
-  - Version 3: `DAHet0JiSZ4` "version 3" (29 pages: bottle 3, ARAH 2, Red Light 2, Photo Album 2, vest 2, breathing mask 2, baby monitor 3, breathing trainer 3, heater 3, drinks dispenser 4, chicken coop 3). His idea, and his pick.
+  - Version 3: `DAHet0JiSZ4` "version 3" (35 pages: bottle 3, ARAH 2, Red Light 2, Photo Album 2, vest 2, breathing mask 2, baby monitor 3, breathing trainer 3, heater 3, drinks dispenser 4, chicken coop 3, air tester 2, hair brush 2, trolley 2). His idea, and his pick.
     Every new project goes into this file. Versions 1 and 2 are kept for reference only, so don't edit them.
 - Never edit an older version to make a new one. Copy the file first.
-- Projects so far, in order: Inspire water bottle, ARAH, Red Light, Digital Photo Album, Air Sampling Vest, Industrial Breathing Mask, Baby Monitor, Breathing Trainer, Low Temperature Heating Device, Wearable Drinks Dispenser, Backyard Chicken Coop.
+- Projects so far, in order: Inspire water bottle, ARAH, Red Light, Digital Photo Album, Air Sampling Vest, Industrial Breathing Mask, Baby Monitor, Breathing Trainer, Low Temperature Heating Device, Wearable Drinks Dispenser, Backyard Chicken Coop, Air Sample Tester, Motorised Hair Brush, Foldable Medical Trolley.
+- Loaded mat photos are on pages 3, 7, 9, 19, 22, 31 and 33. Haris wants the air tester at exactly two pages.
 - Next: other projects, only after Haris says go.
   - 4-in-1 Games Set: previews shown, not approved. He didn't ask for a rebuilt green box. Use the real black box, or his STEP file if he sends it.
   - Breathing trainer and Low Temperature Heating Device: done, three pages each, at the end of version 3.
