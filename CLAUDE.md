@@ -130,6 +130,10 @@ The cloud browser may lack H.264, so an MP4 failure there is not a site bug.
 ## Open items
 
 - More projects are coming.
+- Motorised hair brush: next new project, on hold. Haris will upload the CAD later, so don't start until it arrives and he says go.
+  He has already sent the project reports. A motor drives a belt of bristles around an oval head, the battery sits in the handle,
+  and the front cover comes off to swap the belt. Story: boxy first CAD to oval printed body, removable cover, printed bristle tests, wired prototype.
+  Ask him whether the softer remade belt worked and who designed the circuit board. Leave out company names, suppliers and stock belt photos.
 - 3D model viewers for projects: planned for later. Don't start until asked.
 - The ARAH client photo is in Canva only. Don't put it on the public site unless Haris confirms the client agrees.
 - Only the breathing trainer, red light, album, bottle, dispenser and baby monitor pages list Role and Tools. The others need that info from Haris.
