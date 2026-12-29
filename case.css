@@ -1,4 +1,4 @@
-/* Case studies in the home page style: Red Light (.rl), ARAH (.ar), Photo Album (.al), Air Sampling Vest (.av), Breathing Mask (.mk), Baby Monitor (.bm), Breathing Trainer (.bt), Low Temperature Heating Device (.ht), Wearable Drinks Dispenser (.ds), Backyard Chicken Coop (.cp). The bottle uses bottle.css. */
+/* Case studies in the home page style: Red Light (.rl), ARAH (.ar), Photo Album (.al), Air Sampling Vest (.av), Breathing Mask (.mk), Baby Monitor (.bm), Breathing Trainer (.bt), Low Temperature Heating Device (.ht), Wearable Drinks Dispenser (.ds), Backyard Chicken Coop (.cp), Air Sample Tester (.at). The bottle uses bottle.css. */
 *{box-sizing:border-box;margin:0}body{font:18px/1.5 "Helvetica Neue",Helvetica,Arial,Inter,sans-serif;color:#1c1c1a;background:#fff;overflow-x:clip;-webkit-font-smoothing:antialiased}
 img{display:block;max-width:100%;width:auto;height:auto}a{color:inherit}
 .w{max-width:1360px;margin:auto;padding:0 40px;position:relative}
@@ -124,3 +124,13 @@ a:focus-visible{outline:3px solid;outline-offset:4px}.next a:focus-visible{outli
 @media(max-width:900px){.cp h1{font-size:13vw}.cp .hero{padding-top:56px}.cp .hero .w{position:relative;inset:auto;display:block;padding-top:24px;padding-bottom:56px}.cpo .w,.cpj,.cpx .w{grid-template-columns:minmax(0,1fr)}.cpj>div{padding:48px 20px 64px}.cpz dl{grid-template-columns:1fr 1fr}.cpx>img{width:calc(100% - 24px)}}
 @media(max-width:700px){.cpn .g{grid-template-columns:minmax(0,1fr)}}
 .cpw{background:#6d3a20}
+/* air sample tester */
+.at{color:#1b2023}.at header,.at .hero{color:#fff}.at .hero{padding:0;background:#22272b}.at .hero img{width:100%}.at .hero .w{position:absolute;inset:0;padding-top:104px}.at h1{font-size:min(8.4vw,128px);max-width:5em}.at .hero .p{max-width:19em}
+.atc{background:#c4e63c;padding:0;display:grid;grid-template-columns:1fr 1fr;align-items:center}.atc img{width:100%}.atc>div{padding:64px 40px 64px 64px;max-width:660px}
+.atx{background:#cfd8c4;padding-bottom:64px}.atx .w{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:end}.atx .p{margin:0}.atx>img{width:min(100% - 80px,1000px);margin:40px auto 0}
+.ati{background:#22272b;color:#fff}.ati .w{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}.ati img{width:100%}
+.atp{background:#fff}.atp .p{max-width:34em}.atp .g{display:grid;grid-template-columns:1fr 1fr .453fr .637fr;gap:16px;margin-top:48px}.atb .g{display:grid;grid-template-columns:.8fr .8fr 1.256fr;gap:16px;margin-top:48px}.atp figure,.atb figure{margin:0}.atp .g img,.atb .g img,.atb video{width:100%;height:auto;display:block;border-radius:16px}.atp figcaption,.atb figcaption{margin-top:12px;font-size:16px;line-height:1.45}.atb{background:#c4e63c}
+.atz{background:#cfd8c4}.atz dl{display:grid;grid-template-columns:1fr 1fr;gap:32px;max-width:none;margin:0}.atz p{margin-top:48px}.nt{background:#22272b}
+@media(max-width:1100px){.at .p{font-size:18px}.atx .w,.ati .w{gap:32px}.atc>div{padding:40px 32px}}
+@media(max-width:900px){.at h1{font-size:15vw}.at .hero{padding-top:56px}.at .hero .w{position:relative;inset:auto;display:block;padding-top:24px;padding-bottom:56px}.atc,.atx .w,.ati .w{grid-template-columns:minmax(0,1fr)}.atc>div{padding:48px 40px 64px}.atx>img{width:calc(100% - 24px)}}
+@media(max-width:700px){.atp .g{grid-template-columns:repeat(12,minmax(0,1fr));gap:24px 0;column-gap:8px}.atp figure{grid-column:span 6}.atp figure:nth-child(3){grid-column:span 5}.atp figure:nth-child(4){grid-column:span 7}.atb .g{grid-template-columns:1fr 1fr}.atb figure:last-child{grid-column:1/-1}.atc>div{padding:48px 20px 64px}.atz dl{grid-template-columns:minmax(0,1fr)}}
