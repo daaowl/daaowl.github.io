@@ -159,8 +159,12 @@ The cloud browser may lack H.264, so an MP4 failure there is not a site bug.
   The white fronts carry another company's logo and approval marks, and the wireless module has a code: cover, blur or crop them everywhere.
   Nothing shows it was certified. The screen is off in every photo, so don't claim it was shown working. No role, tools, accuracy or app claims until he gives them.
   Lead with the hand-held photo, the assembled fronts and backs, and the loaded mat. He called an earlier version built on sensor close-ups an abomination.
+- Hair brush exploded view: handle on the left, its cover and the buttons on top. An early render was upside down and Haris caught it.
+  The first supplier belts were too stiff, and softer ones were next.
 - Foldable medical trolley (`projects/trolley.html`, images in `img/trolley/`): never prototyped. The files were sent to the client, so the page runs on renders from his CAD and must not say it was built.
-  The CAD, reports, part drawings and his own renders are received. Skip the renders with another brand's bottle, the price sheet and the drawings.
+  It is a sheet metal project and must look like one: his own dark and sunlit renders, the folding sketch, each CAD version, the sheet metal parts.
+  Haris found the first page, with new renders on blue, too bland. Skip the renders with another brand's bottle and the price sheet.
+  The parts list drawing is in Canva and the PDFs only, without its title block. Drawings stay off this site.
 - Drinks dispenser is worn on the chest, with straps through the mounts in his CAD. The straps are a concept.
 - Red light and album pages: keep them general, as they are now. Ask Haris before adding technical detail or numbers.
 - Baby monitor page: the renders use Haris's real case CAD (v7). Only the strap is modelled by eye, because it wasn't in the files.
@@ -185,6 +189,16 @@ The cloud browser may lack H.264, so an MP4 failure there is not a site bug.
   of the housing, on the wheel side. An early exploded render had those two swapped and Haris caught it.
   In the home page line-up three stand together (two in front, one on a cream stand) at the same width as the other products.
 
+## Finding his photos and files
+
+His uploads are sorted into one folder per project, kept outside this public repo, with an `INDEX.md` and a `SHEET.jpg` contact sheet in each.
+When Haris names a project, open that project's folder only. Never trawl everything, and never bring up another project.
+
+## PDF portfolios
+
+- His own version: packed pages, CAD and prototype photos first, one or two renders at most, project order unchanged. He likes this one.
+- Technical version: problem, fix and evidence for each project.
+
 ## Canva portfolio (separate from the website)
 
 Chats don't share memory. Record Canva decisions here.
@@ -194,7 +208,7 @@ Chats don't share memory. Record Canva decisions here.
   - Version 1: `DAHet2vLnto` "previous version" (6 pages, two per project).
   - Version 2: `DAHetVHiH1w` "bottle sample" (6 pages, two per project, https://canva.link/0hos534zd5mw6vz).
     Haris found the ARAH and Red Light second pages too empty and liked version 1 better there.
-  - Version 3: `DAHet0JiSZ4` "version 3" (35 pages: bottle 3, ARAH 2, Red Light 2, Photo Album 2, vest 2, breathing mask 2, baby monitor 3, breathing trainer 3, heater 3, drinks dispenser 4, chicken coop 3, air tester 2, hair brush 2, trolley 2). His idea, and his pick.
+  - Version 3: `DAHet0JiSZ4` "version 3" (38 pages: bottle 3, ARAH 2, Red Light 2, Photo Album 2, vest 2, breathing mask 2, baby monitor 3, breathing trainer 3, heater 3, drinks dispenser 4, chicken coop 3, air tester 2, hair brush 3, trolley 4). His idea, and his pick.
     Every new project goes into this file. Versions 1 and 2 are kept for reference only, so don't edit them.
 - Never edit an older version to make a new one. Copy the file first.
 - Projects so far, in order: Inspire water bottle, ARAH, Red Light, Digital Photo Album, Air Sampling Vest, Industrial Breathing Mask, Baby Monitor, Breathing Trainer, Low Temperature Heating Device, Wearable Drinks Dispenser, Backyard Chicken Coop, Air Sample Tester, Motorised Hair Brush, Foldable Medical Trolley.
