@@ -20,11 +20,11 @@ pricing, private messages or a phone number in any file here.
 Plain static HTML, CSS and JS. No framework, build step or web fonts. The old
 generator scripts were never committed, so edit the HTML directly.
 
-- `index.html`: hero line-up of the same ten products (the mask sits on a head, because alone it reads as a dumbbell), a colour section plus a prototype band for each of the top ten (bottle, ARAH, Red Light, album, baby monitor, mask, vest, heating device, breathing trainer, drinks dispenser), More projects list, About, contact, footer.
+- `index.html`: hero line-up of the same eleven products (the mask sits on a head, because alone it reads as a dumbbell), a colour section plus a prototype band for each of the top eleven (bottle, ARAH, Red Light, album, baby monitor, mask, vest, heating device, breathing trainer, drinks dispenser, chicken coop), More projects list, About, contact, footer.
   Styled by `home.css` only. Its images are in `img/home/`.
 - `projects/<slug>.html`: one page per project
 - `bottle.css`: the bottle case study only, rebuilt in the home page style. It also uses cut-outs from `img/home/`.
-- `case.css`: the Red Light, ARAH, Photo Album, Air Sampling Vest, Breathing Mask, Baby Monitor, Breathing Trainer, Low Temperature Heating Device and Wearable Drinks Dispenser case studies, scoped by a body class (`rl`, `ar`, `al`, `av`, `mk`, `bm`, `bt`, `ht`, `ds`).
+- `case.css`: the Red Light, ARAH, Photo Album, Air Sampling Vest, Breathing Mask, Baby Monitor, Breathing Trainer, Low Temperature Heating Device Wearable Drinks Dispenser and Backyard Chicken Coop case studies, scoped by a body class (`rl`, `ar`, `al`, `av`, `mk`, `bm`, `bt`, `ht`, `ds`, `cp`).
 - `style.css`: styles for the project pages, design tokens at the top
 - `main.js`: click a photo to enlarge it (`<dialog class="viewer">`)
 - `img/<slug>/NN.webp`: project images; `img/lab/`: Prototypes section
@@ -33,7 +33,7 @@ generator scripts were never committed, so edit the HTML directly.
 Header and footer markup is copied into every page. Change it in all of them.
 
 Project order, which also sets the previous/next links (they loop):
-bottle, redlight, arah, album, baby-monitor, breathing-trainer, rolli, dispenser, games, vest, heater, vcrs, mask, rachio, bathtub.
+bottle, redlight, arah, album, baby-monitor, breathing-trainer, rolli, dispenser, coop, games, vest, heater, vcrs, mask, rachio, bathtub.
 The home page shows baby monitor and mask before the vest, then the heating device and the trainer, so picture sides alternate.
 Most impressive first, bottle at the top. Haris asked for this order by quality.
 The breathing trainer page keeps its images in `img/breathing/`.
@@ -130,11 +130,20 @@ The cloud browser may lack H.264, so an MP4 failure there is not a site bug.
 ## Open items
 
 - More projects are coming.
+- Motorised hair brush: next new project, on hold. Haris will upload the CAD later, so don't start until it arrives and he says go.
+  He has already sent the project reports. A motor drives a belt of bristles around an oval head, the battery sits in the handle,
+  and the front cover comes off to swap the belt. Story: boxy first CAD to oval printed body, removable cover, printed bristle tests, wired prototype.
+  Ask him whether the softer remade belt worked and who designed the circuit board. Leave out company names, suppliers and stock belt photos.
 - 3D model viewers for projects: planned for later. Don't start until asked.
 - The ARAH client photo is in Canva only. Don't put it on the public site unless Haris confirms the client agrees.
 - Only the breathing trainer, red light, album, bottle, dispenser and baby monitor pages list Role and Tools. The others need that info from Haris.
 - Dispenser page: rebuilt on 29 December with renders from his STEP files, on wine red, and added to the home page. The colours and drinks are invented for the render.
   Tier rotation is tested. The doors and tube valve need another prototype. Cooling, insulation and straps are not built, so never claim them.
+- Backyard Chicken Coop page (`projects/coop.html`, images in `img/coop/`): renders from his SolidWorks assembly, on moss green, tan and rust brown.
+  Haris designed, modelled and drew it: 12 drawing sets, 88 sheets, one of them blank. Never name the client and never show the drawings.
+  Don't say it was built, and don't use photos of or links to the shop-bought coop it was based on, because that is another company's product.
+  The wood and roof colours are chosen for the render. His CAD has no floor in the main body and no mesh on the frames, so don't claim either.
+  Role is not listed until he gives it.
 - Red light and album pages: keep them general, as they are now. Ask Haris before adding technical detail or numbers.
 - Baby monitor page: the renders use Haris's real case CAD (v7). Only the strap is modelled by eye, because it wasn't in the files.
   The grille is two straight slots. The light is one small, sharp red point beside the button. The soft glow in the video is a prototype flaw, so never render it diffused. Haris hated the old CAD and concept screenshots.
@@ -167,10 +176,10 @@ Chats don't share memory. Record Canva decisions here.
   - Version 1: `DAHet2vLnto` "previous version" (6 pages, two per project).
   - Version 2: `DAHetVHiH1w` "bottle sample" (6 pages, two per project, https://canva.link/0hos534zd5mw6vz).
     Haris found the ARAH and Red Light second pages too empty and liked version 1 better there.
-  - Version 3: `DAHet0JiSZ4` "version 3" (25 pages: bottle 3, ARAH 2, Red Light 2, Photo Album 2, vest 2, breathing mask 2, baby monitor 3, breathing trainer 3, heater 3, drinks dispenser 3). His idea, and his pick.
+  - Version 3: `DAHet0JiSZ4` "version 3" (28 pages: bottle 3, ARAH 2, Red Light 2, Photo Album 2, vest 2, breathing mask 2, baby monitor 3, breathing trainer 3, heater 3, drinks dispenser 3, chicken coop 3). His idea, and his pick.
     Every new project goes into this file. Versions 1 and 2 are kept for reference only, so don't edit them.
 - Never edit an older version to make a new one. Copy the file first.
-- Projects so far, in order: Inspire water bottle, ARAH, Red Light, Digital Photo Album, Air Sampling Vest, Industrial Breathing Mask, Baby Monitor, Breathing Trainer, Low Temperature Heating Device, Wearable Drinks Dispenser.
+- Projects so far, in order: Inspire water bottle, ARAH, Red Light, Digital Photo Album, Air Sampling Vest, Industrial Breathing Mask, Baby Monitor, Breathing Trainer, Low Temperature Heating Device, Wearable Drinks Dispenser, Backyard Chicken Coop.
 - Next: other projects, only after Haris says go.
   - 4-in-1 Games Set: previews shown, not approved. He didn't ask for a rebuilt green box. Use the real black box, or his STEP file if he sends it.
   - Breathing trainer and Low Temperature Heating Device: done, three pages each, at the end of version 3.
