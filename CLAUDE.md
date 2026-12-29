@@ -130,7 +130,11 @@ The cloud browser may lack H.264, so an MP4 failure there is not a site bug.
 ## Open items
 
 - More projects are coming.
-- Motorised hair brush: next new project, on hold until his photos arrive and he says go.
+- Motorised hair brush: next new project. CAD, reports, five prototype photos and two clips received on 29 December. He is sending more, so wait for his go.
+  Photos: parts laid out on the mat (three end covers, five roller plates, ribbed roller mounts, handle covers, bearings), a glossy black
+  version with ribbed rollers and an open handle, and an assembled one with a white slotted belt. One clip shows it held and pressed at the
+  handle buttons on a desk: crop out the monitor and desk clutter. He asked for pictures from the reports: 14 picked, from boxy CAD to powered prototype.
+  Leave out report images of stock brush belts, supplier orders, the circuit board and company logos.
   He has already sent the project reports and the CAD. Photos are coming. A motor drives a belt of bristles around an oval head, the battery sits in the handle,
   and the front cover comes off to swap the belt. Story: boxy first CAD to oval printed body, removable cover, printed bristle tests, wired prototype.
   Ask him whether the softer remade belt worked and who designed the circuit board. Leave out company names, suppliers and stock belt photos.
@@ -149,7 +153,12 @@ The cloud browser may lack H.264, so an MP4 failure there is not a site bug.
   particle sensor, so the page calls it a clip-on air monitor. The PM2.5 number on the screen and the colours are examples. The CAD has another company's
   logo moulded into the front: it is covered in the renders and must stay off the site. No role, tools, accuracy, app or test claims until he gives them.
   It sits in the More projects list, not in the big home sections.
-- Still to add to the site: foldable medical trolley (CAD, reports and renders received) and motorised hair brush (CAD received, photos coming).
+  On 29 December he sent a photo of the real prototypes: three small red covers, a square orange version, then the long white case, clips, wired board and
+  sensor in a blue case. So it was built and wired, and the page still says 3D CAD only: fix that and add prototype photos with the next batch.
+  Every white front has the other company's logo and approval marks, so crop, blur or avoid them.
+- Still to add to the site: foldable medical trolley and motorised hair brush.
+- Foldable medical trolley: never prototyped. The files were sent to the client, so the page runs on renders from his CAD and must not say it was built.
+  The CAD, reports, part drawings and his own renders are received. Skip the renders with another brand's bottle, the price sheet and the drawings.
 - Drinks dispenser is worn on the chest, with straps through the mounts in his CAD. The straps are a concept.
 - Red light and album pages: keep them general, as they are now. Ask Haris before adding technical detail or numbers.
 - Baby monitor page: the renders use Haris's real case CAD (v7). Only the strap is modelled by eye, because it wasn't in the files.
