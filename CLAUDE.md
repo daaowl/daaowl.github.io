@@ -135,7 +135,7 @@ The cloud browser may lack H.264, so an MP4 failure there is not a site bug.
   version with ribbed rollers and an open handle, and an assembled one with a white slotted belt. One clip shows it held and pressed at the
   handle buttons on a desk: crop out the monitor and desk clutter. He asked for pictures from the reports: 14 picked, from boxy CAD to powered prototype.
   Leave out report images of stock brush belts, supplier orders, the circuit board and company logos.
-  He has already sent the project reports and the CAD. Photos are coming. A motor drives a belt of bristles around an oval head, the battery sits in the handle,
+  A motor drives a belt of bristles around an oval head, the battery sits in the handle,
   and the front cover comes off to swap the belt. Story: boxy first CAD to oval printed body, removable cover, printed bristle tests, wired prototype.
   Ask him whether the softer remade belt worked and who designed the circuit board. Leave out company names, suppliers and stock belt photos.
 - 3D model viewers for projects: planned for later. Don't start until asked.
@@ -153,14 +153,13 @@ The cloud browser may lack H.264, so an MP4 failure there is not a site bug.
   particle sensor, so the page calls it a clip-on air monitor. The PM2.5 number on the screen and the colours are examples. The CAD has another company's
   logo moulded into the front: it is covered in the renders and must stay off the site. No role, tools, accuracy, app or test claims until he gives them.
   It sits in the More projects list, not in the big home sections.
-  On 29 December he sent a photo of the real prototypes: three small red covers, a square orange version, then the long white case, clips, wired board and
-  sensor in a blue case. So it was built and wired, and the page still says 3D CAD only: fix that and add prototype photos with the next batch.
+  Four prototype rounds were printed and wired: red, orange, blue, white. The page has a section for them and one for the assembly, with a cropped clip.
   Every white front has the other company's logo and approval marks, so crop, blur or avoid them.
   More arrived the same day: 16 photos and two clips. Order of versions: small red case around the board, orange case with a side switch,
   blue full-size case with clip and screws, then white. The blue sensor has the same fan grille and four holes as the CAD, so the particle sensor is confirmed.
   A small temperature and humidity board sits in the orange version, and the final case has three slits on that side.
   Logo-free material: the hand-held side view, the two sensor photos, the board photo, the blue back (crop out the front beside it),
-  and parts of the clip that puts the battery, sensor and board into the white case. The fronts and the approval marks stay out:
+  and parts of the clip that puts the battery, sensor and board into the white case. The wireless module's code is blurred. The fronts and the approval marks stay out:
   nothing shows the device was certified. The screen is off in every photo, so don't claim it was shown working.
 - Still to add to the site: foldable medical trolley and motorised hair brush.
 - Foldable medical trolley: never prototyped. The files were sent to the client, so the page runs on renders from his CAD and must not say it was built.
