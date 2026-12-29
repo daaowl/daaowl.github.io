@@ -20,11 +20,11 @@ pricing, private messages or a phone number in any file here.
 Plain static HTML, CSS and JS. No framework, build step or web fonts. The old
 generator scripts were never committed, so edit the HTML directly.
 
-- `index.html`: hero line-up of the same nine products (the mask sits on a head, because alone it reads as a dumbbell), a colour section plus a prototype band for each of the top nine (bottle, ARAH, Red Light, album, baby monitor, mask, vest, heating device, breathing trainer), More projects list, About, contact, footer.
+- `index.html`: hero line-up of the same ten products (the mask sits on a head, because alone it reads as a dumbbell), a colour section plus a prototype band for each of the top ten (bottle, ARAH, Red Light, album, baby monitor, mask, vest, heating device, breathing trainer, drinks dispenser), More projects list, About, contact, footer.
   Styled by `home.css` only. Its images are in `img/home/`.
 - `projects/<slug>.html`: one page per project
 - `bottle.css`: the bottle case study only, rebuilt in the home page style. It also uses cut-outs from `img/home/`.
-- `case.css`: the Red Light, ARAH, Photo Album, Air Sampling Vest, Breathing Mask, Baby Monitor, Breathing Trainer and Low Temperature Heating Device case studies, scoped by a body class (`rl`, `ar`, `al`, `av`, `mk`, `bm`, `bt`, `ht`).
+- `case.css`: the Red Light, ARAH, Photo Album, Air Sampling Vest, Breathing Mask, Baby Monitor, Breathing Trainer, Low Temperature Heating Device and Wearable Drinks Dispenser case studies, scoped by a body class (`rl`, `ar`, `al`, `av`, `mk`, `bm`, `bt`, `ht`, `ds`).
 - `style.css`: styles for the project pages, design tokens at the top
 - `main.js`: click a photo to enlarge it (`<dialog class="viewer">`)
 - `img/<slug>/NN.webp`: project images; `img/lab/`: Prototypes section
@@ -133,7 +133,8 @@ The cloud browser may lack H.264, so an MP4 failure there is not a site bug.
 - 3D model viewers for projects: planned for later. Don't start until asked.
 - The ARAH client photo is in Canva only. Don't put it on the public site unless Haris confirms the client agrees.
 - Only the breathing trainer, red light, album, bottle, dispenser and baby monitor pages list Role and Tools. The others need that info from Haris.
-- The dispenser page still leads with CAD. It has no proper render, because no STEP or Blender file has been supplied.
+- Dispenser page: rebuilt on 29 December with renders from his STEP files, on wine red, and added to the home page. The colours and drinks are invented for the render.
+  Tier rotation is tested. The doors and tube valve need another prototype. Cooling, insulation and straps are not built, so never claim them.
 - Red light and album pages: keep them general, as they are now. Ask Haris before adding technical detail or numbers.
 - Baby monitor page: the renders use Haris's real case CAD (v7). Only the strap is modelled by eye, because it wasn't in the files.
   The grille is two straight slots. The light is one small, sharp red point beside the button. The soft glow in the video is a prototype flaw, so never render it diffused. Haris hated the old CAD and concept screenshots.
@@ -153,6 +154,8 @@ The cloud browser may lack H.264, so an MP4 failure there is not a site bug.
   Haris asked for CAD views here (`cad-*.webp`, rendered grey with edge lines from his STEP file). The Canva cover has the syringe render.
 - Breathing trainer: the mouthpiece is clear. Never render it white or solid. The body is one colour, orange `#ff8a12`, on deep teal `#14505c`.
   Haris hated two-tone bodies. Trainers must rest where gravity puts them and never cover each other.
+  Assembly order from his CAD, mouth end first: mouthpiece, ring, housing, valve plate (six holes), wheel. The valve plate clips into the back
+  of the housing, on the wheel side. An early exploded render had those two swapped and Haris caught it.
   In the home page line-up three stand together (two in front, one on a cream stand) at the same width as the other products.
 
 ## Canva portfolio (separate from the website)
@@ -164,10 +167,10 @@ Chats don't share memory. Record Canva decisions here.
   - Version 1: `DAHet2vLnto` "previous version" (6 pages, two per project).
   - Version 2: `DAHetVHiH1w` "bottle sample" (6 pages, two per project, https://canva.link/0hos534zd5mw6vz).
     Haris found the ARAH and Red Light second pages too empty and liked version 1 better there.
-  - Version 3: `DAHet0JiSZ4` "version 3" (22 pages: bottle 3, ARAH 2, Red Light 2, Photo Album 2, vest 2, breathing mask 2, baby monitor 3, breathing trainer 3, heater 3). His idea, and his pick.
+  - Version 3: `DAHet0JiSZ4` "version 3" (25 pages: bottle 3, ARAH 2, Red Light 2, Photo Album 2, vest 2, breathing mask 2, baby monitor 3, breathing trainer 3, heater 3, drinks dispenser 3). His idea, and his pick.
     Every new project goes into this file. Versions 1 and 2 are kept for reference only, so don't edit them.
 - Never edit an older version to make a new one. Copy the file first.
-- Projects so far, in order: Inspire water bottle, ARAH, Red Light, Digital Photo Album, Air Sampling Vest, Industrial Breathing Mask, Baby Monitor, Breathing Trainer, Low Temperature Heating Device.
+- Projects so far, in order: Inspire water bottle, ARAH, Red Light, Digital Photo Album, Air Sampling Vest, Industrial Breathing Mask, Baby Monitor, Breathing Trainer, Low Temperature Heating Device, Wearable Drinks Dispenser.
 - Next: other projects, only after Haris says go.
   - 4-in-1 Games Set: previews shown, not approved. He didn't ask for a rebuilt green box. Use the real black box, or his STEP file if he sends it.
   - Breathing trainer and Low Temperature Heating Device: done, three pages each, at the end of version 3.
