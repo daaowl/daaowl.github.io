@@ -1,4 +1,4 @@
-/* Case studies in the home page style: Red Light (.rl), ARAH (.ar), Photo Album (.al), Air Sampling Vest (.av), Breathing Mask (.mk), Baby Monitor (.bm), Breathing Trainer (.bt), Low Temperature Heating Device (.ht). The bottle uses bottle.css. */
+/* Case studies in the home page style: Red Light (.rl), ARAH (.ar), Photo Album (.al), Air Sampling Vest (.av), Breathing Mask (.mk), Baby Monitor (.bm), Breathing Trainer (.bt), Low Temperature Heating Device (.ht), Wearable Drinks Dispenser (.ds). The bottle uses bottle.css. */
 *{box-sizing:border-box;margin:0}body{font:18px/1.5 "Helvetica Neue",Helvetica,Arial,Inter,sans-serif;color:#1c1c1a;background:#fff;overflow-x:clip;-webkit-font-smoothing:antialiased}
 img{display:block;max-width:100%;width:auto;height:auto}a{color:inherit}
 .w{max-width:1360px;margin:auto;padding:0 40px;position:relative}
@@ -99,4 +99,17 @@ footer{background:#1c1c1a;color:#cfcac0;font-size:14px;padding:32px 0}footer .w{
 @media(max-width:1100px){.prt ol{grid-template-columns:repeat(3,1fr)}.bt .p,.ht .p{font-size:18px}.hng .w{padding-top:56px}.hng .p{max-width:17em}.lit .w,.prn .w,.bth .w,.mou .w{gap:32px}}
 @media(max-width:900px){.bt h1{font-size:14vw}.ht h1{font-size:12vw}.bt .hero>img,.ht .hero>img,.nose>img,.hng>img{height:88vw;object-fit:cover}.bt .hero{padding-top:72px}.ht .hero{padding-top:56px}.ht .hero>img{object-position:78% 50%}.nose>img{object-position:72% 40%}.hng>img{object-position:85% 50%}.bt .hero .w,.nose .w,.ht .hero .w,.hng .w{position:relative;inset:auto;display:block;padding-top:32px;padding-bottom:56px}.nose .w div{max-width:none}.nose .w div+div{margin-top:40px}.lek .w{grid-template-columns:1fr 1fr}.lek .w>div{grid-column:1/-1}.mou .w,.bth .w,.lit .w{grid-template-columns:minmax(0,1fr)}.bth img{max-height:none}}
 @media(max-width:700px){.prt ol{grid-template-columns:1fr}.tst .g,.amp .g,.flm .g,.prn .w,.und .w{grid-template-columns:minmax(0,1fr)}.prn .ph,.prn .cut{grid-column:1;grid-row:auto}}
+/* wearable drinks dispenser */
+.ds{color:#3a0d1d}.ds header,.ds .hero,.tie,.run{color:#fff}.ds .hero,.tie{padding:0;background:#4a0a20}.ds .hero img,.tie>img{width:100%}.ds .hero .w,.tie .w{position:absolute;inset:0}.ds .hero .w{padding-top:104px}.ds h1{font-size:min(7.6vw,116px);max-width:5.4em}.ds .hero .p{max-width:17em}
+.dti{background:#efe7db}.dti .w{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}.dti img{max-height:940px;margin:auto}.dti dl,.siz dl{max-width:none}
+.tie .w{display:flex;flex-direction:column;justify-content:center}.tie h2{max-width:8em}.tie .p{max-width:19em}
+.tub{background:#17605f;color:#fff}.tub .w{display:grid;grid-template-columns:1.1fr 1fr;gap:64px;align-items:center}.tub img{max-height:820px;margin:auto}
+.cpt{background:#fff}.cpt h2{max-width:none}.cpt .g{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin-top:40px}.cpt img{width:100%}
+.run{background:#5c1029}.run h2{max-width:none}.run .p{max-width:36em}.run .g{display:grid;grid-template-columns:.8fr .75fr .8fr;gap:24px;margin-top:56px}.run .g img,.run video{width:100%;height:auto;border-radius:22px;display:block;background:#3a0d1d}.run video{aspect-ratio:4/5}
+.dor{background:#e3b9a6}.dor .w{display:grid;grid-template-columns:1fr 1fr;gap:40px 32px}.dor .w>div{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:end}.dor .p{margin:0}.dor img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.siz{background:#efe7db;padding-bottom:0}.siz .w{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}.siz img{mix-blend-mode:multiply;max-height:760px;margin:auto auto 0}.siz .w>div{padding-bottom:112px}
+.nd{background:#2c4a3a}
+@media(max-width:1100px){.ds .p{font-size:18px}.dti .w,.tub .w,.siz .w{gap:32px}}
+@media(max-width:900px){.ds h1{font-size:13vw}.ds .hero{padding-top:56px}.ds .hero .w,.tie .w{position:relative;inset:auto;display:block;padding-top:24px;padding-bottom:56px}.tie>img{height:84vw;object-fit:cover;object-position:88% 50%}.dti .w,.tub .w,.siz .w,.dor .w>div{grid-template-columns:minmax(0,1fr)}.siz img{order:2}.siz .w>div{padding-bottom:0}}
+@media(max-width:700px){.cpt .g,.run .g,.dor .w{grid-template-columns:minmax(0,1fr)}.cpt .g{gap:40px}}
 a:focus-visible{outline:3px solid;outline-offset:4px}.next a:focus-visible{outline-offset:-8px}
