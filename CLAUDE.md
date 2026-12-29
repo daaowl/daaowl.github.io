@@ -95,6 +95,10 @@ Use the CSS variables in `style.css`. Don't add one-off values.
 - **Must have, on every platform (site, home page, both Canva decks, both PDFs):** the photo of the green mat loaded with every prototype and part,
   for every project that has one. Bottle, Red Light, album, trainer, heating device, air tester and hair brush have one. ARAH's spread is on a white table.
   The rest have none. When Haris sends one, add it everywhere. Next in line: the product in a hand, then assembled photos. Never pick loose sensor or board shots over these.
+- Never write about the mat ("every round on one mat", "every part, laid out"). Haris hates it. The headline or caption is just "Prototypes".
+- If Haris supplied renders or photos, use those. Don't make new ones. He gave his own trolley renders and was furious that new ones on blue were made instead.
+- No template layouts. Plan each page around the photos that project has: their shape, what they show, and the story. Prototype photos lead, few renders.
+  No product cut by the edge of a photo, and no product pushed to one side with empty space on the other.
 - `img/redlight/mat.webp` is turned upright on purpose. Don't rotate it back.
 - Every photo must make sense in two seconds. No photos of loose parts that explain nothing.
   Never use the bottle base lids photo (old `img/bottle/35.webp`) again. Same for the Red Light snap-fit test rings
