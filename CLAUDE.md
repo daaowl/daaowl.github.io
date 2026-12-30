@@ -208,13 +208,13 @@ Chats don't share memory. Record Canva decisions here.
   - Version 1: `DAHet2vLnto` "previous version" (6 pages, two per project).
   - Version 2: `DAHetVHiH1w` "bottle sample" (6 pages, two per project, https://canva.link/0hos534zd5mw6vz).
     Haris found the ARAH and Red Light second pages too empty and liked version 1 better there.
-  - Version 3: `DAHet0JiSZ4` "version 3" (37 pages: bottle 3, ARAH 2, Red Light 2, Photo Album 2, baby monitor 3, breathing trainer 3, heater 3, drinks dispenser 3, chicken coop 3, air tester 2, hair brush 3, trolley 4, vest 2, breathing mask 2). His idea, and his pick.
+  - Version 3: `DAHet0JiSZ4` "version 3" (35 pages: bottle 3, ARAH 2, Red Light 2, Photo Album 2, breathing trainer 3, drinks dispenser 3, chicken coop 3, hair brush 3, trolley 3, baby monitor 2, heater 3, air tester 2, vest 2, breathing mask 2). His idea, and his pick.
     Every new project goes into this file. Versions 1 and 2 are kept for reference only, so don't edit them.
 - Never edit an older version to make a new one. Copy the file first.
-- Projects so far, in order: Inspire water bottle, ARAH, Red Light, Digital Photo Album, Baby Monitor, Breathing Trainer, Low Temperature Heating Device, Wearable Drinks Dispenser, Backyard Chicken Coop, Air Sample Tester, Motorised Hair Brush, Foldable Medical Trolley, Air Sampling Vest, Industrial Breathing Mask.
-  Haris moved the vest and mask to the end on 30 December and removed the "Worn on the chest" dispenser page. Don't add it back.
+- Projects so far, in order: Inspire water bottle, ARAH, Red Light, Digital Photo Album, Breathing Trainer, Wearable Drinks Dispenser, Backyard Chicken Coop, Motorised Hair Brush, Foldable Medical Trolley, Baby Monitor, Low Temperature Heating Device, Air Sample Tester, Air Sampling Vest, Industrial Breathing Mask.
+  On 30 December Haris moved the ones he finds less impressive to the end (baby monitor, heating device, air tester, vest, mask) and removed the "Worn on the chest" dispenser page. Don't add it back.
   A deck with a contents page needs its page numbers fixed whenever pages move.
-- Loaded mat photos are on pages 3, 7, 9, 15, 18, 26 and 28. Haris wants the air tester at exactly two pages.
+- Loaded mat photos are on pages 3, 7, 9, 12, 20, 29 and 31. Haris wants the air tester at exactly two pages.
 - Next: other projects, only after Haris says go.
   - 4-in-1 Games Set: previews shown, not approved. He didn't ask for a rebuilt green box. Use the real black box, or his STEP file if he sends it.
   - Breathing trainer and Low Temperature Heating Device: done, three pages each.
@@ -322,7 +322,7 @@ Breathing Mask notes:
 - Canva page 2 puts the parts and three prototypes over a coral curve. His fabric mask Blender file has a hood and a pad assembly not used yet.
 
 Baby Monitor notes (Canva):
-- Cover on mint, a cot scene marked as a concept render, then "From concepts to detailed CAD." on terracotta with a petrol diagonal.
+- Two pages. Haris cut the mint cover. The cot scene, marked as a concept render, now carries the name and intro, then "From concepts to detailed CAD." on terracotta with a petrol diagonal.
 
 Digital Photo Album notes:
 - Last page now: the switched-on album is a cut-out tilted up to the right, above the navy, with the status text on one screen blurred.
