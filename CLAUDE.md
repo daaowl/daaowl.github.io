@@ -164,13 +164,15 @@ The cloud browser may lack H.264, so an MP4 failure there is not a site bug.
 - Foldable medical trolley (`projects/trolley.html`, images in `img/trolley/`): never prototyped. The files were sent to the client, so the page runs on renders from his CAD and must not say it was built.
   It is a sheet metal project and must look like one: his own dark and sunlit renders, the folding sketch, each CAD version, the sheet metal parts.
   Haris found the first page, with new renders on blue, too bland. Skip the renders with another brand's bottle and the price sheet.
+  In Canva the open, halfway and folded trolleys are cut-outs straight on the page, no panel or box behind them.
   The parts list drawing is in Canva and the PDFs only, without its title block. Drawings stay off this site.
 - Drinks dispenser is worn on the chest, with straps through the mounts in his CAD. The straps are a concept.
 - Red light and album pages: keep them general, as they are now. Ask Haris before adding technical detail or numbers.
 - Baby monitor page: the renders use Haris's real case CAD (v7). Only the strap is modelled by eye, because it wasn't in the files.
   The grille is two straight slots. The light is one small, sharp red point beside the button. The soft glow in the video is a prototype flaw, so never render it diffused. Haris hated the old CAD and concept screenshots.
   The circuit board and battery in the open-case render are modelled from his photos. The board's wireless module is plain metal on purpose: no brand, model number or QR code. The battery has no maker print either.
-  The strap is not tested on rails or with the real electronics, so keep the cot render labelled as a concept.
+  Since 30 December the site, both decks and both PDFs use the cot rail and sleepsuit renders and the headline "Hooks on the cot. Clips on the clothes." The old wooden cot render is gone, so don't bring it back.
+  The strap is not tested on rails or with the real electronics, so never claim it was. Haris doesn't want a "still has to be tested" line in Canva either: leave the subject out.
   The demo clip shows the case working with the electronics. The app's product name is blurred in it, so keep that name off the site.
 - Baby monitor role: a separate team designed the circuit board. Haris did product design: concepts, detailed CAD, and help placing parts on the board.
   Never say the case was built around a finished board.
@@ -208,14 +210,16 @@ Chats don't share memory. Record Canva decisions here.
   - Version 1: `DAHet2vLnto` "previous version" (6 pages, two per project).
   - Version 2: `DAHetVHiH1w` "bottle sample" (6 pages, two per project, https://canva.link/0hos534zd5mw6vz).
     Haris found the ARAH and Red Light second pages too empty and liked version 1 better there.
-  - Version 3: `DAHet0JiSZ4` "version 3" (38 pages: bottle 3, ARAH 2, Red Light 2, Photo Album 2, vest 2, breathing mask 2, baby monitor 3, breathing trainer 3, heater 3, drinks dispenser 4, chicken coop 3, air tester 2, hair brush 3, trolley 4). His idea, and his pick.
+  - Version 3: `DAHet0JiSZ4` "version 3" (35 pages: bottle 3, ARAH 2, Red Light 2, Photo Album 2, breathing trainer 3, drinks dispenser 3, chicken coop 3, hair brush 3, trolley 3, baby monitor 2, heater 3, air tester 2, vest 2, breathing mask 2). His idea, and his pick.
     Every new project goes into this file. Versions 1 and 2 are kept for reference only, so don't edit them.
 - Never edit an older version to make a new one. Copy the file first.
-- Projects so far, in order: Inspire water bottle, ARAH, Red Light, Digital Photo Album, Air Sampling Vest, Industrial Breathing Mask, Baby Monitor, Breathing Trainer, Low Temperature Heating Device, Wearable Drinks Dispenser, Backyard Chicken Coop, Air Sample Tester, Motorised Hair Brush, Foldable Medical Trolley.
-- Loaded mat photos are on pages 3, 7, 9, 19, 22, 31 and 33. Haris wants the air tester at exactly two pages.
+- Projects so far, in order: Inspire water bottle, ARAH, Red Light, Digital Photo Album, Breathing Trainer, Wearable Drinks Dispenser, Backyard Chicken Coop, Motorised Hair Brush, Foldable Medical Trolley, Baby Monitor, Low Temperature Heating Device, Air Sample Tester, Air Sampling Vest, Industrial Breathing Mask.
+  On 30 December Haris moved the ones he finds less impressive to the end (baby monitor, heating device, air tester, vest, mask) and removed the "Worn on the chest" dispenser page. Don't add it back.
+  A deck with a contents page needs its page numbers fixed whenever pages move.
+- Loaded mat photos are on pages 3, 7, 9, 12, 20, 29 and 31. Haris wants the air tester at exactly two pages.
 - Next: other projects, only after Haris says go.
   - 4-in-1 Games Set: previews shown, not approved. He didn't ask for a rebuilt green box. Use the real black box, or his STEP file if he sends it.
-  - Breathing trainer and Low Temperature Heating Device: done, three pages each, at the end of version 3.
+  - Breathing trainer and Low Temperature Heating Device: done, three pages each.
 
 Style, from the bottle pages:
 - Page 1588 x 1123. Font `YAFdJvSyp_k,3`.
@@ -320,7 +324,10 @@ Breathing Mask notes:
 - Canva page 2 puts the parts and three prototypes over a coral curve. His fabric mask Blender file has a hood and a pad assembly not used yet.
 
 Baby Monitor notes (Canva):
-- Cover on mint, a cot scene marked as a concept render, then "From concepts to detailed CAD." on terracotta with a petrol diagonal.
+- Two pages. Haris cut the mint cover and called the old cot render ugly and unrealistic.
+- Page 1: "Baby monitor" is the big title and "No camera. No screen." the smaller line under it. Haris asked for that order, everywhere. White cot in window light, gooseneck wound round the rail.
+- Page 2: "Hooks on the cot. Clips on the clothes." with a render of the case clipped to a sleepsuit collar, then the clip, the gooseneck and prototype photos.
+  He hated "From concepts to detailed CAD.": the copy has to win clients, so say what the product does and what was solved.
 
 Digital Photo Album notes:
 - Last page now: the switched-on album is a cut-out tilted up to the right, above the navy, with the status text on one screen blurred.
