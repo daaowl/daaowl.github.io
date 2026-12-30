@@ -164,13 +164,14 @@ The cloud browser may lack H.264, so an MP4 failure there is not a site bug.
 - Foldable medical trolley (`projects/trolley.html`, images in `img/trolley/`): never prototyped. The files were sent to the client, so the page runs on renders from his CAD and must not say it was built.
   It is a sheet metal project and must look like one: his own dark and sunlit renders, the folding sketch, each CAD version, the sheet metal parts.
   Haris found the first page, with new renders on blue, too bland. Skip the renders with another brand's bottle and the price sheet.
+  In Canva the open, halfway and folded trolleys are cut-outs straight on the page, no panel or box behind them.
   The parts list drawing is in Canva and the PDFs only, without its title block. Drawings stay off this site.
 - Drinks dispenser is worn on the chest, with straps through the mounts in his CAD. The straps are a concept.
 - Red light and album pages: keep them general, as they are now. Ask Haris before adding technical detail or numbers.
 - Baby monitor page: the renders use Haris's real case CAD (v7). Only the strap is modelled by eye, because it wasn't in the files.
   The grille is two straight slots. The light is one small, sharp red point beside the button. The soft glow in the video is a prototype flaw, so never render it diffused. Haris hated the old CAD and concept screenshots.
   The circuit board and battery in the open-case render are modelled from his photos. The board's wireless module is plain metal on purpose: no brand, model number or QR code. The battery has no maker print either.
-  The strap is not tested on rails or with the real electronics, so keep the cot render labelled as a concept.
+  The strap is not tested on rails or with the real electronics, so never claim it was. Haris doesn't want a "still has to be tested" line in Canva either: leave the subject out.
   The demo clip shows the case working with the electronics. The app's product name is blurred in it, so keep that name off the site.
 - Baby monitor role: a separate team designed the circuit board. Haris did product design: concepts, detailed CAD, and help placing parts on the board.
   Never say the case was built around a finished board.
@@ -322,7 +323,10 @@ Breathing Mask notes:
 - Canva page 2 puts the parts and three prototypes over a coral curve. His fabric mask Blender file has a hood and a pad assembly not used yet.
 
 Baby Monitor notes (Canva):
-- Two pages. Haris cut the mint cover. The cot scene, marked as a concept render, now carries the name and intro, then "From concepts to detailed CAD." on terracotta with a petrol diagonal.
+- Two pages. Haris cut the mint cover and called the old cot render ugly and unrealistic.
+- Page 1: "No camera. No screen." is the headline, "Baby monitor" is a small label above it. White cot in window light, gooseneck wound round the rail.
+- Page 2: "Hooks on the cot. Clips on the clothes." with a render of the case clipped to a sleepsuit collar, then the clip, the gooseneck and prototype photos.
+  He hated "From concepts to detailed CAD.": the copy has to win clients, so say what the product does and what was solved.
 
 Digital Photo Album notes:
 - Last page now: the switched-on album is a cut-out tilted up to the right, above the navy, with the status text on one screen blurred.
