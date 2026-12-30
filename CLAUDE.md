@@ -153,8 +153,9 @@ The cloud browser may lack H.264, so an MP4 failure there is not a site bug.
   Haris designed, modelled and drew it: 12 drawing sets, 88 sheets, one of them blank. Never name the client and never show the drawings.
   Don't say it was built, and don't use photos of or links to the shop-bought coop it was based on, because that is another company's product.
   The wood and roof colours are chosen for the render. Haris confirmed on 30 December that the real design has a sliding, removable floor in the main house and metal mesh round
-  all four sides of the open bottom, so the chickens can roam inside it. Neither is in his CAD, so new renders must add both.
-  The renders on this page, the decks and the PDFs from before that date show it open, without them.
+  all four sides of the open bottom, so the chickens can roam inside it. Neither is in his CAD, so they are added in the renders
+  and the CAD views. Every coop picture on the site, both decks and both PDFs was redone with them on 30 December. Don't bring back the open version.
+  The mesh size (about 25 mm squares) and the floor sliding out through the back door are guesses until Haris confirms them.
   Role is not listed until he gives it.
 - Air Sample Tester page (`projects/air-tester.html`, images in `img/air-tester/`): Haris knows little about this project and asked for a best reading of the CAD.
   The particle sensor is confirmed by the photos: same fan grille and four holes as the CAD. The PM2.5 number on the screen and the colours in the render are examples.
