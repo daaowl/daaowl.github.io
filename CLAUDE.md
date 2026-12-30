@@ -208,14 +208,16 @@ Chats don't share memory. Record Canva decisions here.
   - Version 1: `DAHet2vLnto` "previous version" (6 pages, two per project).
   - Version 2: `DAHetVHiH1w` "bottle sample" (6 pages, two per project, https://canva.link/0hos534zd5mw6vz).
     Haris found the ARAH and Red Light second pages too empty and liked version 1 better there.
-  - Version 3: `DAHet0JiSZ4` "version 3" (38 pages: bottle 3, ARAH 2, Red Light 2, Photo Album 2, vest 2, breathing mask 2, baby monitor 3, breathing trainer 3, heater 3, drinks dispenser 4, chicken coop 3, air tester 2, hair brush 3, trolley 4). His idea, and his pick.
+  - Version 3: `DAHet0JiSZ4` "version 3" (37 pages: bottle 3, ARAH 2, Red Light 2, Photo Album 2, baby monitor 3, breathing trainer 3, heater 3, drinks dispenser 3, chicken coop 3, air tester 2, hair brush 3, trolley 4, vest 2, breathing mask 2). His idea, and his pick.
     Every new project goes into this file. Versions 1 and 2 are kept for reference only, so don't edit them.
 - Never edit an older version to make a new one. Copy the file first.
-- Projects so far, in order: Inspire water bottle, ARAH, Red Light, Digital Photo Album, Air Sampling Vest, Industrial Breathing Mask, Baby Monitor, Breathing Trainer, Low Temperature Heating Device, Wearable Drinks Dispenser, Backyard Chicken Coop, Air Sample Tester, Motorised Hair Brush, Foldable Medical Trolley.
-- Loaded mat photos are on pages 3, 7, 9, 19, 22, 31 and 33. Haris wants the air tester at exactly two pages.
+- Projects so far, in order: Inspire water bottle, ARAH, Red Light, Digital Photo Album, Baby Monitor, Breathing Trainer, Low Temperature Heating Device, Wearable Drinks Dispenser, Backyard Chicken Coop, Air Sample Tester, Motorised Hair Brush, Foldable Medical Trolley, Air Sampling Vest, Industrial Breathing Mask.
+  Haris moved the vest and mask to the end on 30 December and removed the "Worn on the chest" dispenser page. Don't add it back.
+  A deck with a contents page needs its page numbers fixed whenever pages move.
+- Loaded mat photos are on pages 3, 7, 9, 15, 18, 26 and 28. Haris wants the air tester at exactly two pages.
 - Next: other projects, only after Haris says go.
   - 4-in-1 Games Set: previews shown, not approved. He didn't ask for a rebuilt green box. Use the real black box, or his STEP file if he sends it.
-  - Breathing trainer and Low Temperature Heating Device: done, three pages each, at the end of version 3.
+  - Breathing trainer and Low Temperature Heating Device: done, three pages each.
 
 Style, from the bottle pages:
 - Page 1588 x 1123. Font `YAFdJvSyp_k,3`.
